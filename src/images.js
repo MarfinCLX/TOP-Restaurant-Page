@@ -12,6 +12,11 @@ import cakeImage from './images/jpg/cake.jpg';
 import coffeeRestaurantImageInterier from './images/webp/coffee-restaurant-interier.webp';
 import coldCoffeeCupImage from './images/jpg/cold-coffee-cup.jpg';
 import cappuccinoImage from './images/jpg/cappuccino.jpg';
+import chocolateSwissRollCakeImage from './images/webp/chocolate-swiss-roll-cake.webp';
+import chickenSandwichImage from './images/jpg/chicken-sandwich.jpg';
+import cofeRestaurantInteriorImage from './images/jpg/cofe-interior.jpg';
+import cofeRestaurantExteriorImage from './images/jpg/cofe-exterior.jpg';
+import makingCappuccinoImage from './images/jpg/making-cappuccino.jpg';
 
 const images = {
     facebookIcon,
@@ -25,6 +30,11 @@ const images = {
     coffeeRestaurantImageInterier,
     coldCoffeeCupImage,
     cappuccinoImage,
+    chocolateSwissRollCakeImage,
+    chickenSandwichImage,
+    cofeRestaurantInteriorImage,
+    cofeRestaurantExteriorImage,
+    makingCappuccinoImage,
 }
 
 export default images;

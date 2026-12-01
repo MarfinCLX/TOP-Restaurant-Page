@@ -235,15 +235,174 @@ featuredMenuItems.forEach(item => {
 });
     ourMenuHighlightsTextContainer.append(ourMenuHighlightsSvg, ourMenuHighlightsHigerText, ourMenuHighlightsLowerText);
 
-    ourMenuHighlightsContainer.append(ourMenuHighlightsTextContainer, ourMenuHighlightsItemsContainer);
+    const viewFullMenuBtn = document.createElement('button');
+    viewFullMenuBtn.textContent = 'View Full Menu';
+    viewFullMenuBtn.classList.add('view-full-menu-btn');
+
+    ourMenuHighlightsContainer.append(ourMenuHighlightsTextContainer, ourMenuHighlightsItemsContainer, viewFullMenuBtn);
     return ourMenuHighlightsContainer;
+    return viewFullMenuBtn;
 }
 
-function renderHomePage(content) {
+function renderVisitUs() {
+    const visitUsContainer = document.createElement('div');
+    visitUsContainer.classList.add('visit-us-container');
+
+    const visitUsTextContainer = document.createElement('div');
+    visitUsTextContainer.classList.add('visit-us-text-container');
+
+    const visitUsTodayText = document.createElement('h2');
+    visitUsTodayText.textContent = 'Visit Us Today';
+    visitUsTodayText.classList.add('visit-us-today-text', 'visit-us-text');
+
+    const visitUsHigherText = document.createElement('p');
+    visitUsHigherText.textContent = `We'd love to welcome you to our café!`;
+    visitUsHigherText.classList.add('visit-us-higher-text', 'visit-us-text');
+
+    const visitUsMediumText = document.createElement('p');
+    visitUsMediumText.textContent = 'Come for the coffee, stay for the';
+    visitUsMediumText.classList.add('visit-us-medium-text', 'visit-us-text');
+
+    const visitUsLowerText = document.createElement('p');
+    visitUsLowerText.textContent = 'good vibes!';
+    visitUsLowerText.classList.add('visit-us-lower-text', 'visit-us-text');
+
+    const findOurLocationBtn = document.createElement('button');
+    findOurLocationBtn.textContent = 'Find Our Location';
+    findOurLocationBtn.classList.add('find-our-location-btn');
+
+    const visitUsImagesContainer = document.createElement('div');
+
+    const visitUsImageCafeExteriorContainer = document.createElement('div');
+    visitUsImageCafeExteriorContainer.classList.add('visit-us-image-cafe-exterior-container', 'visit-us-image-container');
+
+    const visitUsImageCafeExterior = document.createElement('img');
+    visitUsImageCafeExterior.src = images.cofeRestaurantExteriorImage;
+    visitUsImageCafeExterior.alt = 'Coffee Restaurant Exterior Image';
+    visitUsImageCafeExterior.classList.add('visit-us-image-cafe-exterior', 'visit-us-image');
+
+    const visitUsImageMakingCappuccinoContainer = document.createElement('div');
+    visitUsImageMakingCappuccinoContainer.classList.add('visit-us-image-making-cappuccino-container', 'visit-us-image-container');
+
+    const visitUsImageMakingCappuccino = document.createElement('img');
+    visitUsImageMakingCappuccino.src = images.makingCappuccinoImage;
+    visitUsImageMakingCappuccino.alt = 'Making Cappuccino Image';
+    visitUsImageMakingCappuccino.classList.add('visit-us-image-making-cappuccino', 'visit-us-image');
+
+    const visitUsImageCafeInteriorContainer = document.createElement('div');
+    visitUsImageCafeInteriorContainer.classList.add('visit-us-image-cafe-interior-container', 'visit-us-image-container');
+
+    const visitUsImageCafeInterior = document.createElement('img');
+    visitUsImageCafeInterior.src = images.cofeRestaurantInteriorImage;
+    visitUsImageCafeInterior.alt = 'Coffee Restaurant Interior Image';
+    visitUsImageCafeInterior.classList.add('visit-us-image-cafe-interior', 'visit-us-image');
+    
+    visitUsImageCafeExteriorContainer.appendChild(visitUsImageCafeExterior);
+
+    visitUsImageMakingCappuccinoContainer.appendChild(visitUsImageMakingCappuccino);
+
+    visitUsImageCafeInteriorContainer.appendChild(visitUsImageCafeInterior);
+
+    visitUsImagesContainer.append(visitUsImageCafeExteriorContainer, visitUsImageMakingCappuccinoContainer, visitUsImageCafeInteriorContainer);
+
+    visitUsTextContainer.append(visitUsTodayText, visitUsHigherText, visitUsMediumText, visitUsLowerText, findOurLocationBtn);
+
+   visitUsContainer.append(visitUsTextContainer, visitUsImagesContainer);
+
+    return visitUsContainer;
+    return findOurLocationBtn;
+}
+
+function renderNewsletter() {
+    const newsletterContainer = document.createElement('div');
+    newsletterContainer.classList.add('newsletter-container');
+
+    const newsletterTextContainer = document.createElement('div');
+    newsletterTextContainer.classList.add('newsletter-text-container');
+
+    const newsletterSvgContainer = document.createElement('div');
+    newsletterSvgContainer.classList.add('newsletter-svg-container');
+
+    const newsletterSvg = document.createElement('img');
+    newsletterSvg.src = images.coffeeBeansIcon;
+    newsletterSvg.alt = 'Coffee Beans Icon';
+    newsletterSvg.classList.add('newsletter-svg');
+
+    const newsletterHigerText = document.createElement('h2');
+    newsletterHigerText.textContent = 'Stay in the Loop!';
+    newsletterHigerText.classList.add('newsletter-higer-text', 'newsletter-text');
+
+    const newsletterLowerText = document.createElement('p');
+    newsletterLowerText.textContent = 'Subscribe to get updates on new  menu items, special offers, and events.';
+    newsletterLowerText.classList.add('newsletter-lower-text', 'newsletter-text');
+
+    const newsletterInputContainer = document.createElement('div');
+    newsletterInputContainer.classList.add('newsletter-input-container');
+
+    const newsletterInput = document.createElement('input');
+    newsletterInput.type = 'email';
+    newsletterInput.placeholder = 'Enter your email address';
+    newsletterInput.classList.add('newsletter-input');
+
+    const newsletterSubmitBtn = document.createElement('button');
+    newsletterSubmitBtn.textContent = 'Subscribe';
+    newsletterSubmitBtn.classList.add('newsletter-submit-btn');
+
+    const followUsContainer = document.createElement('div');
+    followUsContainer.classList.add('follow-us-container');
+
+    const followUsText = document.createElement('p');
+    followUsText.textContent = 'Follow us';
+    followUsText.classList.add('follow-us-text');
+
+    const socialMediaIconsContainer = document.createElement('div');
+    socialMediaIconsContainer.classList.add('social-media-icons-container');
+
+    const instagramIcon = document.createElement('img');
+    instagramIcon.src = images.instagramIcon;
+    instagramIcon.alt = 'Instagram Icon';
+    instagramIcon.classList.add('instagram-icon', 'social-media-icons');
+
+    const facebookIcon = document.createElement('img');
+    facebookIcon.src = images.facebookIcon;
+    facebookIcon.alt = 'Facebook Icon';
+    facebookIcon.classList.add('facebook-icon', 'social-media-icons');
+
+    const twitterIcon = document.createElement('img');
+    twitterIcon.src = images.twitterIcon;
+    twitterIcon.alt = 'Twitter Icon';
+    twitterIcon.classList.add('twitter-icon', 'social-media-icons');
+
+    const pinterestIcon = document.createElement('img');
+    pinterestIcon.src = images.pinterestIcon;
+    pinterestIcon.alt = 'Pinterest Icon';
+    pinterestIcon.classList.add('pinterest-icon', 'social-media-icons');
+
+    newsletterInputContainer.append(newsletterInput, newsletterSubmitBtn);
+
+    socialMediaIconsContainer.append(instagramIcon, facebookIcon, twitterIcon, pinterestIcon);
+
+    followUsContainer.append(followUsText, socialMediaIconsContainer);
+
+    newsletterContainer.append(newsletterInputContainer, followUsContainer);
+
+    newsletterSvgContainer.appendChild(newsletterSvg);
+
+    newsletterTextContainer.append(newsletterHigerText, newsletterLowerText);
+
+    newsletterContainer.append(newsletterSvgContainer, newsletterTextContainer, newsletterInputContainer, followUsContainer);
+
+    return newsletterContainer;
+}
+
+function renderHomePage() {
     content.innerHTML = '';
-    content.append(renderLandingImage(),
+    content.append(
+                renderLandingImage(),
                 renderWhyChooseUs(), 
                 renderOurMenuHighlights(),
+                renderVisitUs(),
+                renderNewsletter()
             );
         };
 

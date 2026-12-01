@@ -18,6 +18,10 @@ p {
     letter-spacing: 0.5px;
 }
 
+img {
+    background-repeat: no-repeat;
+}
+
 .social-media-icons, .why-choose-us-intro-svg {
     width: 30px;
     height: 30px;
@@ -29,7 +33,6 @@ p {
     height: 950px;
     max-height: 950px;
     background-image: url('./images/jpg/coffee-landing-page-image.jpg');
-    background-repeat: no-repeat;
     background-size: cover;
 } 
 
@@ -44,5 +47,17 @@ p {
 .why-choose-us-about-img {
     height: 200px;
     object-fit: cover;
-    background-repeat: no-repeat;
+}
+
+.our-menu-highlights-product-image {
+    width: 350px;
+    height: 280px;
+    object-fit: cover;
+}
+
+.visit-us-image {
+    width: 380px;
+    height: 400px;
+    max-height: 500px;
+    object-fit: cover;
 }
