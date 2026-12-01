@@ -19,7 +19,7 @@ module.exports = {
   module: {
     rules: [
       { test: /\.css$/i, use: ["style-loader", "css-loader"] },       // чтобы работал import './styles.css'
-      { test: /\.(png|jpe?g|gif|svg|webp)$/i, type: "asset/resource" }, // картинки через import
+      { test: /\.(png|jpe?g|gif|svg|webp|avif)$/i, type: "asset/resource" }, // картинки через import
       { test: /\.(woff2?|ttf|otf)$/i, type: "asset/resource" },         // шрифты, если будут локальные
     ],
   },
