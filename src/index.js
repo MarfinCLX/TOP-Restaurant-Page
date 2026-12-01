@@ -44,4 +44,4 @@ socialMediaIcons.append(instagramIcon, facebookIcon, twitterIcon, pinterestIcon)
 
 const content = document.getElementById('content');
 
-renderHomePage();
+renderHomePage(content);

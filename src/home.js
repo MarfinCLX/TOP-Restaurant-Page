@@ -1,9 +1,7 @@
 import images from './images.js';
 import { menuItems } from './menu.js'
 
-function renderHomePage() {
-  content.innerHTML = '';
-
+function renderLandingImage() {
 const landingImageContainer = document.createElement('div');
 landingImageContainer.classList.add('landing-image-container');
 
@@ -36,6 +34,11 @@ viewMenuBtn.classList.add('view-menu-btn');
 
 landingTextContainer.append(welcomeText, quoteUpperText, quoteLowerText, recomendationUpperText, recomendationLowerText, viewMenuBtn);
 landingImageContainer.appendChild(landingTextContainer); 
+
+return landingImageContainer;
+}
+
+function renderWhyChooseUs() {
 const whyChooseUsContainer = document.createElement('div');
 whyChooseUsContainer.classList.add('why-choose-us-container');
 
@@ -172,6 +175,10 @@ whyChooseUsIntroContainer.append(whyChooseUsIntroSvg, whyChooseUsIntroHigerText,
 
 whyChooseUsContainer.append(whyChooseUsIntroContainer, whyChooseUsAboutContainer);
 
+return whyChooseUsContainer;
+};
+
+function renderOurMenuHighlights() {
 const ourMenuHighlightsContainer = document.createElement('div');
 ourMenuHighlightsContainer.classList.add('our-menu-highlights-container');
 
@@ -194,10 +201,50 @@ ourMenuHighlightsLowerText.classList.add('our-menu-highlights-lower-text', 'our-
 const ourMenuHighlightsItemsContainer = document.createElement('div');
 ourMenuHighlightsItemsContainer.classList.add('our-menu-highlights-items-container');
 
+const featuredMenuItems = menuItems.filter(item => item.featured);
+featuredMenuItems.forEach(item => {
+    const ourMenuHighlightsProductContainer = document.createElement('div');
+    ourMenuHighlightsProductContainer.classList.add('our-menu-highlights-product-container', `our-menu-highlights-${item.class}-container`);
 
+    const ourMenuHighlightsProductImageContainer = document.createElement('div');
+    ourMenuHighlightsProductImageContainer.classList.add('our-menu-highlights-product-image-container', `our-menu-highlights-${item.class}-image-container`);
+    
+    const ourMenuHighlightsProductImage = document.createElement('img');
+    ourMenuHighlightsProductImage.src = item.image;
+    ourMenuHighlightsProductImage.alt = item.name + " Image";
+    ourMenuHighlightsProductImage.classList.add('our-menu-highlights-product-image', `our-menu-highlights-${item.class}-image`);
 
-content.append(landingImageContainer, whyChooseUsContainer, ourMenuHighlightsContainer);
+    const ourMenuHighlightsProductTextContainer = document.createElement('div');
+    ourMenuHighlightsProductTextContainer.classList.add('our-menu-highlights-product-text-container', `our-menu-highlights-${item.class}-text-container`);
+    
+    const ourMenuHighlightsProductTextH3 = document.createElement('h3');
+    ourMenuHighlightsProductTextH3.textContent = item.name;
+    ourMenuHighlightsProductTextH3.classList.add('our-menu-highlights-product-text-h3', `our-menu-highlights-${item.class}-text-h3`);
 
-};
+    const ourMenuHighlightsProductPrice = document.createElement('p');
+    ourMenuHighlightsProductPrice.textContent = item.price;
+    ourMenuHighlightsProductPrice.classList.add('our-menu-highlights-product-price', `our-menu-highlights-${item.class}-price`);
+
+    ourMenuHighlightsProductImageContainer.appendChild(ourMenuHighlightsProductImage);
+
+    ourMenuHighlightsProductTextContainer.append(ourMenuHighlightsProductTextH3, ourMenuHighlightsProductPrice);
+
+    ourMenuHighlightsProductContainer.append(ourMenuHighlightsProductImageContainer, ourMenuHighlightsProductTextContainer);
+
+    ourMenuHighlightsItemsContainer.appendChild(ourMenuHighlightsProductContainer);
+});
+    ourMenuHighlightsTextContainer.append(ourMenuHighlightsSvg, ourMenuHighlightsHigerText, ourMenuHighlightsLowerText);
+
+    ourMenuHighlightsContainer.append(ourMenuHighlightsTextContainer, ourMenuHighlightsItemsContainer);
+    return ourMenuHighlightsContainer;
+}
+
+function renderHomePage(content) {
+    content.innerHTML = '';
+    content.append(renderLandingImage(),
+                renderWhyChooseUs(), 
+                renderOurMenuHighlights(),
+            );
+        };
 
 export default renderHomePage;

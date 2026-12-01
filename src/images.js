@@ -11,6 +11,7 @@ import coffeeCupImage from './images/jpg/coffee-cup.jpg';
 import cakeImage from './images/jpg/cake.jpg';
 import coffeeRestaurantImageInterier from './images/webp/coffee-restaurant-interier.webp';
 import coldCoffeeCupImage from './images/jpg/cold-coffee-cup.jpg';
+import cappuccinoImage from './images/jpg/cappuccino.jpg';
 
 const images = {
     facebookIcon,
@@ -23,6 +24,7 @@ const images = {
     cakeImage,
     coffeeRestaurantImageInterier,
     coldCoffeeCupImage,
+    cappuccinoImage,
 }
 
 export default images;
