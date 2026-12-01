@@ -18,7 +18,7 @@ p {
     letter-spacing: 0.5px;
 }
 
-.social-media-icons {
+.social-media-icons, .why-choose-us-intro-svg {
     width: 30px;
     height: 30px;
     cursor: pointer;
@@ -39,4 +39,10 @@ p {
     justify-content: center;
     align-items: center;
     height: 100%;
+}
+
+.why-choose-us-about-img {
+    height: 200px;
+    object-fit: cover;
+    background-repeat: no-repeat;
 }

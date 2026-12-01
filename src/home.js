@@ -1,4 +1,5 @@
 import images from './images.js';
+import { menuItems } from './menu.js'
 
 function renderHomePage() {
   content.innerHTML = '';
@@ -54,7 +55,148 @@ const whyChooseUsIntroLowerText = document.createElement('p');
 whyChooseUsIntroLowerText.textContent = 'We are passionate about quality, comfort, and creating memorable moments for every guest.';
 whyChooseUsIntroLowerText.classList.add('why-choose-us-intro-lower-text', 'why-choose-us-intro-text');
 
-content.append(landingImageContainer, whyChooseUsContainer);
+const whyChooseUsAboutContainer = document.createElement('div');
+whyChooseUsAboutContainer.classList.add('why-choose-us-about-container');
+
+const whyChooseUsAboutCoffeeQualityContainer = document.createElement('div');
+whyChooseUsAboutCoffeeQualityContainer.classList.add('why-choose-us-about-coffee-quality-container');
+
+const whyChooseUsAboutCoffeeImageContainer = document.createElement('div');
+whyChooseUsAboutCoffeeImageContainer.classList.add('why-choose-us-about-coffee-image-container');
+
+const whyChooseUsAboutCoffeeImage = document.createElement('img');
+whyChooseUsAboutCoffeeImage.src = images.coffeeCupImage;
+whyChooseUsAboutCoffeeImage.alt = 'Coffee Cup Image';
+whyChooseUsAboutCoffeeImage.classList.add('why-choose-us-about-coffee-image', 'why-choose-us-about-img');
+
+const whyChooseUsAboutCoffeeTextContainer = document.createElement('div');
+whyChooseUsAboutCoffeeTextContainer.classList.add('why-choose-us-about-coffee-text-container');
+
+const whyChooseUsAboutCoffeeTextH3 = document.createElement('h3');
+whyChooseUsAboutCoffeeTextH3.textContent = 'Quality Coffee';
+whyChooseUsAboutCoffeeTextH3.classList.add('why-choose-us-about-coffee-text-h3', 'why-choose-us-about-coffee-text'); 
+
+const whyChooseUsAboutCoffeeSubtextHigher = document.createElement('p');
+whyChooseUsAboutCoffeeSubtextHigher.textContent = 'We source the finest beans and';
+whyChooseUsAboutCoffeeSubtextHigher.classList.add('why-choose-us-about-coffee-subtext-higher', 'why-choose-us-about-coffee-text');
+
+const whyChooseUsAboutCoffeeSubtextLower = document.createElement('p');
+whyChooseUsAboutCoffeeSubtextLower.textContent = 'brew every cup to perfection.'
+whyChooseUsAboutCoffeeSubtextLower.classList.add('why-choose-us-about-coffee-subtext-lower', 'why-choose-us-about-coffee-text');
+
+const whyChooseUsAboutCoffeeBtn = document.createElement('button');
+whyChooseUsAboutCoffeeBtn.textContent = 'Learn More';
+whyChooseUsAboutCoffeeBtn.classList.add('why-choose-us-about-coffee-btn');
+
+whyChooseUsAboutCoffeeImageContainer.appendChild(whyChooseUsAboutCoffeeImage);
+
+whyChooseUsAboutCoffeeTextContainer.append(whyChooseUsAboutCoffeeTextH3, whyChooseUsAboutCoffeeSubtextHigher, whyChooseUsAboutCoffeeSubtextLower, whyChooseUsAboutCoffeeBtn);
+
+whyChooseUsAboutCoffeeQualityContainer.append(whyChooseUsAboutCoffeeImageContainer, whyChooseUsAboutCoffeeTextContainer);
+
+const whyChooseUsAboutPastriesContainer = document.createElement('div');
+whyChooseUsAboutPastriesContainer.classList.add('why-choose-us-about-pastries-container');
+
+const whyChooseUsAboutPastriesImageContainer = document.createElement('div');
+whyChooseUsAboutPastriesImageContainer.classList.add('why-choose-us-about-pastries-image-container');
+
+const whyChooseUsAboutPastriesImage = document.createElement('img');
+whyChooseUsAboutPastriesImage.src = images.cakeImage;
+whyChooseUsAboutPastriesImage.alt = 'Cake Image';
+whyChooseUsAboutPastriesImage.classList.add('why-choose-us-about-pastries-image', 'why-choose-us-about-img');
+
+const whyChooseUsAboutPastriesTextContainer = document.createElement('div');
+whyChooseUsAboutPastriesTextContainer.classList.add('why-choose-us-about-pastries-text-container');
+
+const whyChooseUsAboutPastriesTextH3 = document.createElement('h3');
+whyChooseUsAboutPastriesTextH3.textContent = 'Fresh & Delicious';
+whyChooseUsAboutPastriesTextH3.classList.add('why-choose-us-about-pastries-text-h3', 'why-choose-us-about-pastries-text');
+
+const whyChooseUsAboutPastriesSubtextHigher = document.createElement('p');
+whyChooseUsAboutPastriesSubtextHigher.textContent = 'From pastries to meals, everything';
+whyChooseUsAboutPastriesSubtextHigher.classList.add('why-choose-us-about-pastries-subtext-higher', 'why-choose-us-about-pastries-text');
+
+const whyChooseUsAboutPastriesSubtextLower = document.createElement('p');
+whyChooseUsAboutPastriesSubtextLower.textContent = 'is made fresh daily.';
+whyChooseUsAboutPastriesSubtextLower.classList.add('why-choose-us-about-pastries-subtext-lower', 'why-choose-us-about-pastries-text');
+
+const whyChooseUsAboutPastriesBtn = document.createElement('button');
+whyChooseUsAboutPastriesBtn.textContent = 'Learn More';
+whyChooseUsAboutPastriesBtn.classList.add('why-choose-us-about-pastries-btn');
+
+whyChooseUsAboutPastriesImageContainer.appendChild(whyChooseUsAboutPastriesImage);
+
+whyChooseUsAboutPastriesTextContainer.append(whyChooseUsAboutPastriesTextH3, whyChooseUsAboutPastriesSubtextHigher, whyChooseUsAboutPastriesSubtextLower, whyChooseUsAboutPastriesBtn);
+
+whyChooseUsAboutPastriesContainer.append(whyChooseUsAboutPastriesImageContainer, whyChooseUsAboutPastriesTextContainer);
+
+const whyChooseUsAboutAtmosphereContainer = document.createElement('div');
+whyChooseUsAboutAtmosphereContainer.classList.add('why-choose-us-about-atmosphere-container');
+
+const whyChooseUsAboutAtmosphereImageContainer = document.createElement('div');
+whyChooseUsAboutAtmosphereImageContainer.classList.add('why-choose-us-about-atmosphere-image-container');
+
+const whyChooseUsAboutAtmosphereImage = document.createElement('img');
+whyChooseUsAboutAtmosphereImage.src = images.coffeeRestaurantImageInterier;
+whyChooseUsAboutAtmosphereImage.alt = 'Coffee Restaurant Interier Image';
+whyChooseUsAboutAtmosphereImage.classList.add('why-choose-us-about-atmosphere-image', 'why-choose-us-about-img');
+
+const whyChooseUsAboutAtmosphereTextContainer = document.createElement('div');
+whyChooseUsAboutAtmosphereTextContainer.classList.add('why-choose-us-about-atmosphere-text-container');
+
+const whyChooseUsAboutAtmosphereTextH3 = document.createElement('h3');
+whyChooseUsAboutAtmosphereTextH3.textContent = 'Cozy Atmosphere';
+whyChooseUsAboutAtmosphereTextH3.classList.add('why-choose-us-about-atmosphere-text-h3', 'why-choose-us-about-atmosphere-text');
+
+const whyChooseUsAboutAtmosphereSubtextHigher = document.createElement('p');
+whyChooseUsAboutAtmosphereSubtextHigher.textContent = 'A warm and welcoming space';
+whyChooseUsAboutAtmosphereSubtextHigher.classList.add('why-choose-us-about-atmosphere-subtext-higher', 'why-choose-us-about-atmosphere-text');
+
+const whyChooseUsAboutAtmosphereSubtextLower = document.createElement('p');
+whyChooseUsAboutAtmosphereSubtextLower.textContent = 'to relax, work, or catch up.';
+whyChooseUsAboutAtmosphereSubtextLower.classList.add('why-choose-us-about-atmosphere-subtext-lower', 'why-choose-us-about-atmosphere-text');
+
+const whyChooseUsAboutAtmosphereBtn = document.createElement('button');
+whyChooseUsAboutAtmosphereBtn.textContent = 'Learn More';
+whyChooseUsAboutAtmosphereBtn.classList.add('why-choose-us-about-atmosphere-btn');
+
+whyChooseUsAboutAtmosphereImageContainer.appendChild(whyChooseUsAboutAtmosphereImage);
+
+whyChooseUsAboutAtmosphereTextContainer.append(whyChooseUsAboutAtmosphereTextH3, whyChooseUsAboutAtmosphereSubtextHigher, whyChooseUsAboutAtmosphereSubtextLower, whyChooseUsAboutAtmosphereBtn);
+
+whyChooseUsAboutAtmosphereContainer.append(whyChooseUsAboutAtmosphereImageContainer, whyChooseUsAboutAtmosphereTextContainer);
+
+whyChooseUsAboutContainer.append(whyChooseUsAboutCoffeeQualityContainer, whyChooseUsAboutPastriesContainer, whyChooseUsAboutAtmosphereContainer);
+
+whyChooseUsIntroContainer.append(whyChooseUsIntroSvg, whyChooseUsIntroHigerText, whyChooseUsIntroLowerText);
+
+whyChooseUsContainer.append(whyChooseUsIntroContainer, whyChooseUsAboutContainer);
+
+const ourMenuHighlightsContainer = document.createElement('div');
+ourMenuHighlightsContainer.classList.add('our-menu-highlights-container');
+
+const ourMenuHighlightsTextContainer = document.createElement('div');
+ourMenuHighlightsTextContainer.classList.add('our-menu-highlights-text-container');
+
+const ourMenuHighlightsSvg = document.createElement('img');
+ourMenuHighlightsSvg.src = images.coffeeBeansIcon;
+ourMenuHighlightsSvg.alt = 'Coffee Beans Icon';
+ourMenuHighlightsSvg.classList.add('our-menu-highlights-svg');
+
+const ourMenuHighlightsHigerText = document.createElement('h2');
+ourMenuHighlightsHigerText.textContent = 'Our Menu Highlights';
+ourMenuHighlightsHigerText.classList.add('our-menu-highlights-higer-text', 'our-menu-highlights-text');
+
+const ourMenuHighlightsLowerText = document.createElement('p');
+ourMenuHighlightsLowerText.textContent = 'Handcrafted with love, made for you.';
+ourMenuHighlightsLowerText.classList.add('our-menu-highlights-lower-text', 'our-menu-highlights-text');
+
+const ourMenuHighlightsItemsContainer = document.createElement('div');
+ourMenuHighlightsItemsContainer.classList.add('our-menu-highlights-items-container');
+
+
+
+content.append(landingImageContainer, whyChooseUsContainer, ourMenuHighlightsContainer);
 
 };
 
