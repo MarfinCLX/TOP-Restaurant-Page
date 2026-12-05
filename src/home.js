@@ -55,7 +55,7 @@ whyChooseUsIntroHigerText.textContent = 'Why Choose Us?';
 whyChooseUsIntroHigerText.classList.add('home-why-choose-us-intro-higer-text', 'home-why-choose-us-intro-text');
 
 const whyChooseUsIntroLowerText = document.createElement('p');
-whyChooseUsIntroLowerText.textContent = 'We are passionate about quality, comfort, and creating memorable moments for every guest.';
+whyChooseUsIntroLowerText.textContent = "We're passionate about quality, comfort, and creating memorable moments for every guest.";
 whyChooseUsIntroLowerText.classList.add('home-why-choose-us-intro-lower-text', 'home-why-choose-us-intro-text');
 
 const whyChooseUsAboutContainer = document.createElement('div');
@@ -73,23 +73,23 @@ whyChooseUsAboutCoffeeImage.alt = 'Coffee Cup Image';
 whyChooseUsAboutCoffeeImage.classList.add('home-why-choose-us-about-coffee-image', 'home-why-choose-us-about-img');
 
 const whyChooseUsAboutCoffeeTextContainer = document.createElement('div');
-whyChooseUsAboutCoffeeTextContainer.classList.add('home-why-choose-us-about-coffee-text-container');
+whyChooseUsAboutCoffeeTextContainer.classList.add('home-why-choose-us-about-coffee-quality-text-container');
 
 const whyChooseUsAboutCoffeeTextH3 = document.createElement('h3');
 whyChooseUsAboutCoffeeTextH3.textContent = 'Quality Coffee';
-whyChooseUsAboutCoffeeTextH3.classList.add('home-why-choose-us-about-coffee-text-h3', 'home-why-choose-us-about-coffee-text'); 
+whyChooseUsAboutCoffeeTextH3.classList.add('home-why-choose-us-about-coffee-text-h3', 'home-why-choose-us-about-h3-text'); 
 
 const whyChooseUsAboutCoffeeSubtextHigher = document.createElement('p');
 whyChooseUsAboutCoffeeSubtextHigher.textContent = 'We source the finest beans and';
-whyChooseUsAboutCoffeeSubtextHigher.classList.add('home-why-choose-us-about-coffee-subtext-higher', 'home-why-choose-us-about-coffee-text');
+whyChooseUsAboutCoffeeSubtextHigher.classList.add('home-why-choose-us-about-coffee-subtext-higher', 'home-why-choose-us-about-subtext-higher');
 
 const whyChooseUsAboutCoffeeSubtextLower = document.createElement('p');
 whyChooseUsAboutCoffeeSubtextLower.textContent = 'brew every cup to perfection.'
-whyChooseUsAboutCoffeeSubtextLower.classList.add('home-why-choose-us-about-coffee-subtext-lower', 'home-why-choose-us-about-coffee-text');
+whyChooseUsAboutCoffeeSubtextLower.classList.add('home-why-choose-us-about-coffee-subtext-lower', 'home-why-choose-us-about-subtext-lower');
 
 const whyChooseUsAboutCoffeeBtn = document.createElement('button');
 whyChooseUsAboutCoffeeBtn.textContent = 'Learn More';
-whyChooseUsAboutCoffeeBtn.classList.add('home-why-choose-us-about-coffee-btn');
+whyChooseUsAboutCoffeeBtn.classList.add('home-why-choose-us-about-coffee-btn', 'home-why-choose-us-about-btn');
 
 whyChooseUsAboutCoffeeImageContainer.appendChild(whyChooseUsAboutCoffeeImage);
 
@@ -113,19 +113,19 @@ whyChooseUsAboutPastriesTextContainer.classList.add('home-why-choose-us-about-pa
 
 const whyChooseUsAboutPastriesTextH3 = document.createElement('h3');
 whyChooseUsAboutPastriesTextH3.textContent = 'Fresh & Delicious';
-whyChooseUsAboutPastriesTextH3.classList.add('home-why-choose-us-about-pastries-text-h3', 'home-why-choose-us-about-pastries-text');
+whyChooseUsAboutPastriesTextH3.classList.add('home-why-choose-us-about-pastries-text-h3', 'home-why-choose-us-about-h3-text');
 
 const whyChooseUsAboutPastriesSubtextHigher = document.createElement('p');
 whyChooseUsAboutPastriesSubtextHigher.textContent = 'From pastries to meals, everything';
-whyChooseUsAboutPastriesSubtextHigher.classList.add('home-why-choose-us-about-pastries-subtext-higher', 'home-why-choose-us-about-pastries-text');
+whyChooseUsAboutPastriesSubtextHigher.classList.add('home-why-choose-us-about-pastries-subtext-higher', 'home-why-choose-us-about-subtext-higher');
 
 const whyChooseUsAboutPastriesSubtextLower = document.createElement('p');
 whyChooseUsAboutPastriesSubtextLower.textContent = 'is made fresh daily.';
-whyChooseUsAboutPastriesSubtextLower.classList.add('home-why-choose-us-about-pastries-subtext-lower', 'home-why-choose-us-about-pastries-text');
+whyChooseUsAboutPastriesSubtextLower.classList.add('home-why-choose-us-about-pastries-subtext-lower', 'home-why-choose-us-about-subtext-lower');
 
 const whyChooseUsAboutPastriesBtn = document.createElement('button');
 whyChooseUsAboutPastriesBtn.textContent = 'Learn More';
-whyChooseUsAboutPastriesBtn.classList.add('home-why-choose-us-about-pastries-btn');
+whyChooseUsAboutPastriesBtn.classList.add('home-why-choose-us-about-pastries-btn', 'home-why-choose-us-about-btn');
 
 whyChooseUsAboutPastriesImageContainer.appendChild(whyChooseUsAboutPastriesImage);
 
@@ -149,19 +149,19 @@ whyChooseUsAboutAtmosphereTextContainer.classList.add('home-why-choose-us-about-
 
 const whyChooseUsAboutAtmosphereTextH3 = document.createElement('h3');
 whyChooseUsAboutAtmosphereTextH3.textContent = 'Cozy Atmosphere';
-whyChooseUsAboutAtmosphereTextH3.classList.add('home-why-choose-us-about-atmosphere-text-h3', 'home-why-choose-us-about-atmosphere-text');
+whyChooseUsAboutAtmosphereTextH3.classList.add('home-why-choose-us-about-atmosphere-text-h3', 'home-why-choose-us-about-h3-text');
 
 const whyChooseUsAboutAtmosphereSubtextHigher = document.createElement('p');
 whyChooseUsAboutAtmosphereSubtextHigher.textContent = 'A warm and welcoming space';
-whyChooseUsAboutAtmosphereSubtextHigher.classList.add('home-why-choose-us-about-atmosphere-subtext-higher', 'home-why-choose-us-about-atmosphere-text');
+whyChooseUsAboutAtmosphereSubtextHigher.classList.add('home-why-choose-us-about-atmosphere-subtext-higher', 'home-why-choose-us-about-subtext-higher');
 
 const whyChooseUsAboutAtmosphereSubtextLower = document.createElement('p');
 whyChooseUsAboutAtmosphereSubtextLower.textContent = 'to relax, work, or catch up.';
-whyChooseUsAboutAtmosphereSubtextLower.classList.add('home-why-choose-us-about-atmosphere-subtext-lower', 'home-why-choose-us-about-atmosphere-text');
+whyChooseUsAboutAtmosphereSubtextLower.classList.add('home-why-choose-us-about-atmosphere-subtext-lower', 'home-why-choose-us-about-subtext-lower');
 
 const whyChooseUsAboutAtmosphereBtn = document.createElement('button');
 whyChooseUsAboutAtmosphereBtn.textContent = 'Learn More';
-whyChooseUsAboutAtmosphereBtn.classList.add('home-why-choose-us-about-atmosphere-btn');
+whyChooseUsAboutAtmosphereBtn.classList.add('home-why-choose-us-about-atmosphere-btn', 'home-why-choose-us-about-btn');
 
 whyChooseUsAboutAtmosphereImageContainer.appendChild(whyChooseUsAboutAtmosphereImage);
 
