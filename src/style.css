@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Allura&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap');
+
 *, *::after, *::before {
     box-sizing: border-box;
     margin: 0;
@@ -13,6 +16,7 @@
     --text-heading: #291D13;
     --text-body: #78665A;
     --text-light: #FFF;
+    --text-landing: #553b29;
     --border-color: #E2D3C5;
 }
 
@@ -43,7 +47,7 @@ img {
 
 .home-landing-image-container {
     width: 100%;
-    height: 950px;
+    height: 870px;
     max-height: 950px;
     background-image: url('./images/jpg/coffee-landing-page-image.jpg');
     background-size: cover;
@@ -82,7 +86,7 @@ img {
     padding: 10px 50px;
     background-color: var(--bg-secondary);
     color: var(--text-body);
-    height: 3.6rem;
+    height: 70px;
     border: 0.5px solid rgba(0, 0, 0, 0.1);
 }
 
@@ -100,22 +104,22 @@ img {
 
 .business-hours-text {
     padding-left: 10px;
-    font-size: 1rem;
+    font-size: 17px;
     font-weight: bold;
 }
 
 
 .business-hours-icon {
-    height: 1.5rem;
-    width: 2rem;
+    height: 30px;
+    width: 30px;
 }
 
 .mini-quote-container {
-    width: 14rem;
+    width: 200px;
 }
 
 .mini-quote {
-    font-size: 1rem;
+    font-size: 16px;
     font-weight: 600;
 }
 
@@ -158,25 +162,25 @@ img {
     justify-content: space-between;
     padding: 10px 70px;
     background-color: var(--bg-header);
-    height: 6.5rem;
+    height: 110px;
 }
 
 .hero-container {
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 9rem;
+    width: 140px;
 }
 
 .hero-principal-text {
-    font-size: 2.4em;
+    font-size: 33px;
     font-weight: 650;
     font-family:'Times New Roman', Times, serif;
     text-transform: uppercase;
 }
 
 .hero-secondary-text {
-    font-size: 0.8em;
+    font-size: 14px;
     font-weight: 600;
     font-family:'Times New Roman', Times, serif;
     text-transform: uppercase;
@@ -184,7 +188,7 @@ img {
 }
 
 .navigation-container {
-    height: 4rem;
+    height: 60px;
     display: flex;
     align-items: center;
 }
@@ -192,7 +196,7 @@ img {
 .navigation-btn {
     padding-right: 35px;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 1.05em;
+    font-size: 17px;
     letter-spacing: 0.3px;
     font-weight: 600;
     text-transform: uppercase;
@@ -213,19 +217,18 @@ img {
 }
 
 .order-online-btn-container {
-    height: 4rem;
+    height: 60px;
     display: flex;
     align-items: center;
 }
 
 .order-online-btn {
-    width: 10em;
-    height: 3.1em;
-    font-size: 0.95em;
-    font-weight: 600;
-    font-family: sans-serif;
+    width: 170px;
+    height: 50px;
+    font-size: 16px;
+    font-weight: 650;
+    font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
-    letter-spacing: 0.3px;
     padding: 10px;
     background-color: var(--btn-primary);
     color: var(--text-light);
@@ -240,6 +243,63 @@ img {
 
 .order-online-btn:active {
     transform: scale(0.96);
+}
+
+.home-welcome-text-p {
+    font-family: 'Allura';
+    font-size: 60px;
+    font-weight: 500;
+    color: var(--text-landing);
+    padding-bottom: 10px;
+}
+
+.home-quote-text-p {
+    font-family:'Times New Roman', Times, serif;
+    font-size: 90px;
+    font-weight: 600;
+    color: var(--text-heading);
+    letter-spacing: 0.2px;
+}
+
+.home-quote-lower-text-p {
+    padding-bottom: 20px;
+}
+
+.home-recomendation-text-p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-landing);
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.home-recomendation-lower-text-p {
+    padding-bottom: 35px;
+}
+
+.home-view-menu-btn {
+    background-color: var(--btn-primary);
+    color: var(--text-light);
+    font-size: 19px;
+    font-weight: 550;
+    letter-spacing: 0.15px;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    padding: 10px 20px;
+    width: 240px;
+    height: 65px;
+    border-radius: 25px;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+.home-view-menu-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.4);
+}
+
+.home-view-menu-btn:active {
+    transform: scale(0.98);
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.4);
 }
 
 .home-why-choose-us-intro-svg {
