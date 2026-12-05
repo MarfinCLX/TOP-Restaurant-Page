@@ -192,7 +192,7 @@ ourMenuHighlightsSvg.classList.add('home-our-menu-highlights-svg');
 
 const ourMenuHighlightsHigerText = document.createElement('h2');
 ourMenuHighlightsHigerText.textContent = 'Our Menu Highlights';
-ourMenuHighlightsHigerText.classList.add('home-our-menu-highlights-higer-text', 'home-our-menu-highlights-text');
+ourMenuHighlightsHigerText.classList.add('home-our-menu-highlights-higher-text', 'home-our-menu-highlights-text');
 
 const ourMenuHighlightsLowerText = document.createElement('p');
 ourMenuHighlightsLowerText.textContent = 'Handcrafted with love, made for you.';
