@@ -313,96 +313,13 @@ function renderVisitUs() {
     return findOurLocationBtn;
 }
 
-function renderNewsletter() {
-    const newsletterContainer = document.createElement('div');
-    newsletterContainer.classList.add('home-newsletter-container');
-
-    const newsletterTextContainer = document.createElement('div');
-    newsletterTextContainer.classList.add('home-newsletter-text-container');
-
-    const newsletterSvgContainer = document.createElement('div');
-    newsletterSvgContainer.classList.add('home-newsletter-svg-container');
-
-    const newsletterSvg = document.createElement('img');
-    newsletterSvg.src = images.coffeeBeansIcon;
-    newsletterSvg.alt = 'Coffee Beans Icon';
-    newsletterSvg.classList.add('home-newsletter-svg');
-
-    const newsletterHigerText = document.createElement('h2');
-    newsletterHigerText.textContent = 'Stay in the Loop!';
-    newsletterHigerText.classList.add('home-newsletter-higer-text', 'home-newsletter-text');
-
-    const newsletterLowerText = document.createElement('p');
-    newsletterLowerText.textContent = 'Subscribe to get updates on new  menu items, special offers, and events.';
-    newsletterLowerText.classList.add('home-newsletter-lower-text', 'home-newsletter-text');
-
-    const newsletterInputContainer = document.createElement('div');
-    newsletterInputContainer.classList.add('home-newsletter-input-container');
-
-    const newsletterInput = document.createElement('input');
-    newsletterInput.type = 'email';
-    newsletterInput.placeholder = 'Enter your email address';
-    newsletterInput.classList.add('home-newsletter-input');
-
-    const newsletterSubmitBtn = document.createElement('button');
-    newsletterSubmitBtn.textContent = 'Subscribe';
-    newsletterSubmitBtn.classList.add('home-newsletter-submit-btn');
-
-    const followUsContainer = document.createElement('div');
-    followUsContainer.classList.add('home-follow-us-container');
-
-    const followUsText = document.createElement('p');
-    followUsText.textContent = 'Follow us';
-    followUsText.classList.add('home-follow-us-text');
-
-    const socialMediaIconsContainer = document.createElement('div');
-    socialMediaIconsContainer.classList.add('home-social-media-icons-container');
-
-    const instagramIcon = document.createElement('img');
-    instagramIcon.src = images.instagramIcon;
-    instagramIcon.alt = 'Instagram Icon';
-    instagramIcon.classList.add('home-instagram-icon', 'home-social-media-icons');
-
-    const facebookIcon = document.createElement('img');
-    facebookIcon.src = images.facebookIcon;
-    facebookIcon.alt = 'Facebook Icon';
-    facebookIcon.classList.add('home-facebook-icon', 'home-social-media-icons');
-
-    const twitterIcon = document.createElement('img');
-    twitterIcon.src = images.twitterIcon;
-    twitterIcon.alt = 'Twitter Icon';
-    twitterIcon.classList.add('home-twitter-icon', 'home-social-media-icons');
-
-    const pinterestIcon = document.createElement('img');
-    pinterestIcon.src = images.pinterestIcon;
-    pinterestIcon.alt = 'Pinterest Icon';
-    pinterestIcon.classList.add('home-pinterest-icon', 'home-social-media-icons');
-
-    newsletterInputContainer.append(newsletterInput, newsletterSubmitBtn);
-
-    socialMediaIconsContainer.append(instagramIcon, facebookIcon, twitterIcon, pinterestIcon);
-
-    followUsContainer.append(followUsText, socialMediaIconsContainer);
-
-    newsletterContainer.append(newsletterInputContainer, followUsContainer);
-
-    newsletterSvgContainer.appendChild(newsletterSvg);
-
-    newsletterTextContainer.append(newsletterHigerText, newsletterLowerText);
-
-    newsletterContainer.append(newsletterSvgContainer, newsletterTextContainer, newsletterInputContainer, followUsContainer);
-
-    return newsletterContainer;
-}
-
 function renderHomePage(content) {
     content.innerHTML = '';
     content.append(
                 renderLandingImage(),
                 renderWhyChooseUs(), 
                 renderOurMenuHighlights(),
-                renderVisitUs(),
-                renderNewsletter()
+                renderVisitUs()
             );
         };
 

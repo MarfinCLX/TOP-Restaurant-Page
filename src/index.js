@@ -42,6 +42,39 @@ pinterestIcon.classList.add('pinterest-icon', 'social-media-icons');
 
 socialMediaIcons.append(instagramIcon, facebookIcon, twitterIcon, pinterestIcon);
 
+const footerNewsletterSvgContainer = document.querySelector('.footer-newsletter-svg-container');
+
+const footerNewsletterSvg = document.createElement('img');
+footerNewsletterSvg.src = images.coffeeBeansIcon;
+footerNewsletterSvg.alt = 'Coffee Beans Icon';
+footerNewsletterSvg.classList.add('footer-newsletter-svg');
+
+footerNewsletterSvgContainer.appendChild(footerNewsletterSvg);
+
+const followUsSocialMediaContainer = document.querySelector('.follow-us-social-media-container');
+
+const followUsInstagramIcon = document.createElement('img');
+followUsInstagramIcon.src = images.instagramIcon;
+followUsInstagramIcon.alt = 'Instagram Icon';
+followUsInstagramIcon.classList.add('follow-us-instagram-icon', 'follow-us-icon');
+
+const followUsFacebookIcon = document.createElement('img');
+followUsFacebookIcon.src = images.facebookIcon;
+followUsFacebookIcon.alt = 'Facebook Icon';
+followUsFacebookIcon.classList.add('follow-us-facebook-icon', 'follow-us-icon');
+
+const followUsTwitterIcon = document.createElement('img');
+followUsTwitterIcon.src = images.twitterIcon;
+followUsTwitterIcon.alt = 'Twitter Icon';
+followUsTwitterIcon.classList.add('follow-us-twitter-icon', 'follow-us-icon');
+
+const followUsPinterestIcon = document.createElement('img');
+followUsPinterestIcon.src = images.pinterestIcon;
+followUsPinterestIcon.alt = 'Pinterest Icon';
+followUsPinterestIcon.classList.add('follow-us-pinterest-icon', 'follow-us-icon');
+
+followUsSocialMediaContainer.append(followUsInstagramIcon, followUsFacebookIcon, followUsTwitterIcon, followUsPinterestIcon);
+
 const content = document.getElementById('content');
 
 renderHomePage(content);

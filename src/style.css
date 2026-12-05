@@ -35,7 +35,7 @@ img {
     background-repeat: no-repeat;
 }
 
-.social-media-icons, .home-why-choose-us-intro-svg {
+.social-media-icons, .home-why-choose-us-intro-svg,  .follow-us-icon {
     cursor: pointer;
     width: 30px;
     height: 30px;
