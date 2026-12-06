@@ -253,7 +253,7 @@ function renderVisitUs() {
 
     const visitUsTodayText = document.createElement('h2');
     visitUsTodayText.textContent = 'Visit Us Today';
-    visitUsTodayText.classList.add('home-visit-us-today-text', 'home-visit-us-text');
+    visitUsTodayText.classList.add('home-visit-us-today-text');
 
     const visitUsHigherText = document.createElement('p');
     visitUsHigherText.textContent = `We'd love to welcome you to our café!`;
@@ -272,6 +272,7 @@ function renderVisitUs() {
     findOurLocationBtn.classList.add('home-find-our-location-btn');
 
     const visitUsImagesContainer = document.createElement('div');
+    visitUsImagesContainer.classList.add('home-visit-us-images-container')
 
     const visitUsImageCafeExteriorContainer = document.createElement('div');
     visitUsImageCafeExteriorContainer.classList.add('home-visit-us-image-cafe-exterior-container', 'home-visit-us-image-container');

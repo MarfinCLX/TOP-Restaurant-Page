@@ -39,11 +39,7 @@ img {
     background-repeat: no-repeat;
 }
 
-.social-media-icons,  .follow-us-icon {
-    cursor: pointer;
-    width: 30px;
-    height: 30px;
-}
+/* GLOBAL SECTIONS (HEADER && FOOTER) */
 
 .home-landing-image-container {
     width: 100%;
@@ -233,6 +229,15 @@ img {
 .order-online-btn:active {
     transform: scale(0.96);
 }
+
+.follow-us-icon {
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+}
+
+
+/* HOME SECTION  */
 
 .home-welcome-text-p {
     font-family: 'Allura';
@@ -481,10 +486,11 @@ img {
 .home-view-full-menu-btn {
     background-color: var(--btn-primary);
     color: var(--text-light);
-    width: 170px;
-    height: 45px;
+    width: 185px;
+    height: 50px;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 18px;
+    text-transform: uppercase;
     font-weight: 550;
     padding: 10px 20px;
     border-radius: 19px;
@@ -498,5 +504,68 @@ img {
 }
 
 .home-view-full-menu-btn:active {
+    transform: scale(0.97);
+}
+
+.home-visit-us-container {
+    background-color: var(--bg-secondary);
+    display: flex;
+    justify-content: space-around;
+    padding: 35px 0;
+}
+
+.home-visit-us-text-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.home-visit-us-today-text {
+    color: var(--text-landing);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 45px;
+    letter-spacing: .5px;
+    margin-bottom: 30px;
+}
+
+.home-visit-us-text {
+    color: var(--text-landing);
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+
+.home-visit-us-text:last-of-type {
+    margin-bottom: 45px;
+}
+
+.home-visit-us-images-container {
+    display: flex;
+}
+
+.home-visit-us-image {
+    margin-right: 25px;
+}
+
+.home-find-our-location-btn {
+    background-color: var(--btn-primary);
+    color: var(--text-light);
+    text-transform: uppercase;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    width: 220px;
+    height: 50px;
+    border-radius: 13px;
+    transition: all 0.2s ease;
+}
+
+.home-find-our-location-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
+}
+
+.home-find-our-location-btn:active {
     transform: scale(0.97);
 }
