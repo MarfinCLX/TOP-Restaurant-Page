@@ -355,8 +355,36 @@ img {
     transform: scale(1.05);
 }
 
-.footer-left-side-content, .footer-right-side-content {
+.footer-bottom-part-container {
     background-color: var(--bg-secondary);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 70px;
+}
+
+
+.footer-right-side-content {
+    display: flex;
+}
+
+.copyright-text, .privacy-policy-text, .terms-of-service-text {
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-landing);
+}
+
+.copyright-text {
+    cursor: unset;
+}
+
+.privacy-policy-text:hover, .terms-of-service-text:hover {
+    text-decoration: underline;
+}
+
+.privacy-policy-text {
+    margin-right: 20px;
 }
 
 
