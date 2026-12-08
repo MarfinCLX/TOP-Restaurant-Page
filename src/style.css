@@ -722,3 +722,19 @@ img {
 }
 
 /* ABOUT SECTION */
+
+.about-our-cafe-container {
+    background-image: url(images/jpg/about-our-cafe-image.jpg);
+    height: 1000px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.about-our-cafe-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    height: 100%;
+    padding: 0 40px 50px;
+}

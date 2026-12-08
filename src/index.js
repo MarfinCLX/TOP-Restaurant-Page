@@ -1,7 +1,7 @@
 import './style.css';
-import {menuItems} from './menu.js'
 import images from './images.js';
 import renderHomePage from './home.js';
+import { renderAboutOurCafePage } from './about.js'
 console.log('Webpack is working!');
 
 const socialMediaNav = document.querySelector('.social-media-navigations-container');
@@ -78,3 +78,9 @@ followUsSocialMediaContainer.append(followUsInstagramIcon, followUsFacebookIcon,
 const content = document.getElementById('content');
 
 renderHomePage(content);
+
+const homeNavBtn = document.querySelector('.home-navigation-btn');
+homeNavBtn.addEventListener('click', () => renderHomePage(content))
+
+const aboutNavBtn = document.querySelector('.about-navigation-btn');
+aboutNavBtn.addEventListener('click', () => renderAboutOurCafePage(content));
