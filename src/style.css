@@ -736,5 +736,62 @@ img {
     justify-content: center;
     align-items: start;
     height: 100%;
-    padding: 0 40px 50px;
+    padding: 0 40px 150px;
+    /* animation: cheaIn 1s ease-in forwards; */
+ /* translate: 0 -10px; */
+}
+
+.about-our-cafe-h2 {
+    font-family: 'Allura', sans-serif;
+    color: var(--text-landing);
+    font-size: 70px;
+    letter-spacing: 0.8px;
+    font-weight: 500;
+}
+
+.about-our-cafe-quote-container {
+    margin-top: 20px;
+}
+
+.about-our-cafe-quote-text-h1 {
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 0.5px;
+    font-size: 65px;
+    color: var(--text-heading);
+}
+
+.about-our-cafe-description-container {
+    max-width: 460px;
+    margin-top: 20px;
+}
+
+.about-our-cafe-description {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 21px;
+    color: var(--text-landing);
+    font-weight: 500;
+}
+
+.about-our-cafe-btn {
+    margin-top: 25px;
+    text-align: center;
+    background-color: var(--btn-primary);
+    color: var(--text-light);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16.7px;
+    font-weight: 650;
+    text-transform: uppercase;
+    width: 180px;
+    height: 47px;
+    border-radius: 20px;
+    transition: all .2s ease;
+}
+
+.about-our-cafe-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
+}
+
+.about-our-cafe-btn:active {
+    transform: scale(0.97);
 }
