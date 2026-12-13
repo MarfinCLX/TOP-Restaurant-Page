@@ -47,3 +47,7 @@ export function renderAboutOurCafePage(content) {
 
     content.appendChild(aboutOurCafeContainer);
 }
+
+export function renderAboutOurCafeFirstPartPage(content) {
+    content.innerHTML = '';
+}

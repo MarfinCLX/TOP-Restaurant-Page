@@ -1,7 +1,7 @@
 import './style.css';
 import images from './images.js';
 import renderHomePage from './home.js';
-import { renderAboutOurCafePage } from './about.js'
+import { renderAboutOurCafePage, renderAboutOurCafeFirstPartPage } from './about.js'
 console.log('Webpack is working!');
 
 const socialMediaNav = document.querySelector('.social-media-navigations-container');
@@ -77,10 +77,26 @@ followUsSocialMediaContainer.append(followUsInstagramIcon, followUsFacebookIcon,
 
 const content = document.getElementById('content');
 
-renderHomePage(content);
+function transitionTo(renderPage) {
+    if (!document.startViewTransition || document.visibilityState !== 'visible') {
+        renderPage();
+        return;
+    }
+    document.startViewTransition(() => {
+        renderPage();
+    });
+}
+
+    renderHomePage(content);
 
 const homeNavBtn = document.querySelector('.home-navigation-btn');
-homeNavBtn.addEventListener('click', () => renderHomePage(content))
+homeNavBtn.addEventListener('click', () => transitionTo(() => renderHomePage(content)));
 
 const aboutNavBtn = document.querySelector('.about-navigation-btn');
-aboutNavBtn.addEventListener('click', () => renderAboutOurCafePage(content));
+aboutNavBtn.addEventListener('click', () => transitionTo(() => renderAboutOurCafePage(content)));
+
+content.addEventListener('click', (event) => {
+    if (event.target.matches('.about-our-cafe-btn')) {
+        transitionTo(() => renderAboutOurCafeFirstPartPage(content));
+    }
+});
