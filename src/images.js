@@ -5,6 +5,11 @@ import twitterIcon from './images/svg/twitter-icon.svg';
 import pinterestIcon from './images/svg/pinterest-icon.svg';
 import whatsappIcon from './images/svg/whatsapp-icon.svg';
 import coffeeBeansIcon from './images/svg/coffee-beans-icon.svg';
+import leftBranchLeavesIcon from './images/svg/left-branch-leaves-icon.svg';
+import rightBranchLeavesIcon from './images/svg/right-branch-leaves-icon.svg';
+import cupIcon from './images/svg/cup-icon.svg';
+import starIcon from './images/svg/star-icon.svg';
+import calendarIcon from './images/svg/calendar-icon.svg';
 
 // JPG / WEBP images
 import coffeeCupImage from './images/jpg/coffee-cup.jpg';
@@ -25,6 +30,11 @@ const images = {
     pinterestIcon,
     whatsappIcon,
     coffeeBeansIcon,
+    leftBranchLeavesIcon,
+    rightBranchLeavesIcon,
+    cupIcon,
+    starIcon,
+    calendarIcon,
     coffeeCupImage,
     cakeImage,
     coffeeRestaurantImageInterier,

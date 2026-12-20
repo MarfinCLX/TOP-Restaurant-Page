@@ -103,7 +103,7 @@ git subtree push --prefix dist origin gh-pages
 🙏 Credits
 
 - Project idea: The Odin Project (https://www.theodinproject.com/)
-- Photos: Chat GPT, Pinterest
+- Photos && Backgrounds: Chat GPT, Pinterest
 - Icons: SVG REPO
 
 Made by MarfinCLX

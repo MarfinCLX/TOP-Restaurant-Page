@@ -757,8 +757,6 @@ img {
     align-items: start;
     height: 100%;
     padding: 0 40px 150px;
-    /* animation: cheaIn 1s ease-in forwards; */
- /* translate: 0 -10px; */
 }
 
 .about-our-cafe-h2 {
@@ -815,3 +813,9 @@ img {
 .about-our-cafe-btn:active {
     transform: scale(0.97);
 }
+
+/* F_P === First Page */
+
+
+
+/* S_P === Second Page */

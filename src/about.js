@@ -15,6 +15,17 @@ export function createInput(type, className, placeholder) {
     element.type = type;
     element.classList.add(className);
     element.placeholder = placeholder;
+
+    return element
+}
+
+export function createImg(src, alt, className) {
+    const element = createElement('img');
+    element.src = src;
+    element.alt = alt;
+    element.classList.add(className);
+
+    return element
 }
 
 export function renderAboutOurCafePage(content) {
@@ -48,6 +59,105 @@ export function renderAboutOurCafePage(content) {
     content.appendChild(aboutOurCafeContainer);
 }
 
-export function renderAboutOurCafeFirstPartPage(content) {
+export function renderAboutOurStoryFirstPartPage(content) {
     content.innerHTML = '';
+
+// F_P === First Page
+    const aboutOurStoryContainer = createElement('div', 'about-our-story-f_p-container');
+
+    const aboutOurStoryContent = createElement('div', 'about-our-story-f_p-content');
+
+    const aboutOurCafeH1 = createElement('h1', 'about-our-cafe-f_p-h1', 'About Our Café');
+
+    const aboutOurStoryTitleContainer = createElement('div', 'about-our-story-f_p-title-container');
+
+    const aboutOurStoryTitleHigher = createElement('h2', 'about-our-story-f_p-title', 'A Story Of Passion,');
+    const aboutOurStoryTitleLower = createElement('h2', 'about-our-story-f_p-title', 'Coffee and Community');
+
+    const aboutOurStoryTextContainer = createElement('div', 'about-our-story-f_p-text-container');
+
+    const aboutOurStoryTextHigherContainer = createElement('div', 'about-our-story_f_p-text-higher-container');
+
+    const aboutOurStoryTextHigherP = createElement('p', 'about-our-story-f_p-text-higher-p', 'Our café was founded in Leiria in 2011, with a simple mission:');
+    const aboutOurStoryTextHigherQuote = createElement('p', 'about-our-story-f_p-text-higher-quote', '"to bring people together over great coffee."');
+
+    const aboutOurStoryTextMediumContainer = createElement('div', 'about-our-story_f_p-text-medium-container');
+
+    const aboutOurStoryTextMediumP = createElement('p', 'about-our-story-f_p-text-medium-p', "Since then, we've grown into one of the most belovew cafés in the city,");
+    const aboutOurStoryTextMediumP_Bold = createElement('p', 'about-our-story-f_p-text-medium-p', 'recognized as the best in Leiria and one of the top of cafés in Portugal.');
+
+    const aboutOurStoryTextLowerContainer = createElement('div', 'about-our-story_f_p-text-lower-container');
+
+    const aboutOurStoryTextLowerP_1 = createElement('p', 'about-our-story-f_p-text-lower-p', 'With a cozy atmosphere, premium coffee, and a menu full of delicious');
+    const aboutOurStoryTextLowerP_2 = createElement('p', 'about-our-story-f_p-text-lower-p', "treats, we've proud to be a place where great moments happen.");
+
+    const aboutOurStoryLowerQuoteH3 = createElement('h3', 'about-our-story-f_p-lower-quote-h3', 'More than a café - a place for you.');
+
+    const aboutOurStoryInfoContainer = createElement('div', 'abour-our-story-f_p-info-container');
+
+    const aboutOurStoryInfoLocalRankContainer = createElement('div', 'about-our-story-f_p-info');
+
+    // B_R === Branch Leaves 
+    const aboutOurStoryLocalRankLeftB_RIcon = createImg( images.leftBranchLeavesIcon, 'Left Branch Leaves Icon', 'about-our-story-f_p-local-rank-branch-leaves');
+    const aboutOurStoryLocalRankRightB_RIcon = createImg(images.rightBranchLeavesIcon, 'Right Branch Leaves Icon', 'about-our-story-f_p-local-rank-branch-leaves');
+
+    const aboutOurStoryLocalRankTextContainer = createElement('div', 'about-our-story-f_p-local-rank-text-continer');
+
+    const aboutOurStoryLocalRankCupIcon = createImg(images.cupIcon, 'Cup Icon', 'about-our-story-f_p-local-rank-cup-icon');
+    const aboutOurStoryLocalRankHigherText = createElement('h2', 'about-our-story-f_p-higher-text', '#1');
+    const aboutOurStoryLocalRankLoweText = createElement('p', 'about-our-story-f_p-lower-text', 'Café in Leiria');
+
+    const aboutOurStoryInfoNationalRankContainer = createElement('div', 'about-our-story-f_p-info');
+
+    const aboutOurStoryNationalRankLeftB_RIcon = createImg( images.leftBranchLeavesIcon, 'Left Branch Leaves Icon', 'about-our-story-f_p-local-rank-branch-leaves');
+    const aboutOurStoryNationalRankRightB_RIcon = createImg(images.rightBranchLeavesIcon, 'Right Branch Leaves Icon', 'about-our-story-f_p-local-rank-branch-leaves');
+
+    const aboutOurStoryNationalRankTextContainer = createElement('div', 'about-our-story-f_p-national-rank-text-continer');
+
+    const aboutOurStoryNationalRankStarIcon = createImg(images.starIcon, 'Star Icon', 'about-our-story-f_p-national-rank-star-icon');
+    const aboutOurStoryNationalRankHigherText = createElement('h2', 'about-our-story-f_p-higher-text', 'Top 10');
+    const aboutOurStoryNationalRankLoweText = createElement('p', 'about-our-story-f_p-lower-text', 'Cafés in Portugal');
+
+    const aboutOurStoryInfoSinceYearContainer = createElement('div', 'about-our-story-f_p-info');
+
+    const aboutOurStorySinceYearLeftB_RIcon = createImg( images.leftBranchLeavesIcon, 'Left Branch Leaves Icon', 'about-our-story-f_p-local-rank-branch-leaves');
+    const aboutOurStorySinceYearRightB_RIcon = createImg(images.rightBranchLeavesIcon, 'Right Branch Leaves Icon', 'about-our-story-f_p-local-rank-branch-leaves');
+
+    const aboutOurStorySinceYearTextContainer = createElement('div', 'about-our-story-f_p-since-year-text-continer');
+
+    const aboutOurStorSinceYearCalendarIcon = createImg(images.calendarIcon, 'Calendar Icon', 'about-our-story-f_p-since-year-calendar-icon');
+    const aboutOurStorySinceYearHigherText = createElement('h2', 'about-our-story-f_p-higher-text', 'Since');
+    const aboutOurStorySinceYearLoweText = createElement('p', 'about-our-story-f_p-lower-text', '2011');
+
+    const moreAboutOurStoryBtn = createElement('button', 'about-our-story-f_p-btn', 'More of Our Story');
+
+    aboutOurStoryTitleContainer.append(aboutOurStoryTitleHigher, aboutOurStoryTitleLower);
+
+    aboutOurStoryTextHigherContainer.append(aboutOurStoryTextHigherP, aboutOurStoryTextHigherQuote);
+
+    aboutOurStoryTextMediumContainer.append(aboutOurStoryTextMediumP, aboutOurStoryTextMediumP_Bold);
+
+    aboutOurStoryTextLowerContainer.append(aboutOurStoryTextLowerP_1, aboutOurStoryTextLowerP_2, aboutOurStoryLowerQuoteH3);
+
+    aboutOurStoryLocalRankTextContainer.append(aboutOurStoryLocalRankCupIcon, aboutOurStoryLocalRankHigherText, aboutOurStoryLocalRankLoweText);
+
+    aboutOurStoryInfoLocalRankContainer.append(aboutOurStoryLocalRankLeftB_RIcon, aboutOurStoryLocalRankTextContainer, aboutOurStoryLocalRankRightB_RIcon);
+
+    aboutOurStoryNationalRankTextContainer.append(aboutOurStoryNationalRankStarIcon, aboutOurStoryNationalRankHigherText, aboutOurStoryNationalRankLoweText);
+
+    aboutOurStoryInfoNationalRankContainer.append(aboutOurStoryNationalRankLeftB_RIcon, aboutOurStoryNationalRankTextContainer, aboutOurStoryNationalRankRightB_RIcon);
+
+    aboutOurStorySinceYearTextContainer.append(aboutOurStorSinceYearCalendarIcon, aboutOurStorySinceYearHigherText, aboutOurStorySinceYearLoweText);
+
+    aboutOurStoryInfoSinceYearContainer.append(aboutOurStorySinceYearLeftB_RIcon, aboutOurStorySinceYearTextContainer, aboutOurStorySinceYearRightB_RIcon);
+
+    aboutOurStoryTextContainer.append(aboutOurStoryTextHigherContainer, aboutOurStoryTextMediumContainer, aboutOurStoryTextLowerContainer);
+
+    aboutOurStoryInfoContainer.append( aboutOurStoryInfoLocalRankContainer,  aboutOurStoryInfoNationalRankContainer,  aboutOurStoryInfoSinceYearContainer);
+
+    aboutOurStoryContent.append(aboutOurCafeH1, aboutOurStoryTitleContainer, aboutOurStoryTextContainer, aboutOurStoryInfoContainer, moreAboutOurStoryBtn);
+
+    aboutOurStoryContainer.appendChild(aboutOurStoryContent);
+
+    content.appendChild(aboutOurStoryContainer);
 }

@@ -1,7 +1,7 @@
 import './style.css';
 import images from './images.js';
 import renderHomePage from './home.js';
-import { renderAboutOurCafePage, renderAboutOurCafeFirstPartPage } from './about.js'
+import { renderAboutOurCafePage, renderAboutOurStoryFirstPartPage } from './about.js'
 console.log('Webpack is working!');
 
 const socialMediaNav = document.querySelector('.social-media-navigations-container');
@@ -97,6 +97,6 @@ aboutNavBtn.addEventListener('click', () => transitionTo(() => renderAboutOurCaf
 
 content.addEventListener('click', (event) => {
     if (event.target.matches('.about-our-cafe-btn')) {
-        transitionTo(() => renderAboutOurCafeFirstPartPage(content));
+        transitionTo(() => renderAboutOurStoryFirstPartPage(content));
     }
 });
