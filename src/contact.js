@@ -1,2 +1,2 @@
 import images from './images.js';
-import { createFunction, createInput } from './about.js'
+import { createFunction, createInput, createImg } from './about.js'

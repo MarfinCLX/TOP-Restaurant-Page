@@ -816,6 +816,233 @@ img {
 
 /* F_P === First Page */
 
+.about-our-story-f_p-container {
+    background-image: url(images/jpg/about-our-cafe-first-part-image.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1100px;
+    display: grid;
+    grid-template-columns: 650px 1fr;
+}
 
+.about-our-story-f_p-content {
+    display: grid;
+    grid-area: 1 / 2 / -1 / -1;
+    padding: 50px 50px 20px 30px;
+    justify-content: center;
+    width: auto;
+
+}
+
+.about-our-cafe-f_p-h1 {
+    font-family: 'Allura', sans-serif;
+    letter-spacing: .5px;
+    font-size: 65px;
+    font-weight: 450;
+    color: var(--text-heading);
+    text-align: center;
+    margin-right: 70px;
+}
+
+.about-our-story-f_p-title-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-our-story-f_p-title {
+    font-size: 70px;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: .5px;
+}
+
+.about-our-story-f_p-text-container {
+    margin-top: 20px;
+}
+
+.about-our-story_f_p-text-higher-container, .about-our-story_f_p-text-medium-container , .about-our-story_f_p-text-lower-container  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.about-our-story-f_p-text-higher-p, .about-our-story-f_p-text-higher-quote, 
+.about-our-story-f_p-text-medium-p, .about-our-story-f_p-text-lower-p,
+.about-our-story-f_p-lower-quote-h3
+ {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--text-landing);
+}
+
+.about-our-story-f_p-text-medium-p:last-of-type {
+    color: var(--text-heading);
+    font-weight: 750;
+}
+
+.about-our-story-f_p-lower-quote-h3 {
+    font-family: 'Allura', sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: .8;
+    margin-top: 25px;
+}
+
+.about-our-story-f_p-info-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-left: 160px;
+}
+
+.about-our-story-f_p-local-rank-container,
+.about-our-story-f_p-national-rank-container,
+.about-our-story-f_p-since-year-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border-right: 2px solid var(--text-body);
+    max-height: 150px;
+}
+
+.about-our-story-f_p-since-year-container {
+    border-right: none;
+}
+
+.about-our-story-f_p-local-rank-text-container, .about-our-story-f_p-national-rank-text-container, 
+.about-our-story-f_p-since-year-text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-our-story-f_p-local-rank-branch-leaves, 
+.about-our-story-f_p-national-rank-branch-leaves,
+.about-our-story-f_p-since-year-branch-leaves {
+    height: 120px;
+    width: 100px;
+}
+
+.about-our-story-f_p-local-rank-container > .about-our-story-f_p-local-rank-branch-leaves:first-of-type {
+    transform: translateX(28px)
+               translateY(4.5px)
+               rotate(-19deg);
+}
+
+.about-our-story-f_p-local-rank-container > .about-our-story-f_p-local-rank-branch-leaves:last-of-type {
+    transform: translateX(-26px)
+               translateY(9px)
+               rotate(18deg);
+}
+
+.about-our-story-f_p-local-rank-cup-icon {
+    height: 70px;
+}
+
+.about-our-story-f_p-higher-text, .about-our-story-f_p-since-year-higher-text {
+    color: var(--text-heading);
+    margin-top: 2px;
+    font-family: 'Times New Roman', Times, serif;;
+    font-size: 45px;
+    font-weight: 600;
+}
+
+.about-our-story-f_p-since-year-higher-text {
+    font-weight: 400;
+}
+
+.about-our-story-f_p-lower-text, .about-our-story-f_p-since-year-lower-text {
+    color: var(--text-heading);
+    font-weight: 500;
+    font-size: 18px;
+    margin-top: 2px;
+
+}
+
+.about-our-story-f_p-since-year-lower-text {
+    font-size: 23px;
+    font-weight: 550;
+}
+
+.about-our-story-f_p-national-rank-container > .about-our-story-f_p-national-rank-branch-leaves:first-of-type {
+    transform: translateX(32px)
+               translateY(10px)
+               rotate(-15deg);
+}
+
+.about-our-story-f_p-national-rank-container > .about-our-story-f_p-national-rank-branch-leaves:last-of-type {
+    transform: translateX(-30px)
+               translateY(12px)
+               rotate(15deg);
+}
+
+.about-our-story-f_p-national-rank-star-icon {
+    height: 85px;
+}
+
+.about-our-story-f_p-since-year-container > .about-our-story-f_p-since-year-branch-leaves:first-of-type {
+    transform: translateX(31px)
+               translateY(9px)
+               rotate(-15deg);
+}
+
+.about-our-story-f_p-since-year-container > .about-our-story-f_p-since-year-branch-leaves:last-of-type {
+    transform: translateX(-31.5px)
+               translateY(12px)
+               rotate(16deg);
+}
+
+.about-our-story-f_p-since-year-calendar-icon {
+    height: 65px;
+    margin-bottom: 5px;
+}
+
+.more-of-our-story-f_p-btn-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.more-of-our-story-f_p-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: start;
+    position: relative;
+    background-color: var(--btn-primary);
+    color: var(--text-light);
+    height: 45px;
+    width: 290px;
+    padding: 12px 0 12px 40px;
+    border-radius: 18px;
+    font-size: 20px;
+    font-family: 'Montserrat', sans-serif;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+    transition: all .2s ease;
+}
+
+.more-of-our-story-f_p-btn::after {
+    content: '';
+    width: 34px;
+    height: 30px;
+    flex-shrink: 0;
+    background-color: currentColor;
+    mask-image: url(/src/images/svg/narrow-icon.svg);
+    -webkit-mask-image: url(/src/images/svg/narrow-icon.svg);
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    position: absolute;
+    right: 18px;
+    transition: all .2s ease;
+}
+
+.more-of-our-story-f_p-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
+}
+
+.more-of-our-story-f_p-btn:active {
+    transform: scale(0.97);
+}
 
 /* S_P === Second Page */
