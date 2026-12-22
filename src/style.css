@@ -138,6 +138,7 @@ img {
     padding-right: 5px;
     width: 40px;
     transition: 0.2s ease-in;
+    cursor: pointer;
 }
 
 .instagram-icon {
@@ -831,7 +832,6 @@ img {
     padding: 50px 50px 20px 30px;
     justify-content: center;
     width: auto;
-
 }
 
 .about-our-cafe-f_p-h1 {
@@ -943,7 +943,7 @@ img {
 .about-our-story-f_p-higher-text, .about-our-story-f_p-since-year-higher-text {
     color: var(--text-heading);
     margin-top: 2px;
-    font-family: 'Times New Roman', Times, serif;;
+    font-family: 'Times New Roman', Times, serif;
     font-size: 45px;
     font-weight: 600;
 }
@@ -1051,8 +1051,138 @@ img {
     background-image: url(./images/jpg/about-our-cafe-second-part-image.png);
     background-repeat: no-repeat;
     background-size: cover;
-    height: 1150px;
+    height: 993px;
+}
+
+.about-our-story-s_p-content {
     display: grid;
-    grid-template-columns: 1090px 1fr;
-    grid-template-rows: 250px 1fr;
+    grid-template-columns: 1050px 1fr;
+    grid-template-rows: 250px 650px 100px;
+}
+
+.about-our-story-s_p-title-container {
+    display: grid;
+    grid-area: 1 / 1 / 2 / -1;
+    justify-content: center;
+    padding: 30px 0 0 0px;
+}
+
+.about-our-story-s_p-title-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-our-story-s_p-title-higher {
+    font-size: 80px;
+    font-family: 'Allura', sans-serif;
+    color: var(--text-heading);
+    font-weight: 450;
+    letter-spacing: .5px;
+}
+
+.about-our-story-s_p-title-medium {
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+} 
+
+.about-our-story-s_p-title-lower-text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.about-our-story-s_p-title-lower-text {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--text-landing);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.about-our-story-s_p-our-journey-container {
+    display: grid;
+    grid-area: 2 / 2 / 3 / 3;
+    margin-top: 25px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.about-our-story-s_p-our-journey-content {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.about-our-story-s_p-our-beginning-container {
+    margin-bottom: 50px;
+}
+
+.about-our-story-s_p-local-favorite-container {
+    margin-bottom: 65px;
+}
+
+.about-our-story-s_p-national-recognition-container {
+    margin-bottom: 60px;
+}
+
+.about-our-story-s_p-date {
+    font-size: 33px;
+}
+
+.about-our-story-s_p-title {
+    font-size: 23px;
+    margin: 3px 0;
+}
+
+.about-our-story-s_p-journey-text {
+    font-size: 18px;
+}
+
+.be-part-of-our-story-s_p-btn-container {
+    display: grid;
+    grid-area: 3 / 1 / -1 / -1;
+    justify-content: center;
+    align-items: end;
+    margin: 0 30px 25px 0;
+}
+
+.be-part-of-our-story-s_p-btn {
+    align-items: center;
+    position: relative;
+    text-align: start;
+    background-color: var(--btn-primary);
+    color: var(--text-light);
+    height: 45px;
+    width: 320px;
+    padding: 0 12px 0 50px;
+    border-radius: 18px;
+    font-size: 20px;
+    font-family: 'Montserrat', sans-serif;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+    transition: all .2s ease;
+}
+
+.be-part-of-our-story-s_p-btn::after {
+    content: '';
+    width: 34px;
+    height: 30px;
+    flex-shrink: 0;
+    background-color: currentColor;
+    mask-image: url(/src/images/svg/narrow-icon.svg);
+    -webkit-mask-image: url(/src/images/svg/narrow-icon.svg);
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    position: absolute;
+    right: 10px;
+    top: 9px;
+    transition: all .2s ease;
+}
+
+.be-part-of-our-story-s_p-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
+}
+
+.be-part-of-our-story-s_p-btn:active {
+    transform: scale(0.97);
 }
