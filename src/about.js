@@ -165,3 +165,98 @@ export function renderAboutOurStoryFirstPartPage(content) {
 
     content.appendChild(aboutOurStoryContainer);
 }
+
+export function renderAboutOurStorySecondPage(content) {
+    content.innerHTML = '';
+
+    //S_P === Second Page
+    const AboutOurStoryContainer = createElement('div', 'about-our-story-s_p-container');
+
+    const aboutOurStoryContent = createElement('div', 'about-our-story-s_p-content');
+
+    const aboutOurStoryTitleContainer = createElement('div', 'about-our-story-s_p-title-container');
+
+    const aboutOurStoryTitleHigher = createElement('h1', 'about-our-story-s_p-title-higher', 'Our Story');
+    const aboutOurStoryTitleMedium = createElement('h2', 'about-our-story-s_p-title-medium', 'A Journey of Passion and Dedication');
+
+    const aboutOurStoryTitleLowerTextContainer = createElement('div', 'about-our-story-s_p-title-lower-text-container');
+
+    const aboutOurStoryTitleLowerFirstText = createElement('p', 'about-our-story-s_p-title-lower-text', 'From a small café in Leiria to a beloved meeting place, our story is one of passion,');
+    const aboutOurStoryTitleLowerSecondText = createElement('p', 'about-our-story-s_p-title-lower-text', 'good coffee, and the people who makes it special.');
+
+    const aboutOurStoryOurJourneyContainer = createElement('div', 'about-our-story-s_p-our-journey-container');
+
+    const aboutOurStoryOurJourneyContent = createElement('div', 'about-our-story-s_p-our-journey-content');
+
+    const aboutOurStoryOurBeginningContainer = createElement('div', 'about-our-story-s_p-our-beginning-container');
+    
+    const aboutOurStoryOurBeginningContent  = createElement('div', 'about-our-story-s_p-our-beginning-content');
+
+    const aboutOurStoryOurBeginningDate = createElement('h2', 'about-our-story-s_p-date', '2011');
+    const aboutOurStoryOurBeginningTitle = createElement('h3', 'about-our-story-s_p-title', 'Our Beginning');
+    const aboutOurStoryOurBeginningHigherText = createElement('p', 'about-our-story-s_p-journey-text', 'Café opened its doors in Leiria, with a simple dream:');
+    const aboutOurStoryOurBeginningLowerText = createElement('p', 'about-our-story-s_p-journey-text', 'to bting people together over great coffee.');
+
+    const aboutOurStoryLocalFavoriteContainer  = createElement('div', 'about-our-story-s_p-local-favorite-container');
+
+    const aboutOurStoryLocalFavoriteContent  = createElement('div', 'about-our-story-s_p-local-favorite-content');
+
+    const aboutOurStoryLocalFavoriteDate = createElement('h2', 'about-our-story-s_p-date', '2015');
+    const aboutOurStoryLocalFavoriteTitle = createElement('h3', 'about-our-story-s_p-title', 'A Local Favorite');
+    const aboutOurStoryLocalFavoriteHigherText = createElement('p', 'about-our-story-s_p-journey-text', 'Thanks to our amazing customers, we became');
+    const aboutOurStoryLocalFavoriteLowerText = createElement('p', 'about-our-story-s_p-journey-text', `Leiria's #1 cafe, known for our quality and atmosphere.`);
+
+    const aboutOurStoryNationalRecognitionContainer  = createElement('div', 'about-our-story-s_p-national-recognition-container');
+
+    const aboutOurStoryNationalRecognitionContent  = createElement('div', 'about-our-story-s_p-national-recognition-content');
+
+    const aboutOurStoryNationalRecognitionDate = createElement('h2', 'about-our-story-s_p-date', '2019');
+    const aboutOurStoryNationalRecognitionTitle = createElement('h3', 'about-our-story-s_p-title', 'A National Recognition');
+    const aboutOurStoryNationalRecognitionHigherText = createElement('p', 'about-our-story-s_p-journey-text', 'Our café was ranked among the Top 10 cafés in Portugal,');
+    const aboutOurStoryNationalRecognitionLowerText = createElement('p', 'about-our-story-s_p-journey-text', `a milestone we're incredibly proud of.`);
+
+    const aboutOurStoryPlaceForEveryoneContainer  = createElement('div', 'about-our-story-s_p-national-recognition-container');
+
+    const aboutOurStoryPlaceForEveryoneContent  = createElement('div', 'about-our-story-s_p-national-recognition-content');
+
+    const aboutOurStoryPlaceForEveryoneDate = createElement('h2', 'about-our-story-s_p-date', '2026');
+    const aboutOurStoryPlaceForEveryoneTitle = createElement('h3', 'about-our-story-s_p-title', 'A Place For Everyone');
+    const aboutOurStoryPlaceForEveryoneHigherText = createElement('p', 'about-our-story-s_p-journey-text', `More than just a café, we're a place where friends gather,`);
+    const aboutOurStoryPlaceForEveryoneLowerText = createElement('p', 'about-our-story-s_p-journey-text', 'ideas are born, and moments last.')
+
+    const bePartOfOurStoryBtnContainer = createElement('div', 'be-part-of-our-story-s_p-btn-container');
+
+    const bePartOfOurStoryBtn = createElement('button', 'be-part-of-our-story-s_p-btn', 'Be Part of Our Story');
+
+    aboutOurStoryTitleLowerTextContainer.append(aboutOurStoryTitleLowerFirstText, aboutOurStoryTitleLowerSecondText)
+
+    aboutOurStoryTitleContainer.append(aboutOurStoryTitleHigher, aboutOurStoryTitleMedium, aboutOurStoryTitleLowerTextContainer);
+
+    aboutOurStoryOurBeginningContent.append(aboutOurStoryOurBeginningDate, aboutOurStoryOurBeginningTitle, aboutOurStoryOurBeginningHigherText, aboutOurStoryOurBeginningLowerText);
+
+    aboutOurStoryNationalRecognitionContent.append(aboutOurStoryNationalRecognitionDate, aboutOurStoryNationalRecognitionTitle, aboutOurStoryNationalRecognitionHigherText, aboutOurStoryNationalRecognitionLowerText);
+
+    aboutOurStoryLocalFavoriteContent.append(aboutOurStoryLocalFavoriteDate, aboutOurStoryLocalFavoriteTitle, aboutOurStoryLocalFavoriteHigherText, aboutOurStoryLocalFavoriteLowerText);
+
+    aboutOurStoryPlaceForEveryoneContent.append(aboutOurStoryPlaceForEveryoneDate, aboutOurStoryPlaceForEveryoneTitle, aboutOurStoryPlaceForEveryoneHigherText, aboutOurStoryPlaceForEveryoneLowerText);
+
+    aboutOurStoryOurBeginningContainer.appendChild(aboutOurStoryOurBeginningContent);
+
+    aboutOurStoryNationalRecognitionContainer.appendChild(aboutOurStoryNationalRecognitionContent);
+
+    aboutOurStoryLocalFavoriteContainer.appendChild(aboutOurStoryLocalFavoriteContent);
+
+    aboutOurStoryPlaceForEveryoneContainer.appendChild(aboutOurStoryPlaceForEveryoneContent);
+
+    aboutOurStoryOurJourneyContent.append(aboutOurStoryOurBeginningContainer, aboutOurStoryNationalRecognitionContainer, aboutOurStoryLocalFavoriteContainer, aboutOurStoryPlaceForEveryoneContainer);
+
+    aboutOurStoryOurJourneyContainer.appendChild(aboutOurStoryOurJourneyContent);
+
+    bePartOfOurStoryBtnContainer.append(bePartOfOurStoryBtn);
+
+    aboutOurStoryContent.append(aboutOurStoryTitleContainer, aboutOurStoryOurJourneyContainer, bePartOfOurStoryBtnContainer);
+
+    AboutOurStoryContainer.appendChild(aboutOurStoryContent);
+
+    content.appendChild(AboutOurStoryContainer);
+}

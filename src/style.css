@@ -1046,3 +1046,13 @@ img {
 }
 
 /* S_P === Second Page */
+
+.about-our-story-s_p-container {
+    background-image: url(./images/jpg/about-our-cafe-second-part-image.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1150px;
+    display: grid;
+    grid-template-columns: 1090px 1fr;
+    grid-template-rows: 250px 1fr;
+}
