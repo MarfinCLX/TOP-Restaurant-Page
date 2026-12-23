@@ -14,6 +14,7 @@ import coffeeCupIcon from './images/svg/coffee-cup-icon.svg';
 import peopleComunityIcon from './images/svg/people-comunity-icon.svg';
 import starWithoutBgIcon from './images/svg/star-without-bg-icon.svg';
 import coffeeCupWithoutBgIcon from './images/svg/coffee-cup-without-bg-icon.svg'
+import cancelIcon from './images/svg/cancel-icon.svg';
 
 // JPG / WEBP images
 import coffeeCupImage from './images/jpg/coffee-cup.jpg';
@@ -46,6 +47,7 @@ const images = {
     peopleComunityIcon,
     starWithoutBgIcon,
     coffeeCupWithoutBgIcon,
+    cancelIcon,
     coffeeCupImage,
     cakeImage,
     coffeeRestaurantImageInterier,

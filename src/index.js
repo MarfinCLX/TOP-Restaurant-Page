@@ -2,6 +2,7 @@ import './style.css';
 import images from './images.js';
 import renderHomePage from './home.js';
 import { renderAboutOurCafePage, renderAboutOurStoryFirstPartPage, renderAboutOurStorySecondPage, renderBePartOfOurStoryPage } from './about.js'
+import { filterItems, renderMenuPage } from './menu-page.js';
 console.log('Webpack is working!');
 
 const socialMediaNav = document.querySelector('.social-media-navigations-container');
@@ -102,6 +103,12 @@ content.addEventListener('click', (event) => {
         transitionTo(() => renderAboutOurStorySecondPage(content));
     } else if (event.target.matches('.be-part-of-our-story-s_p-btn') ) {
         transitionTo(() => renderBePartOfOurStoryPage(content));
+    } /* else if (event.target.matches('.your-story-starts-here-medium-text-btn')) {
+        transitionTo(() => renderContactPage(content)) 
+    } */ else if (event.target.matches('.home-view-menu-btn')) {
+        transitionTo(() => renderMenuPage(content)) 
+    } else if (event.target.matches('.home-view-full-menu-btn')) {
+        transitionTo(() => renderMenuPage(content)) 
     }
 });
 
