@@ -286,7 +286,7 @@ function renderVisitUs() {
     visitUsImageMakingCappuccinoContainer.classList.add('home-visit-us-image-making-cappuccino-container', 'home-visit-us-image-container');
 
     const visitUsImageMakingCappuccino = document.createElement('img');
-    visitUsImageMakingCappuccino.src = images.makingCappuccinoImage;
+    visitUsImageMakingCappuccino.src = images.makingCappuccinoImage_1;
     visitUsImageMakingCappuccino.alt = 'Making Cappuccino Image';
     visitUsImageMakingCappuccino.classList.add('home-visit-us-image-making-cappuccino', 'home-visit-us-image');
 

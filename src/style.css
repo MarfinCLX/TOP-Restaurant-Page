@@ -45,11 +45,24 @@ html, body {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
-button {
+button:not(.navigation-btn) {
     border: none;
-    background-color: transparent;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+    background-color: var(--btn-primary);
+    color: var(--text-light);
     cursor: pointer;
+    transition: all .2s ease;
 }
+
+button:hover:not(.navigation-btn) {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+button:active:not(.navigation-btn) {
+    transform: scale(0.97);
+}
+
 
 p {
     letter-spacing: 0.5px;
@@ -201,16 +214,20 @@ img {
 
 .navigation-btn {
     margin-right: 35px;
+    background-color: transparent;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 17px;
     letter-spacing: 0.3px;
     font-weight: 600;
     text-transform: uppercase;
+    box-shadow: none;
+    border: none;
+    cursor: pointer;
     transition: 0.2s ease-in;
 }
 
 .navigation-btn:hover {
-    transform: scale(1.05);
+    transform: scale(1.06);
     text-shadow: 0 0 7px rgba(0, 0, 0, 0.2);
 }
 
@@ -236,19 +253,7 @@ img {
     font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
     padding: 10px;
-    background-color: var(--btn-primary);
-    color: var(--text-light);
     border-radius: 12px;
-    transition: all 0.2s ease-in;
-}
-
-.order-online-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
-}
-
-.order-online-btn:active {
-    transform: scale(0.96);
 }
 
 .follow-us-icon {
@@ -320,8 +325,6 @@ img {
 }
 
 .subscribe-btn {
-    background-color: var(--btn-primary);
-    color: var(--text-light);
     margin-left: 12px;
     width: 150px;
     height: 45px;
@@ -331,16 +334,6 @@ img {
     font-size: 17px;
     font-weight: 650;
     text-transform: uppercase;
-    transition: all 0.2s ease;
-}
-
-.subscribe-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
-}
-
-.subscribe-btn:active {
-    transform: scale(0.97);
 }
 
 .follow-us-text {
@@ -443,8 +436,6 @@ img {
 }
 
 .home-view-menu-btn {
-    background-color: var(--btn-primary);
-    color: var(--text-light);
     font-size: 19px;
     font-weight: 550;
     letter-spacing: 0.15px;
@@ -455,17 +446,6 @@ img {
     height: 62px;
     border-radius: 25px;
     text-align: center;
-    transition: all 0.2s ease;
-}
-
-.home-view-menu-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 6px rgba(0, 0, 0, 0.4);
-}
-
-.home-view-menu-btn:active {
-    transform: scale(0.98);
-    box-shadow: 0 0 6px rgba(0, 0, 0, 0.4);
 }
 
 .home-why-choose-us-container, .home-our-menu-highlights-container {
@@ -551,8 +531,6 @@ img {
 
 .home-why-choose-us-about-btn {
     margin: 20px 0 35px;
-    background-color: var(--btn-primary);
-    color: var(--text-light);
     text-transform: uppercase;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-weight: 550;
@@ -561,16 +539,6 @@ img {
     height: 35px;
     border-radius: 28px;
     text-align: center;
-    transition: all 0.2s ease;
-}
-
-.home-why-choose-us-about-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
-}
-
-.home-why-choose-us-about-btn:active {
-    transform: scale(.97);
 }
 
 .home-our-menu-highlights-container {
@@ -656,8 +624,6 @@ img {
 }
 
 .home-view-full-menu-btn {
-    background-color: var(--btn-primary);
-    color: var(--text-light);
     width: 185px;
     height: 50px;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
@@ -667,16 +633,6 @@ img {
     padding: 10px 20px;
     border-radius: 19px;
     margin-bottom: 30px;
-    transition: all 0.2s ease;
-}
-
-.home-view-full-menu-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
-}
-
-.home-view-full-menu-btn:active {
-    transform: scale(0.97);
 }
 
 .home-visit-us-container {
@@ -721,8 +677,6 @@ img {
 }
 
 .home-find-our-location-btn {
-    background-color: var(--btn-primary);
-    color: var(--text-light);
     text-transform: uppercase;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-weight: 600;
@@ -730,16 +684,6 @@ img {
     width: 220px;
     height: 50px;
     border-radius: 13px;
-    transition: all 0.2s ease;
-}
-
-.home-find-our-location-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
-}
-
-.home-find-our-location-btn:active {
-    transform: scale(0.97);
 }
 
 /* ABOUT SECTION */
@@ -794,8 +738,6 @@ img {
 .about-our-cafe-btn {
     margin-top: 25px;
     text-align: center;
-    background-color: var(--btn-primary);
-    color: var(--text-light);
     font-family: 'Montserrat', sans-serif;
     font-size: 16.7px;
     font-weight: 650;
@@ -803,16 +745,6 @@ img {
     width: 180px;
     height: 47px;
     border-radius: 20px;
-    transition: all .2s ease;
-}
-
-.about-our-cafe-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
-}
-
-.about-our-cafe-btn:active {
-    transform: scale(0.97);
 }
 
 /* F_P === First Page */
@@ -957,7 +889,7 @@ img {
     font-weight: 500;
     font-size: 18px;
     margin-top: 2px;
-
+    text-align: center;
 }
 
 .about-our-story-f_p-since-year-lower-text {
@@ -1007,18 +939,13 @@ img {
 .more-of-our-story-f_p-btn {
     display: inline-flex;
     align-items: center;
-    justify-content: start;
     position: relative;
-    background-color: var(--btn-primary);
-    color: var(--text-light);
     height: 45px;
     width: 290px;
     padding: 12px 0 12px 40px;
     border-radius: 18px;
     font-size: 20px;
     font-family: 'Montserrat', sans-serif;
-    box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
-    transition: all .2s ease;
 }
 
 .more-of-our-story-f_p-btn::after {
@@ -1034,15 +961,6 @@ img {
     position: absolute;
     right: 18px;
     transition: all .2s ease;
-}
-
-.more-of-our-story-f_p-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
-}
-
-.more-of-our-story-f_p-btn:active {
-    transform: scale(0.97);
 }
 
 /* S_P === Second Page */
@@ -1147,19 +1065,14 @@ img {
 }
 
 .be-part-of-our-story-s_p-btn {
-    align-items: center;
     position: relative;
     text-align: start;
-    background-color: var(--btn-primary);
-    color: var(--text-light);
     height: 45px;
     width: 320px;
     padding: 0 12px 0 50px;
     border-radius: 18px;
     font-size: 20px;
     font-family: 'Montserrat', sans-serif;
-    box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
-    transition: all .2s ease;
 }
 
 .be-part-of-our-story-s_p-btn::after {
@@ -1175,14 +1088,4 @@ img {
     position: absolute;
     right: 10px;
     top: 9px;
-    transition: all .2s ease;
-}
-
-.be-part-of-our-story-s_p-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
-}
-
-.be-part-of-our-story-s_p-btn:active {
-    transform: scale(0.97);
 }
