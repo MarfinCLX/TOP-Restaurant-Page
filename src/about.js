@@ -251,4 +251,118 @@ export function renderAboutOurStorySecondPage(content) {
 
 export function renderBePartOfOurStoryPage(content) {
     content.innerHTML = '';
+
+    const bePartOfOurStoryContainer = createElement('div', 'be-part-of-our-story-container');
+
+    const bePartOfOurStoryContent = createElement('div', 'be-part-of-our-story-content');
+
+    const bePartOfOurStoryTitleContainer = createElement('div', 'be-part-of-our-story-title-container');
+
+    const bePartOfOurStoryTitle = createElement('h1', 'be-part-of-our-story-title', 'Be Part of Our Story');
+
+    const bePartOfOurStorySubtitle = createElement('h2', 'be-part-of-our-story-subtitle', `Every cup has a story. What's yours?`);
+
+    const bePartOfOurStoryMiniIntroHigher = createElement('p', 'be-part-of-our-story-mini-intro', 'Since 2011, our café has been more than just a place for coffee.');
+    const bePartOfOurStoryMiniIntroLower = createElement('p', 'be-part-of-our-story-mini-intro', `It's a place where friendships begin, memories are made, and every guest becomes part of our journey.`);
+
+    const bePartOfOurStoryCardsContainer = createElement('div', 'be-part-of-our-story-cards-container');
+
+    const bePartOfOurStoryOurCoffeeCardContainer = createElement('div', 'be-part-of-our-story-our-coffee-card-container');
+
+    const bePartOfOurStoryOurCoffeeCardImageContainer = createElement('div', 'be-part-of-our-story-our-coffee-card-img-container');
+
+    const bePartOfOurStoryOurCoffeeImage = createImg(images.makingCappuccinoImage_2, 'Making Cappucino Image', 'be-part-of-our-story-our-coffee-img');
+
+    const bePartOfOurStoryOurCoffeeSvgContainer = createElement('div', 'be-part-of-our-story-our-coffee-svg-container');
+
+    const bePartOfOurStoryOurCoffeeSvg = createImg(images.coffeeCupIcon, 'Our Coffee SVG', 'be-part-of-our-story-our-coffee-svg');
+
+    const bePartOfOurStoryOurCoffeeTextContainer = createElement('div', 'be-part-of-our-story-our-coffee-text-container');
+
+    const bePartOfOurStoryOurCoffeeTextHigher = createElement('p', 'be-part-of-our-story-card-text-higher', 'Our Coffee');
+    const bePartOfOurStoryOurCoffeeTextLower = createElement('p', 'be-part-of-our-story-card-text-lower', 'Every cup is made with passion.');
+
+    const bePartOfOurStoryOurPeopleCardContainer = createElement('div', 'be-part-of-our-story-our-people-card-container');
+
+    const bePartOfOurStoryOurPeopleImageContainer = createElement('div', 'be-part-of-our-story-our-people-img-container');
+
+    const bePartOfOurStoryOurPeopleImage = createImg(images.peoplesInOurCafe, 'Our People', 'be-part-of-our-story-our-people-img');
+
+    const bePartOfOurStoryOurPeopleSvgContainer = createElement('div', 'be-part-of-our-story-our-people-svg-container');
+
+    const bePartOfOurStoryOurPeopleSvg = createImg(images.peopleComunityIcon, 'People Comunity SVG', 'be-part-of-our-story-our-people-svg');
+
+    const bePartOfOurStoryOurPeopleTextContainer = createElement('div', 'be-part-of-our-story-our-people-text-container');
+
+    const bePartOfOurStoryOurPeopleTextHigher = createElement('p', 'be-part-of-our-story-card-text-higher', 'Our People');
+    const bePartOfOurStoryOurPeopleTextLower = createElement('p', 'be-part-of-our-story-card-text-lower', 'The heart of everything we do.');
+
+    const bePartOfOurStoryOurMomentsCardContainer = createElement('div', 'be-part-of-our-story-our-moments-card-container');
+
+    const bePartOfOurStoryOurMomentsImageContainer = createElement('div', 'be-part-of-our-story-our-moments-img-container');
+
+    const bePartOfOurStoryOurMomentsImage = createImg(images.ourMoments, 'Our Moments', 'be-part-of-our-story-our-moments-image');
+
+    const bePartOfOurStoryOurMomentsSvgContainer = createElement('div', 'be-part-of-our-story-our-moments-svg-container');
+
+    const bePartOfOurStoryOurMomentsSvg = createImg(images.starWithoutBgIcon, 'Our Moments SVG', 'be-part-of-our-story-our-moments-svg');
+
+    const bePartOfOurStoryOurMomentsTextContainer = createElement('div', 'be-part-of-our-story-our-moments-text-container');
+
+    const bePartOfOurStoryOurMomentsTextHigher = createElement('p', 'be-part-of-our-story-card-text-higher', 'Our Moments');
+    const bePartOfOurStoryOurMomentsTextLower = createElement('p', 'be-part-of-our-story-card-text-lower', 'Litle moments, lasting memories.');
+
+    const yourStoryStartsHereContainer = createElement('div', 'your-story-starts-here-container');
+
+    const yourStoryStartsHereLeftText = createElement('p', 'be-part-of-our-story-left-text', 'More than a café.');
+
+    const yourStoryStartsHereMediumTextContainer = createElement('div', 'your-story-starts-here-medium-text-container');
+    
+    const yourStoryStartsHereMediumTextTitle = createElement('h1', 'your-story-starts-here-medium-text-title', 'Your Story Starts Here.');
+
+    const yourStoryStartsHereMediumTextSubtitle = createElement('h2', 'your-story-starts-here-medium-text-subtitle', 'Come visit us and become part of our journey.');
+
+    const yourStoryStartsHereMediumTextBtn = createElement('button', 'your-story-starts-here-medium-text-btn', 'Visit Our Café');
+
+    const yourStoryStartsHereMediumTextSignature = createElement('p', 'your-story-starts-here-medium-text-signature', 'Leiria, Portugal • Since 2011');
+
+    const yourStoryStartsHereCoffeeCupSvg = createImg(images.coffeeCupIcon, 'Coffee Cup SVG', 'your-story-starts-here-coffee-cup-svg');
+
+    bePartOfOurStoryTitleContainer.append(bePartOfOurStoryTitle, bePartOfOurStorySubtitle, bePartOfOurStoryMiniIntroHigher, bePartOfOurStoryMiniIntroLower);
+
+    bePartOfOurStoryOurCoffeeCardImageContainer.appendChild(bePartOfOurStoryOurCoffeeImage);
+
+    bePartOfOurStoryOurCoffeeSvgContainer.appendChild(bePartOfOurStoryOurCoffeeSvg);
+
+    bePartOfOurStoryOurCoffeeTextContainer.append(bePartOfOurStoryOurCoffeeTextHigher, bePartOfOurStoryOurCoffeeTextLower);
+
+    bePartOfOurStoryOurCoffeeCardContainer.append(bePartOfOurStoryOurCoffeeCardImageContainer, bePartOfOurStoryOurCoffeeSvgContainer, bePartOfOurStoryOurCoffeeTextContainer);
+
+    bePartOfOurStoryOurPeopleImageContainer.appendChild(bePartOfOurStoryOurPeopleImage);
+
+    bePartOfOurStoryOurPeopleSvgContainer.appendChild(bePartOfOurStoryOurPeopleSvg);
+
+    bePartOfOurStoryOurPeopleTextContainer.append(bePartOfOurStoryOurPeopleTextHigher, bePartOfOurStoryOurPeopleTextLower);
+
+    bePartOfOurStoryOurPeopleCardContainer.append(bePartOfOurStoryOurPeopleImageContainer,  bePartOfOurStoryOurPeopleSvgContainer, bePartOfOurStoryOurPeopleTextContainer);
+
+    bePartOfOurStoryOurMomentsImageContainer.appendChild(bePartOfOurStoryOurMomentsImage);
+
+    bePartOfOurStoryOurMomentsSvgContainer.appendChild(bePartOfOurStoryOurMomentsSvg);
+
+    bePartOfOurStoryOurMomentsTextContainer.append(bePartOfOurStoryOurMomentsTextHigher, bePartOfOurStoryOurMomentsTextLower);
+
+    bePartOfOurStoryOurMomentsCardContainer.append(bePartOfOurStoryOurMomentsImageContainer,  bePartOfOurStoryOurMomentsSvgContainer, bePartOfOurStoryOurMomentsTextContainer);
+
+    bePartOfOurStoryCardsContainer.append(bePartOfOurStoryOurCoffeeCardContainer, bePartOfOurStoryOurPeopleCardContainer, bePartOfOurStoryOurMomentsCardContainer);
+
+    yourStoryStartsHereMediumTextContainer.append(yourStoryStartsHereMediumTextTitle, yourStoryStartsHereMediumTextSubtitle, yourStoryStartsHereMediumTextBtn, yourStoryStartsHereMediumTextSignature);
+
+    yourStoryStartsHereContainer.append(yourStoryStartsHereLeftText, yourStoryStartsHereMediumTextContainer, yourStoryStartsHereCoffeeCupSvg);
+
+    bePartOfOurStoryContent.append(bePartOfOurStoryTitleContainer, bePartOfOurStoryCardsContainer, yourStoryStartsHereContainer);
+
+    bePartOfOurStoryContainer.appendChild(bePartOfOurStoryContent);
+
+    content.appendChild(bePartOfOurStoryContainer);
 }

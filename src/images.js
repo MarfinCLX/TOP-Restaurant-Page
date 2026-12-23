@@ -10,6 +10,9 @@ import rightBranchLeavesIcon from './images/svg/right-branch-leaves-icon.svg';
 import cupIcon from './images/svg/cup-icon.svg';
 import starIcon from './images/svg/star-icon.svg';
 import calendarIcon from './images/svg/calendar-icon.svg';
+import coffeeCupIcon from './images/svg/coffee-cup-icon.svg';
+import peopleComunityIcon from './images/svg/people-comunity-icon.svg';
+import starWithoutBgIcon from './images/svg/star-without-bg-icon.svg';
 
 // JPG / WEBP images
 import coffeeCupImage from './images/jpg/coffee-cup.jpg';
@@ -23,6 +26,8 @@ import cofeRestaurantInteriorImage from './images/jpg/cofe-interior.jpg';
 import cofeRestaurantExteriorImage from './images/jpg/cofe-exterior.jpg';
 import makingCappuccinoImage_1 from './images/jpg/making-cappuccino.jpg';
 import makingCappuccinoImage_2 from './images/jpg/making-cappucino-image.jpg';
+import ourMoments from './images/jpg/our-moments-image.jpg';
+import peoplesInOurCafe from './images/jpg/peoples-in-cafe-image.jpg';
 
 const images = {
     facebookIcon,
@@ -36,6 +41,9 @@ const images = {
     cupIcon,
     starIcon,
     calendarIcon,
+    coffeeCupIcon,
+    peopleComunityIcon,
+    starWithoutBgIcon,
     coffeeCupImage,
     cakeImage,
     coffeeRestaurantImageInterier,
@@ -46,6 +54,9 @@ const images = {
     cofeRestaurantInteriorImage,
     cofeRestaurantExteriorImage,
     makingCappuccinoImage_1,
+    makingCappuccinoImage_2,
+    ourMoments,
+    peoplesInOurCafe,
 }
 
 export default images;
