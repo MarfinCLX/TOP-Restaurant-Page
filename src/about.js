@@ -83,7 +83,7 @@ export function renderAboutOurStoryFirstPartPage(content) {
 
     const aboutOurStoryTextMediumContainer = createElement('div', 'about-our-story_f_p-text-medium-container');
 
-    const aboutOurStoryTextMediumP = createElement('p', 'about-our-story-f_p-text-medium-p', "Since then, we've grown into one of the most belovew cafés in the city,");
+    const aboutOurStoryTextMediumP = createElement('p', 'about-our-story-f_p-text-medium-p', "Since then, we've grown into one of the most beloved cafés in the city,");
     const aboutOurStoryTextMediumP_Bold = createElement('p', 'about-our-story-f_p-text-medium-p', 'recognized as the best in Leiria and one of the top of cafés in Portugal.');
 
     const aboutOurStoryTextLowerContainer = createElement('div', 'about-our-story_f_p-text-lower-container');
@@ -301,7 +301,7 @@ export function renderBePartOfOurStoryPage(content) {
 
     const bePartOfOurStoryOurMomentsImageContainer = createElement('div', 'be-part-of-our-story-our-moments-img-container');
 
-    const bePartOfOurStoryOurMomentsImage = createImg(images.ourMoments, 'Our Moments', 'be-part-of-our-story-our-moments-image');
+    const bePartOfOurStoryOurMomentsImage = createImg(images.ourMoments, 'Our Moments', 'be-part-of-our-story-our-moments-img');
 
     const bePartOfOurStoryOurMomentsSvgContainer = createElement('div', 'be-part-of-our-story-our-moments-svg-container');
 
@@ -310,11 +310,11 @@ export function renderBePartOfOurStoryPage(content) {
     const bePartOfOurStoryOurMomentsTextContainer = createElement('div', 'be-part-of-our-story-our-moments-text-container');
 
     const bePartOfOurStoryOurMomentsTextHigher = createElement('p', 'be-part-of-our-story-card-text-higher', 'Our Moments');
-    const bePartOfOurStoryOurMomentsTextLower = createElement('p', 'be-part-of-our-story-card-text-lower', 'Litle moments, lasting memories.');
+    const bePartOfOurStoryOurMomentsTextLower = createElement('p', 'be-part-of-our-story-card-text-lower', 'Little moments, lasting memories.');
 
     const yourStoryStartsHereContainer = createElement('div', 'your-story-starts-here-container');
 
-    const yourStoryStartsHereLeftText = createElement('p', 'be-part-of-our-story-left-text', 'More than a café.');
+    const yourStoryStartsHereLeftText = createElement('p', 'your-story-starts-here-left-text', 'More than a café.');
 
     const yourStoryStartsHereMediumTextContainer = createElement('div', 'your-story-starts-here-medium-text-container');
     
@@ -326,7 +326,7 @@ export function renderBePartOfOurStoryPage(content) {
 
     const yourStoryStartsHereMediumTextSignature = createElement('p', 'your-story-starts-here-medium-text-signature', 'Leiria, Portugal • Since 2011');
 
-    const yourStoryStartsHereCoffeeCupSvg = createImg(images.coffeeCupIcon, 'Coffee Cup SVG', 'your-story-starts-here-coffee-cup-svg');
+    const yourStoryStartsHereCoffeeCupSvg = createImg(images.coffeeCupWithoutBgIcon, 'Coffee Cup SVG', 'your-story-starts-here-coffee-cup-svg');
 
     bePartOfOurStoryTitleContainer.append(bePartOfOurStoryTitle, bePartOfOurStorySubtitle, bePartOfOurStoryMiniIntroHigher, bePartOfOurStoryMiniIntroLower);
 
