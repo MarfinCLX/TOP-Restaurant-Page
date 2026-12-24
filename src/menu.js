@@ -16,7 +16,7 @@ export const menuItems = [
         description: 'A delicious chocolate Swiss roll cake with a light and airy texture.',
         price: '€4.00',
         featured: true,
-        type: 'dessert',
+        type: 'desserts',
     }, {
         name: 'Chicken Sandwich',
         class : 'chicken-sandwich',

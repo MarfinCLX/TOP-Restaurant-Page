@@ -96,6 +96,9 @@ homeNavBtn.addEventListener('click', () => transitionTo(() => renderHomePage(con
 const aboutNavBtn = document.querySelector('.about-navigation-btn');
 aboutNavBtn.addEventListener('click', () => transitionTo(() => renderAboutOurCafePage(content)));
 
+const menuNavBtn = document.querySelector('.menu-navigation-btn');
+menuNavBtn.addEventListener('click', () => transitionTo(() => renderMenuPage(content)));
+
 content.addEventListener('click', (event) => {
     if (event.target.matches('.about-our-cafe-btn')) {
         transitionTo(() => renderAboutOurStoryFirstPartPage(content));
@@ -111,4 +114,3 @@ content.addEventListener('click', (event) => {
         transitionTo(() => renderMenuPage(content)) 
     }
 });
-

@@ -5,18 +5,18 @@ import { createElement, createInput, createImg } from './about.js'
 export function filterItems(filterType, container) {
     container.innerHTML = '';
 
-    const filteredItems = menuItems.filter(item => item.filterType === filterType);
+    const filteredItems = filterType === 'all' ? menuItems : menuItems.filter(item => item.type === filterType);
     filteredItems.forEach(item => {
-        const productContainer = createElement('div', `menu-page-${item.class}-product-container`);
+        const productContainer = createElement('div', `menu-page-product-container`);
 
-        const productImageContainer = createElement('div', `menu-page-${item.class}-product-img-container`);
+        const productImageContainer = createElement('div', `menu-page-product-img-container`);
 
-        const productImage = createImg(item.image, `${item.name} Image`, `menu-page-${item.class}-product-img`);
+        const productImage = createImg(item.image, `${item.name} Image`, `menu-page-product-img`);
 
-        const productTextContainer = createElement('div', `menu-page-${item.class}-product-text-container`);
+        const productTextContainer = createElement('div', `menu-page-product-text-container`);
 
-        const productName = createElement('p', `menu-page-${item.class}-product-name`, `${item.name}`);
-        const productPrice = createElement('p', `menu-page-${item.class}-product-price`, `€${item.price}`);
+        const productName = createElement('p', `menu-page-product-name`, `${item.name}`);
+        const productPrice = createElement('p', `menu-page-product-price`, `${item.price}`);
 
         productImageContainer.appendChild(productImage);
 
@@ -45,25 +45,25 @@ export function renderMenuPage(content) {
 
     const menuPageFilterBtnsContainer = createElement('div', 'menu-page-filter-btn-container');
 
-    const menuPageFilterAllBtn = createElement('button', 'menu-page-filter-btn');
-    const menuPageFilterCoffeeBtn = createElement('button', 'menu-page-filter-btn');
-    const menuPageFilterPastriesBtn = createElement('button', 'menu-page-filter-btn');
-    const menuPageFilterDessertsBtn = createElement('button', 'menu-page-filter-btn');
-    const menuPageFilterBeveragesBtn = createElement('button', 'menu-page-filter-btn');
+    const menuPageFilterAllBtn = createElement('button', 'menu-page-filter-btn', 'All items');
+    const menuPageFilterCoffeeBtn = createElement('button', 'menu-page-filter-btn', 'Coffee');
+    const menuPageFilterPastriesBtn = createElement('button', 'menu-page-filter-btn', 'Pastries');
+    const menuPageFilterDessertsBtn = createElement('button', 'menu-page-filter-btn', 'Desserts');
+    const menuPageFilterBeveragesBtn = createElement('button', 'menu-page-filter-btn', 'Beverages');
 
     const menuPageProductsContent = createElement('div', 'menu-page-products-content');
 
     menuItems.forEach(item => {
-        const productContainer = createElement('div', `menu-page-${item.class}-product-container`);
+        const productContainer = createElement('div', `menu-page-product-container`);
 
         const productImageContainer = createElement('div', `menu-page-${item.class}-product-img-container`);
 
-        const productImage = createImg(item.image, `${item.name} Image`, `menu-page-${item.class}-product-img`);
+        const productImage = createImg(item.image, `${item.name} Image`, `menu-page-product-img`);
 
-        const productTextContainer = createElement('div', `menu-page-${item.class}-product-text-container`);
+        const productTextContainer = createElement('div', `menu-page-product-text-container`);
 
-        const productName = createElement('p', `menu-page-${item.class}-product-name`, `${item.name}`);
-        const productPrice = createElement('p', `menu-page-${item.class}-product-price`, `${item.price}`);
+        const productName = createElement('p', `menu-page-product-name`, `${item.name}`);
+        const productPrice = createElement('p', `menu-page-product-price`, `${item.price}`);
 
         productImageContainer.appendChild(productImage);
 
@@ -74,19 +74,18 @@ export function renderMenuPage(content) {
         menuPageProductsContent.appendChild(productContainer);
     });
 
-    const menuPageSpecialOfterContainer = createElement('div', 'menu-page-special-ofter-container');
+    const menuPageSpecialOfferContainer = createElement('div', 'menu-page-special-offer-container');
 
-    const menuPageSpecialOfterTextContainer = createElement('div', 'menu-page-special-ofter-text-container');
+    const menuPageSpecialOfferTextContainer = createElement('div', 'menu-page-special-offer-text-container');
 
-    const menuPageSpecialOfterTitle = createElement('h2', 'menu-page-special-offer-title', 'Special Ofter');
-    const menuPageSpecialOfterSubtitleHigher = createElement('h3', 'menu-page-special-offer', 'Get 20% Off');
-    const menuPageSpecialOfterSubtitleLower = createElement('h3', 'menu-page-special-offer-subtitle', 'on Our Pastries');
-    const menuPageSpecialOfterAbout = createElement('p', 'menu-page-special-offer-about', 'Because life is better with sweeets.');
+    const menuPageSpecialOfferTitle = createElement('h2', 'menu-page-special-offer-title', 'Special Offer');
+    const menuPageSpecialOfferSubtitleHigher = createElement('h3', 'menu-page-special-offer-subtitle', 'Get 20% Off');
+    const menuPageSpecialOfferSubtitleLower = createElement('h3', 'menu-page-special-offer-subtitle', 'on Our Pastries');
+    const menuPageSpecialOfferAbout = createElement('p', 'menu-page-special-offer-about', 'Because life is better with sweeets.');
     const menuPageOrderNowBtn = createElement('button', 'menu-page-order-now-btn', 'Order Now');
 
-    const menuPageCancelBtnContainer = createElement('div', 'menu-page-special-ofter-cancel-svg-container');
+    const menuPageCancelBtnContainer = createElement('div', 'menu-page-special-Offer-cancel-svg-container');
 
-    const menuPageCancelBtn = createElement('button', 'menu-page-cancel-btn');
     const menuPageCancelSvg = createImg(images.cancelIcon, 'Cancel Button', 'menu-page-cancel-svg');
 
     menuPageLandingTextContainer.append(menuPageLandingTextOurMenu, menuPageLandingTextTitle, menuPageLandingTextSubtitle, menuPageLandingTextAbout, menuPageOrderOnlineBtn);
@@ -97,14 +96,56 @@ export function renderMenuPage(content) {
 
     menuPageProductsContainer.append(menuPageFilterBtnsContainer, menuPageProductsContent);
 
-    menuPageCancelBtn.appendChild(menuPageCancelSvg);
+    menuPageSpecialOfferTextContainer.append(menuPageSpecialOfferTitle, menuPageSpecialOfferSubtitleHigher, menuPageSpecialOfferSubtitleLower, menuPageSpecialOfferAbout, menuPageOrderNowBtn);
 
-    menuPageCancelBtnContainer.appendChild(menuPageCancelBtn);
+    menuPageCancelBtnContainer.appendChild(menuPageCancelSvg);
 
-    menuPageSpecialOfterTextContainer.append(menuPageSpecialOfterTitle, menuPageSpecialOfterSubtitleHigher, menuPageSpecialOfterSubtitleLower, menuPageSpecialOfterAbout, menuPageOrderNowBtn, menuPageCancelBtnContainer);
+    menuPageSpecialOfferContainer.append(menuPageSpecialOfferTextContainer, menuPageCancelBtnContainer);
 
-    menuPageSpecialOfterContainer.appendChild(menuPageSpecialOfterTextContainer);
+    content.append(menuPageLandingContainer,  menuPageProductsContainer, menuPageSpecialOfferContainer);
 
-    content.append(menuPageLandingContainer,  menuPageProductsContainer, menuPageSpecialOfterContainer);
+     const allBtns = [
+        menuPageFilterAllBtn, 
+        menuPageFilterCoffeeBtn, 
+        menuPageFilterPastriesBtn, 
+        menuPageFilterDessertsBtn,
+        menuPageFilterBeveragesBtn
+     ];
+
+     function setActiveBtn(targetBtn) {
+        allBtns.forEach((btn) => btn.classList.remove('chosen'));
+        targetBtn.classList.add('chosen');
+     }
+
+    setActiveBtn(menuPageFilterAllBtn);
+    filterItems('all', menuPageProductsContent);
+
+     menuPageFilterAllBtn.addEventListener('click', () => {
+        setActiveBtn(menuPageFilterAllBtn);
+        filterItems('all', menuPageProductsContent);
+     });
+
+     menuPageFilterCoffeeBtn.addEventListener('click', () => {
+        setActiveBtn(menuPageFilterCoffeeBtn);
+        filterItems('coffee', menuPageProductsContent);
+     });
+
+     menuPageFilterPastriesBtn.addEventListener('click', () => {
+        setActiveBtn(menuPageFilterPastriesBtn);
+        filterItems('pastries', menuPageProductsContent);
+     });
+
+     menuPageFilterDessertsBtn.addEventListener('click', () => {
+        setActiveBtn(menuPageFilterDessertsBtn);
+        filterItems('desserts', menuPageProductsContent);
+     });
+
+     menuPageFilterBeveragesBtn.addEventListener('click', () => {
+        setActiveBtn(menuPageFilterBeveragesBtn);
+        filterItems('beverages', menuPageProductsContent);
+     });
+
+    menuPageCancelSvg.addEventListener('click', () => {
+        menuPageCancelSvg.closest('.menu-page-special-offer-container').classList.add('canceled');
+    });
 }
-    // const menuPage = createElement('', 'menu-page-');
