@@ -16,11 +16,12 @@ export function filterItems(filterType, container) {
         const productTextContainer = createElement('div', `menu-page-product-text-container`);
 
         const productName = createElement('p', `menu-page-product-name`, `${item.name}`);
+        const productDescription = createElement('p', `menu-page-product-description`, `${item.description}`);
         const productPrice = createElement('p', `menu-page-product-price`, `${item.price}`);
 
         productImageContainer.appendChild(productImage);
 
-        productTextContainer.append(productName, productPrice);
+        productTextContainer.append(productName, productDescription, productPrice);
 
         productContainer.append(productImageContainer, productTextContainer);
 
@@ -63,11 +64,12 @@ export function renderMenuPage(content) {
         const productTextContainer = createElement('div', `menu-page-product-text-container`);
 
         const productName = createElement('p', `menu-page-product-name`, `${item.name}`);
+        const productDescription = createElement('p', `menu-page-product-description`, `${item.description}`);
         const productPrice = createElement('p', `menu-page-product-price`, `${item.price}`);
 
         productImageContainer.appendChild(productImage);
 
-        productTextContainer.append(productName, productPrice);
+        productTextContainer.append(productName, productDescription, productPrice);
 
         productContainer.append(productImageContainer, productTextContainer);
 
