@@ -47,10 +47,15 @@ export function renderMenuPage(content) {
     const menuPageFilterBtnsContainer = createElement('div', 'menu-page-filter-btn-container');
 
     const menuPageFilterAllBtn = createElement('button', 'menu-page-filter-btn', 'All items');
+    menuPageFilterAllBtn.classList.add('menu-page-filter-all-btn');
     const menuPageFilterCoffeeBtn = createElement('button', 'menu-page-filter-btn', 'Coffee');
+    menuPageFilterCoffeeBtn.classList.add('menu-page-filter-coffee-btn');
     const menuPageFilterPastriesBtn = createElement('button', 'menu-page-filter-btn', 'Pastries');
+    menuPageFilterPastriesBtn.classList.add('menu-page-filter-pastries-btn');
     const menuPageFilterDessertsBtn = createElement('button', 'menu-page-filter-btn', 'Desserts');
+    menuPageFilterDessertsBtn.classList.add('menu-page-filter-desserts-btn');
     const menuPageFilterBeveragesBtn = createElement('button', 'menu-page-filter-btn', 'Beverages');
+    menuPageFilterBeveragesBtn.classList.add('menu-page-filter-beverages-btn');
 
     const menuPageProductsContent = createElement('div', 'menu-page-products-content');
 

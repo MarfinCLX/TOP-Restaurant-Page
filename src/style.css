@@ -1287,7 +1287,7 @@ img {
     -webkit-mask-size: contain;
     position: absolute;
     right: 15px;
-    top: 5px;
+    top: 4px;
 }
 
 .your-story-starts-here-medium-text-signature {
@@ -1366,11 +1366,13 @@ img {
 }
 
 .menu-page-filter-btn {
+    position: relative;
     background-color: transparent;
     border: 1px solid #a8a86d;
     box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
-    width: 110px;
-    height: 35px;
+    width: 145px;
+    height: 40px;
+    padding: 0 20px 0 35px;
     border-radius: 20px;
     font-size: 20px;
     color: var(--text-heading);
@@ -1390,6 +1392,75 @@ img {
     background-color: var(--text-landing);
     color: var(--text-light);
 }
+
+.menu-page-filter-all-btn::before, .menu-page-filter-coffee-btn::before,
+.menu-page-filter-pastries-btn::before, .menu-page-filter-desserts-btn::before,
+.menu-page-filter-beverages-btn::before {
+    content: '';
+    flex-shrink: 0;
+    width: 25px;
+    height: 25px;
+    background-color: currentColor;
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    position: absolute;
+    
+}
+
+.menu-page-filter-all-btn::before {
+    mask-image: url(./images/svg/all-filter-icon.svg);
+    -webkit-mask-image: url(./images/svg/all-filter-icon.svg);
+    width: 50px;
+    height: 50px;    
+    left: 1px;
+    top: -6px;
+}
+
+.menu-page-filter-coffee-btn::before {
+    mask-image: url(./images/svg/coffee-cup-filter-icon.svg);
+    -webkit-mask-image: url(./images/svg/coffee-cup-filter-icon.svg);
+    left: 11px;
+    top: 2px;
+    width: 30px;
+    height: 30px;
+}
+
+.menu-page-filter-pastries-btn::before {
+    mask-image: url(./images/svg/pastries-filter-icon.svg);
+    -webkit-mask-image: url(./images/svg/pastries-filter-icon.svg);
+    left: 12px;
+}
+
+.menu-page-filter-desserts-btn::before {
+    mask-image: url(./images/svg/desserts-filter-icon.svg);
+    -webkit-mask-image: url(./images/svg/desserts-filter-icon.svg);
+    width: 26px;
+    height: 27px;
+    left: 11px;
+    top: 6px;
+}
+
+.menu-page-filter-beverages-btn::before {
+    mask-image: url(./images/svg/beverages-filter-icon.svg);
+    -webkit-mask-image: url(./images/svg/beverages-filter-icon.svg);
+    height: 26px;
+    width: 26px;
+    left: 6px;
+    top: 5px;
+}
+
+    /* content: '';
+    width: 34px;
+    height: 30px;
+    flex-shrink: 0;
+    background-color: currentColor;
+    mask-image: url(/src/images/svg/arrow-icon.svg);
+    -webkit-mask-image: url(/src/images/svg/arrow-icon.svg);
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    position: absolute;
+    right: 18px;
+    transition: all .2s ease; */
 
 .menu-page-products-content {
     display: grid;

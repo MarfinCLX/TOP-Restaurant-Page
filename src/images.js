@@ -15,6 +15,11 @@ import peopleComunityIcon from './images/svg/people-comunity-icon.svg';
 import starWithoutBgIcon from './images/svg/star-without-bg-icon.svg';
 import coffeeCupWithoutBgIcon from './images/svg/coffee-cup-without-bg-icon.svg'
 import cancelIcon from './images/svg/cancel-icon.svg';
+import fastDeliveryIcon from './images/svg/fast-delivery-icon.svg';
+import securePaymentIcon from './images/svg/secure-payment-icon.svg'
+import sameGreatCoffeeTasteIcon from './images/svg/same-great-coffee-taste-icon.svg';
+import brownArrowIcon from './images/svg/arrow-brown-icon.svg';
+import brownCoffeeCupIcon from './images/svg/brown-coffee-cup-icon.svg';
 
 // JPG / WEBP images
 import coffeeCupImage from './images/jpg/coffee-cup.jpg';
@@ -94,6 +99,11 @@ const images = {
     starWithoutBgIcon,
     coffeeCupWithoutBgIcon,
     cancelIcon,
+    fastDeliveryIcon,
+    securePaymentIcon,
+    sameGreatCoffeeTasteIcon,
+    brownArrowIcon,
+    brownCoffeeCupIcon,
     coffeeCupImage,
     cakeImage,
     coffeeRestaurantImageInterier,

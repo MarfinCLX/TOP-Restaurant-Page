@@ -3,6 +3,7 @@ import images from './images.js';
 import renderHomePage from './home.js';
 import { renderAboutOurCafePage, renderAboutOurStoryFirstPartPage, renderAboutOurStorySecondPage, renderBePartOfOurStoryPage } from './about.js'
 import { filterItems, renderMenuPage } from './menu-page.js';
+import { renderOrderOnlineFirstPage } from './order-now.js';
 console.log('Webpack is working!');
 
 const socialMediaNav = document.querySelector('.social-media-navigations-container');
@@ -99,6 +100,9 @@ aboutNavBtn.addEventListener('click', () => transitionTo(() => renderAboutOurCaf
 const menuNavBtn = document.querySelector('.menu-navigation-btn');
 menuNavBtn.addEventListener('click', () => transitionTo(() => renderMenuPage(content)));
 
+const orderOnlineBtn = document.querySelector('.order-online-btn');
+orderOnlineBtn.addEventListener('click', () => transitionTo(() => renderOrderOnlineFirstPage(content)));
+
 content.addEventListener('click', (event) => {
     if (event.target.matches('.about-our-cafe-btn')) {
         transitionTo(() => renderAboutOurStoryFirstPartPage(content));
@@ -112,5 +116,9 @@ content.addEventListener('click', (event) => {
         transitionTo(() => renderMenuPage(content)) 
     } else if (event.target.matches('.home-view-full-menu-btn')) {
         transitionTo(() => renderMenuPage(content)) 
+    } else if (event.target.matches('.menu-page-order-online-btn')) {
+        transitionTo(() => renderOrderOnlineFirstPage(content));
+    } else if (event.target.matches('.menu-page-order-now-btn')) {
+        transitionTo(() => renderOrderOnlineFirstPage(content));
     }
 });
