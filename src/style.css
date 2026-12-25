@@ -11,6 +11,7 @@
     --bg-main: #F0E802;
     --bg-header: #F1E7DF;
     --bg-secondary: #f1e0d2;
+    --bg-for-icons: #EDC7A3;
     --btn-primary: #6D4329;
     --btn-hover: #52321F;
     --text-heading: #291D13;
@@ -47,6 +48,7 @@ html, body {
 }
 
 button:not(.navigation-btn, .your-story-starts-here-medium-text-btn, .menu-page-filter-btn) {
+    position: relative;
     border: none;
     box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
     background-color: var(--btn-primary);
@@ -63,7 +65,7 @@ button:hover:not(.navigation-btn) {
 
 button:active:not(.navigation-btn) {
     transform: scale(0.97);
-}
+} 
 
 
 p {
@@ -941,7 +943,6 @@ img {
 .more-of-our-story-f_p-btn {
     display: inline-flex;
     align-items: center;
-    position: relative;
     height: 45px;
     width: 330px;
     padding: 12px 50px 12px 40px;
@@ -1068,7 +1069,6 @@ img {
 }
 
 .be-part-of-our-story-s_p-btn {
-    position: relative;
     text-align: start;
     height: 45px;
     width: 360px;
@@ -1449,19 +1449,6 @@ img {
     top: 5px;
 }
 
-    /* content: '';
-    width: 34px;
-    height: 30px;
-    flex-shrink: 0;
-    background-color: currentColor;
-    mask-image: url(/src/images/svg/arrow-icon.svg);
-    -webkit-mask-image: url(/src/images/svg/arrow-icon.svg);
-    mask-size: contain;
-    -webkit-mask-size: contain;
-    position: absolute;
-    right: 18px;
-    transition: all .2s ease; */
-
 .menu-page-products-content {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 400px));
@@ -1598,4 +1585,200 @@ img {
 
 .menu-page-cancel-svg:active {
     transform: scale(0.97);
+}
+
+/* ORDER ONLINE SECTION */
+
+/* F_P === First Page */
+
+.order-online-f_p-container {
+    background-image: url(./images/jpg/order-online-f_p-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 1000px;
+    width: 100%;
+}
+
+.order-online-f_p-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 35px 50px;
+}
+
+.order-online-f_p-title {
+    font-family: 'Allura', sans-serif;
+    color: var(--text-heading);
+    font-style: italic;
+    font-size: 80px;
+    font-weight: 550;
+    letter-spacing: .5px;
+}
+
+.order-online-f_p-about-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.order-online-f_p-about-title {
+    font-size: 60px;
+    color: var(--text-heading);
+}
+
+.order-online-f_p-about-title:last-of-type {
+    margin-bottom: 10px;
+}
+
+.order-online-f_p-about-text {
+    font-size: 23px;
+    color: var(--text-landing);
+}
+
+.order-online-f_p-about-text:last-of-type {
+    margin-bottom: 15px;
+}
+
+.order-now-f_p-btn {
+    width: 230px;
+    height: 45px;
+    border-radius: 28px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 21px;
+    font-weight: 550;
+    padding: 0 30px 0 15px;
+    margin-bottom: 30px;
+}
+
+.order-now-f_p-btn::after {
+    content: '';
+    width: 34px;
+    height: 32px;
+    flex-shrink: 0;
+    background-color: currentColor; 
+    mask-image: url(/src/images/svg/arrow-icon.svg);
+    -webkit-mask-image: url(/src/images/svg/arrow-icon.svg);
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    position: absolute;
+    right: 22px;
+    top: 8px;
+}
+
+.order-online-f_p-about-service-benefits-container {
+    display: flex;
+    margin-bottom: 80px;
+}
+
+.order-online-f_p-about-fast-delivery-container, .order-online-f_p-about-secure-payment-container,
+.order-online-f_p-about-same-great-taste-container {
+    border-right: 2px solid var(--btn-primary);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 100%;
+    padding: 0 40px;
+}
+
+.order-online-f_p-about-same-great-taste-container {
+    border-right: none;
+}
+
+.order-online-f_p-about-svg-container {
+    background-color: var(--bg-for-icons);
+    border-radius: 999px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.order-online-f_p-about-fast-delivery-svg, .order-online-f_p-about-secure-payment-svg,
+.order-online-f_p-about-same-great-taste-svg {
+    width: 60px;
+    height: 60px;
+}
+
+.order-online-f_p-about-service-benefits-title {
+    font-size: 25px;
+    color: var(--text-heading);
+}
+
+.order-online-f_p-about-service-benefits-subtitle {
+    font-size: 19px;
+    color: var(--text-heading);
+}
+
+.order-online-f_p-how-it-works-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--bg-header);
+    width: 100%;
+    height: auto;
+    padding: 15px 20px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    color: var(--text-heading);
+    font-family: 'Times New Roman', Times, serif;
+    position: relative;
+}
+
+.order-online-f_p-how-it-works-instructions-container {
+    display: flex;
+    align-items: center;
+}
+
+.order-online-f_p-how-it-works-instruction-1-container, 
+.order-online-f_p-how-it-works-instruction-2-container,
+.order-online-f_p-how-it-works-instruction-3-container {
+    display: flex;
+} 
+
+.order-online-f_p-how-it-works-title {
+    font-size: 33px;
+    margin-bottom: 15px;
+}
+
+.order-online-f_p-how-it-works-intruction-number-container {
+    background-color: var(--text-landing);
+    color: var(--text-light);
+    width: 45px;
+    height: 45px;
+    border-radius: 120px;
+    margin: 0 20px 30px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.order-online-f_p-how-it-works-intruction-text-higher {
+    font-size: 23px;
+    margin-bottom: 4px;
+}
+
+.order-online-f_p-how-it-works-intruction-text-lower {
+    font-size: 19px;
+}
+
+.order-online-f_p-how-it-works-instuction-1-arrow-svg, .order-online-f_p-how-it-works-instuction-2-arrow-svg {
+    width: 130px;
+    height: 50px;
+}
+
+.order-online-f_p-how-it-works-coffee-cup-svg {
+    position: absolute;
+    width: 165px;
+    height: 250px;
+    right: 5px;
+    bottom: -60px;
+}
+
+.order-online-f_p-quote {
+    margin-top: 70px;
+    font-size: 60px;
+    font-family: 'Allura', sans-serif;
+    color: var(--text-heading);
 }

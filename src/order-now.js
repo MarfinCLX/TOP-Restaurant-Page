@@ -17,7 +17,7 @@ export function renderOrderOnlineFirstPage(content) {
     const orderOnlineFirstPageAboutTitle = createElement('h2', 'order-online-f_p-about-title', 'Your Favorite Coffee,');
     const orderOnlineFirstPageAboutSubtitle = createElement('h2', 'order-online-f_p-about-title', 'Just a Click Away.');
     const orderOnlineFirstPageAboutTextHigher = createElement('p', 'order-online-f_p-about-text', 'Enjoy the taste of Café Good Coffee from the comfort');
-    const orderOnlineFirstPageAboutTextLower = createElement('p', 'order-online-f_p-about-text', 'Of your home. Fast, easy and convenient');
+    const orderOnlineFirstPageAboutTextLower = createElement('p', 'order-online-f_p-about-text', 'of your home. Fast, easy and convenient');
 
     const orderNowFirstPageAboutBtn = createElement('button', 'order-now-f_p-btn', 'Order Now');
 
@@ -33,7 +33,7 @@ export function renderOrderOnlineFirstPage(content) {
 
     const orderOnlineFirstPageSecurePaymentContainer = createElement('div', 'order-online-f_p-about-secure-payment-container');
     
-    const orderOnlineFirstPageSecurePaymentSvgContainer = createElement('div', 'order-online-f_p-about-fast-delivery-svg-container');
+    const orderOnlineFirstPageSecurePaymentSvgContainer = createElement('div', 'order-online-f_p-about-svg-container');
     const orderOnlineFirstPageSecurePaymentSvg = createImg(images.securePaymentIcon, 'Secure Payment SVG', 'order-online-f_p-about-secure-payment-svg');
 
     const orderOnlineFirstPageSecurePaymentTitle = createElement('h2', 'order-online-f_p-about-service-benefits-title', 'Secure Payment');
@@ -77,7 +77,7 @@ export function renderOrderOnlineFirstPage(content) {
 
     const orderOnlineFirstPageHowItWorksInstruction2ArrowSvg = createImg(images.brownArrowIcon, 'Arrow SVG', 'order-online-f_p-how-it-works-instuction-2-arrow-svg');
 
-    const orderOnlineFirstPageHowItWorksInstruction3Container = createElement('div', 'order-online-f_p-how-it-works-instrction-3-container');
+    const orderOnlineFirstPageHowItWorksInstruction3Container = createElement('div', 'order-online-f_p-how-it-works-instruction-3-container');
     
     const orderOnlineFirstPageHowItWorksInstruction3NumberContainer = createElement('div', 'order-online-f_p-how-it-works-intruction-number-container');
     const orderOnlineFirstPageHowItWorksInstruction3Number = createElement('h2', 'order-online-f_p-how-it-works-instruction-nubmer', '3');
