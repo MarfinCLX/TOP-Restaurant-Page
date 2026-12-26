@@ -20,6 +20,8 @@ import securePaymentIcon from './images/svg/secure-payment-icon.svg'
 import sameGreatCoffeeTasteIcon from './images/svg/same-great-coffee-taste-icon.svg';
 import brownArrowIcon from './images/svg/arrow-brown-icon.svg';
 import brownCoffeeCupIcon from './images/svg/brown-coffee-cup-icon.svg';
+import emptyCartCupIcon from './images/svg/empty-cart-cup-icon.svg';
+import cartIcon from './images/svg/cart-icon.svg';
 
 // JPG / WEBP images
 import coffeeCupImage from './images/jpg/coffee-cup.jpg';
@@ -104,6 +106,8 @@ const images = {
     sameGreatCoffeeTasteIcon,
     brownArrowIcon,
     brownCoffeeCupIcon,
+    emptyCartCupIcon,
+    cartIcon,
     coffeeCupImage,
     cakeImage,
     coffeeRestaurantImageInterier,

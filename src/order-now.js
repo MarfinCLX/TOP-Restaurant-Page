@@ -136,4 +136,202 @@ export function renderOrderOnlineFirstPage(content) {
     content.appendChild(orderOnlineFirstPageContainer);
 }
 
-//  const orderOnlineFirstPage = createElement('', 'order-online-f_p-');
+export function renderOrderOnlineSecondPage(content) {
+    content.innerHTML = '';
+
+    // ==================== DOM ELEMENTS ====================
+    const container = createElement('div', 'order-online-s_p-container');
+    const contentWrapper = createElement('div', 'order-online-s_p-content');
+
+    // Header section
+    const titleContainer = createElement('div', 'order-online-s_p-title-container');
+    const title = createElement('h2', 'order-online-s_p-title', 'Order Online');
+    const subtitle = createElement('h3', 'order-online-s_p-subtitle', 'Your Favorite Coffee, Delivered.');
+    const about = createElement('p', 'order-online-s_p-about', 'Browse our menu, add your favourites to the cart and enjoy them at home.');
+
+    // Products section
+    const productsContainer = createElement('div', 'order-online-s_p-products-container');
+    const filterBtnsContainer = createElement('div', 'order-online-s_p-filter-btn-container');
+
+    const btnAll = createElement('button', 'order-online-s_p-filter-btn', 'All items');
+    btnAll.classList.add('order-online-s_p-filter-all-btn');
+    btnAll.dataset.category = 'all';
+
+    const btnCoffee = createElement('button', 'order-online-s_p-filter-btn', 'Coffee');
+    btnCoffee.classList.add('order-online-s_p-filter-coffee-btn');
+    btnCoffee.dataset.category = 'coffee';
+
+    const btnPastries = createElement('button', 'order-online-s_p-filter-btn', 'Pastries');
+    btnPastries.classList.add('order-online-s_p-filter-pastries-btn');
+    btnPastries.dataset.category = 'pastries';
+
+    const btnDesserts = createElement('button', 'order-online-s_p-filter-btn', 'Desserts');
+    btnDesserts.classList.add('order-online-s_p-filter-desserts-btn');
+    btnDesserts.dataset.category = 'desserts';
+
+    const btnBeverages = createElement('button', 'order-online-s_p-filter-btn', 'Beverages');
+    btnBeverages.classList.add('order-online-s_p-filter-beverages-btn');
+    btnBeverages.dataset.category = 'beverages';
+
+    const productsContent = createElement('div', 'order-online-s_p-products-content');
+
+    // Cart section
+    const cartContainer = createElement('div', 'order-online-s_p-cart-container');
+    const inputContainer = createElement('div', 'order-online-s_p-input-container');
+    const searchInput = createInput('text', 'order-online-s_p-input', 'Search for products...');
+
+    const cartContent = createElement('div', 'order-online-s_p-cart-content');
+    const cartHigher = createElement('div', 'order-online-s_p-cart-content-higher-part-container');
+    const cartTitle = createElement('h2', 'order-online-s_p-cart-content-higher-title', 'Your Cart');
+    const cartItems = createElement('div', 'order-online-s_p-cart-items');
+
+    const cartLower = createElement('div', 'order-online-s_p-cart-content-lower-part-container');
+    const totalTextContainer = createElement('div', 'order-online-s_p-cart-content-lower-part-total-text-container');
+    const totalText = createElement('h2', 'order-online-s_p-cart-content-lower-part-total-text', 'Total:');
+    const totalPrice = createElement('h2', 'order-online-s_p-cart-content-lower-part-total-price');
+    const checkoutBtn = createElement('button', 'order-online-s_p-processed-to-checkout-btn', 'Processed to Checkout');
+
+    // ==================== LOGIC ====================
+    // NOTE: Search, filters, and cart logic were written with assistance.
+    // This level was difficult for me — I am studying each part carefully.
+    let cart = [];
+
+    // Convert price to number (remove €, spaces, commas)
+    function getPriceValue(price) {
+        return Number(String(price).replace(/[^0-9.,]/g, '').replace(',', '.'));
+    }
+
+    // Format price: 23 → "€23.00"
+    function formatPrice(price) {
+        return `€${getPriceValue(price).toFixed(2)}`;
+    }
+
+    // Render product cards
+    function renderProducts(list) {
+        productsContent.innerHTML = '';
+
+        if (list.length === 0) {
+            const emptyMsg = createElement('h2', 'order-online-s_p-error-sms', 'Oops, products not found.');
+            productsContent.appendChild(emptyMsg);
+            return;
+        }
+
+        list.forEach(item => {
+            const card = createElement('div', 'order-online-s_p-product-container');
+
+            const imgContainer = createElement('div', `order-online-s_p-${item.class}-product-img-container`);
+            const img = createImg(item.image, `${item.name} Image`, 'order-online-s_p-product-img');
+
+            const textContainer = createElement('div', 'order-online-s_p-product-text-container');
+            const name = createElement('p', 'order-online-s_p-product-name', item.name);
+            const description = createElement('p', 'order-online-s_p-product-description', item.description);
+            const price = createElement('p', 'order-online-s_p-product-price', formatPrice(item.price));
+            const addBtn = createElement('button', 'order-online-s_p-add-to-cart-btn', 'Add to Cart');
+            addBtn.dataset.id = item.id;
+
+            imgContainer.appendChild(img);
+            textContainer.append(name, description, price, addBtn);
+            card.append(imgContainer, textContainer);
+            productsContent.appendChild(card);
+        });
+    }
+
+    // Render cart items
+    function renderCart() {
+        cartItems.innerHTML = '';
+
+        if (cart.length === 0) {
+            const emptyImg = createImg(images.emptyCartCupIcon, 'Empty Cart SVG', 'order-online-s_p-cart-img');
+            const emptyText1 = createElement('p', 'order-online-s_p-cart-text-higher', 'Your cart is empty');
+            const emptyText2 = createElement('p', 'order-online-s_p-cart-text-lower', 'Add some delicious items!');
+            cartItems.append(emptyImg, emptyText1, emptyText2);
+        } else {
+            cart.forEach(product => {
+                const item = createElement('div', 'order-online-s_p-cart-item');
+                const itemName = createElement('p', 'order-online-s_p-cart-item-name', product.name);
+                const itemPrice = createElement('p', 'order-online-s_p-cart-item-price', formatPrice(product.price));
+                const itemQty = createElement('p', 'order-online-s_p-cart-item-qty', `x${product.quantity}`);
+                item.append(itemName, itemPrice, itemQty);
+                cartItems.appendChild(item);
+            });
+        }
+
+        totalPrice.textContent = formatPrice(
+            cart.reduce((sum, p) => sum + getPriceValue(p.price) * p.quantity, 0)
+        );
+    }
+
+    // Add product to cart
+    function addToCart(productId) {
+        const product = menuItems.find(item => item.id === productId);
+        if (!product) return;
+
+        const existing = cart.find(item => item.id === productId);
+        if (existing) {
+            existing.quantity++;
+        } else {
+            cart.push({ ...product, quantity: 1 });
+        }
+        renderCart();
+    }
+
+    // ==================== DOM ASSEMBLY ====================
+    titleContainer.append(title, subtitle, about);
+
+    filterBtnsContainer.append(btnAll, btnCoffee, btnPastries, btnDesserts, btnBeverages);
+    productsContainer.append(filterBtnsContainer, productsContent);
+
+    inputContainer.appendChild(searchInput);
+
+    cartHigher.append(cartTitle, cartItems);
+    totalTextContainer.append(totalText, totalPrice);
+    cartLower.append(totalTextContainer, checkoutBtn);
+    cartContent.append(cartHigher, cartLower);
+    cartContainer.append(inputContainer, cartContent);
+
+    contentWrapper.append(titleContainer, productsContainer, cartContainer);
+    container.appendChild(contentWrapper);
+    content.appendChild(container);
+
+    // ==================== EVENT LISTENERS ====================
+
+    // Click on product card (add to cart)
+    productsContent.addEventListener('click', (e) => {
+        const btn = e.target.closest('.order-online-s_p-add-to-cart-btn');
+        if (!btn) return;
+        addToCart(Number(btn.dataset.id));
+    });
+
+    // Filter buttons
+    const filterButtons = [btnAll, btnCoffee, btnPastries, btnDesserts, btnBeverages];
+    filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            filterButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const category = btn.dataset.category;
+            if (category === 'all') {
+                renderProducts(menuItems);
+            } else {
+                const filtered = menuItems.filter(item => 
+                    (item.category || item.class || '').toLowerCase() === category
+                );
+                renderProducts(filtered);
+            }
+        });
+    });
+
+    // Search input
+    searchInput.addEventListener('input', (e) => {
+        const value = e.target.value.toLowerCase().trim();
+        const filtered = menuItems.filter(item => 
+            item.name.toLowerCase().startsWith(value)
+        );
+        renderProducts(filtered);
+    });
+
+    // Initial render
+    renderProducts(menuItems);
+    renderCart();
+}
+//    const orderOnlineSecondPage = createElement('', 'order-online-s_p-');

@@ -2,6 +2,7 @@ import images from './images.js';
 
 export const menuItems = [
     {
+        id: 1,
         name: 'Iced Tea',
         class : 'iced-tea',
         image: images.icedTeaImage,
@@ -10,6 +11,7 @@ export const menuItems = [
         featured: false,
         type: 'beverages',
     }, {
+        id: 2,
         name: 'Cappuccino',
         class : 'cappuccino',
         image: images.cappuccinoImage,
@@ -18,6 +20,7 @@ export const menuItems = [
         featured: true,
         type: 'coffee',
     }, {
+        id: 3,
         name: 'Chicken Sandwich',
         class : 'chicken-sandwich',
         image: images.chickenSandwichImage,
@@ -26,6 +29,7 @@ export const menuItems = [
         featured: true,
         type: 'pastries',
     }, {
+        id: 4,
         name: 'Cold Coffee',
         class : 'cold-coffee',
         image: images.coldCoffeeCupImage,
@@ -34,6 +38,7 @@ export const menuItems = [
         featured: true,
         type: 'coffee',
     }, {
+        id: 5,
         name: 'Hot Cocoa',
         class : 'hot-cocoa',
         image: images.cocoaDrinkImage,
@@ -42,6 +47,7 @@ export const menuItems = [
         featured: false,
         type: 'beverages',
     }, {
+        id: 6,
         name: 'Chocolate Mousse',
         class : 'chocolate-mousse',
         image: images.chocolateMousseImage,
@@ -50,6 +56,7 @@ export const menuItems = [
         featured: false,
         type: 'desserts',
     }, {
+        id: 7,
         name: 'Fruit Tart',
         class : 'fruit-tart',
         image: images.fruitTartImage,
@@ -58,6 +65,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 8,
         name: 'Strawbery Milkshake',
         class : 'strawbery-milkshake',
         image: images.strawberyMilkshakeImage,
@@ -66,6 +74,7 @@ export const menuItems = [
         featured: false,
         type: 'beverages',
     }, {
+        id: 9,
         name: 'Strawbery Banana Smoothie',
         class : 'strawbery-banana-smooothie',
         image: images.strawberyBananaSmoothieImage,
@@ -74,6 +83,7 @@ export const menuItems = [
         featured: false,
         type: 'beverages',
     }, {
+        id: 10,
         name: 'Homemade Lemonade',
         class : 'homemade-lemonade',
         image: images.homemadeLemonadeImage,
@@ -82,6 +92,7 @@ export const menuItems = [
         featured: false,
         type: 'beverages',
     }, {
+        id: 11,
         name: 'Chocolate Swiss Roll Cake (Slice)',
         class : 'chocolate-swiss-roll-cake',
         image: images.chocolateSwissRollCakeImage,
@@ -90,6 +101,7 @@ export const menuItems = [
         featured: true,
         type: 'desserts',
     }, {
+        id: 12,
         name: 'Latte',
         class : 'latte',
         image: images.latteCoffeeImage,
@@ -98,6 +110,7 @@ export const menuItems = [
         featured: false,
         type: 'coffee',
     }, {
+        id: 13,
         name: 'Americano',
         class : 'americano',
         image: images.americanoImage,
@@ -106,6 +119,7 @@ export const menuItems = [
         featured: false,
         type: 'coffee',
     }, {
+        id: 14,
         name: 'Chocolate Cake (Slice)',
         class : 'chocolatte-cake',
         image: images.chocolateCakeImage,
@@ -114,6 +128,7 @@ export const menuItems = [
         featured: false,
         type: 'desserts',
     }, {
+        id: 15,
         name: 'Croissant',
         class : 'croissant',
         image: images.croissantImage,
@@ -122,6 +137,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 16,
         name: 'Chocolate Croissant',
         class : 'chocolate-croissant',
         image: images.chocolateCroisssantImage,
@@ -130,6 +146,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 17,
         name: 'Cheescake',
         class : 'cheescake',
         image: images.cheescakeImage,
@@ -137,7 +154,8 @@ export const menuItems = [
         price: '€4.80',
         featured: false,
         type: 'desserts',
-    }, , {
+    }, {
+        id: 18,
         name: 'Mocha',
         class : 'mocha',
         image: images.mochaImage,
@@ -146,6 +164,7 @@ export const menuItems = [
         featured: false,
         type: 'coffee',
     }, {
+        id: 19,
         name: 'Latte Mocha',
         class : 'latte-mocha',
         image: images.icedMachaLatteImage,
@@ -154,6 +173,7 @@ export const menuItems = [
         featured: false,
         type: 'coffee',
     }, {
+        id: 20,
         name: 'Ristretto',
         class : 'ristretto',
         image: images.ristretoCoffeeImage,
@@ -162,6 +182,7 @@ export const menuItems = [
         featured: false,
         type: 'coffee',
     }, {
+        id: 21,
         name: 'Palmier',
         class : 'palmier',
         image: images.palmierImage,
@@ -170,6 +191,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 22,
         name: 'Turnover',
         class : 'turnover',
         image: images.turnoverImage,
@@ -178,6 +200,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 23,
         name: 'Raf',
         class : 'raf',
         image: images.rafCoffeeImage,
@@ -186,6 +209,7 @@ export const menuItems = [
         featured: false,
         type: 'coffee',
     }, {
+        id: 24,
         name: 'Irish coffee',
         class : 'irish-coffee',
         image: images.irishCoffeeImage,
@@ -194,6 +218,7 @@ export const menuItems = [
         featured: false,
         type: 'coffee',
     }, {
+        id: 25,
         name: 'Danish Pastry',
         class : 'danish-pastry',
         image: images.danishPastryImage,
@@ -202,6 +227,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 26,
         name: 'Cardamom Bun',
         class : 'cardamom-bun',
         image: images.cardamomBunImage,
@@ -210,6 +236,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 27,
         name: 'Brioche Bread (Slice/Roll)',
         class : 'brioche-bread',
         image: images.briocheBreadImage,
@@ -218,6 +245,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 28,
         name: 'Chocolate Babka (Slice)',
         class : 'chocolate-babka',
         image: images.chocolateBabkaImage,
@@ -226,6 +254,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 29,
         name: 'Scone',
         class : 'scone',
         image: images.sconeImage,
@@ -234,6 +263,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 30,
         name: 'Pastel De Nata',
         class : 'pastel-de-nata',
         image: images.pastelDeNataImage,
@@ -242,6 +272,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 31,
         name: 'Éclair',
         class : 'eclair',
         image: images.eclairImage,
@@ -250,6 +281,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 32,
         name: 'Muffin',
         class : 'muffin',
         image: images.muffinImage,
@@ -258,6 +290,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 33,
         name: 'Banana Bread (Slice)',
         class : 'banana-bread',
         image: images.bananaBreadImage,
@@ -266,6 +299,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 34,
         name: 'Cannelé',
         class : 'cannele',
         image: images.canneleImage,
@@ -274,6 +308,7 @@ export const menuItems = [
         featured: false,
         type: 'pastries',
     }, {
+        id: 35,
         name: 'Tiramisu',
         class : 'tiramisu',
         image: images.tiramisuImage,
@@ -282,6 +317,7 @@ export const menuItems = [
         featured: false,
         type: 'desserts',
     }, {
+        id: 36,
         name: 'Vanilla Crème Brûlée',
         class : 'vanilla-creme-brulee',
         image: images.vanillaCremeBruleeImage,
@@ -290,6 +326,7 @@ export const menuItems = [
         featured: false,
         type: 'desserts',
     }, {
+        id: 37,
         name: 'Panna Cotta',
         class : 'panna-cotta',
         image: images.pannaCottaImage,
@@ -298,6 +335,7 @@ export const menuItems = [
         featured: false,
         type: 'desserts',
     }, {
+        id: 38,
         name: 'Napaleon Cake (Slice)',
         class : 'napaleon-cake',
         image: images.napaleonCakeImage,
@@ -306,6 +344,7 @@ export const menuItems = [
         featured: false,
         type: 'desserts',
     }, {
+        id: 39,
         name: 'Pavlora',
         class : 'pavlora',
         image: images.pavloraImage,
@@ -314,6 +353,7 @@ export const menuItems = [
         featured: false,
         type: 'desserts',
     }, {
+        id: 40,
         name: 'Chocolate Lava Cake',
         class : 'chocolate-lava-cake',
         image: images.chocolateLavaCakeImage,
@@ -322,6 +362,7 @@ export const menuItems = [
         featured: false,
         type: 'desserts',
     }, {
+        id: 41,
         name: 'Apple Crumble',
         class : 'apple-crumble',
         image: images.appleCrumbleImage,
@@ -330,6 +371,7 @@ export const menuItems = [
         featured: false,
         type: 'desserts',
     }, {
+        id: 42,
         name: 'Red Velvet Cake (Slice)',
         class : 'red-velvet-cake',
         image: images.redVelvetCakeImage,
@@ -338,6 +380,7 @@ export const menuItems = [
         featured: false,
         type: 'desserts',
     }, {
+        id: 43,
         name: 'Honey Cake (Slice)',
         class : 'hone-cake',
         image: images.honeyCakeImage,
@@ -346,6 +389,7 @@ export const menuItems = [
         featured: false,
         type: 'desserts',
     }, {
+        id: 44,
         name: 'Chai Latte',
         class : 'chai-latte',
         image: images.chaiLatteImage,
@@ -354,6 +398,7 @@ export const menuItems = [
         featured: false,
         type: 'beverages',
     }, {
+        id: 45,
         name: 'Hot Chocolate',
         class : 'hot-chocolate',
         image: images.hotChocolateImage,
@@ -362,6 +407,7 @@ export const menuItems = [
         featured: false,
         type: 'beverages',
     }, {
+        id: 46,
         name: 'Herbal Tea',
         class : 'herbal-tea',
         image: images.herbalTeaImage,
@@ -370,6 +416,7 @@ export const menuItems = [
         featured: false,
         type: 'beverages',
     }, {
+        id: 47,
         name: 'Fruit Tea',
         class : 'fruit-tea',
         image: images.fruitTeaImage,
