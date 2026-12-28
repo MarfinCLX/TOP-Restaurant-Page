@@ -136,7 +136,17 @@ export function renderOrderOnlineFirstPage(content) {
     content.appendChild(orderOnlineFirstPageContainer);
 }
 
-    let cart = [];
+export let cart = [];
+
+// Convert price to number (remove €, spaces, commas)
+function getPriceValue(price) {
+    return Number(String(price).replace(/[^0-9.,]/g, '').replace(',', '.'));
+}
+
+// Format price: 23 → "€23.00"
+function formatPrice(price) {
+    return `€${getPriceValue(price).toFixed(2)}`;
+}
 
 export function renderOrderOnlineSecondPage(content) {
     content.innerHTML = '';
@@ -198,16 +208,6 @@ export function renderOrderOnlineSecondPage(content) {
     // ==================== LOGIC ====================
     // NOTE: Search, filters, and cart logic were written with assistance.
     // This level was difficult for me — I am studying each part carefully.
-
-    // Convert price to number (remove €, spaces, commas)
-    function getPriceValue(price) {
-        return Number(String(price).replace(/[^0-9.,]/g, '').replace(',', '.'));
-    }
-
-    // Format price: 23 → "€23.00"
-    function formatPrice(price) {
-        return `€${getPriceValue(price).toFixed(2)}`;
-    }
 
     // Filter Btn's logic
      function filterItems(filterType, container) {
@@ -289,12 +289,16 @@ export function renderOrderOnlineSecondPage(content) {
             cart.forEach(product => {
                 const item = createElement('div', 'order-online-s_p-cart-item-container');
                 const itemImage = createImg(product.image, `${product.name} Image`, 'order-online-s_p-cart-item-product-img');
+                const itemAboutContainer = createElement('div', 'order-online-s_p-cart-item-about-container');
                 const itemTextContainer = createElement('div', 'order-online-s_p-cart-item-text-container');
                 const itemName = createElement('p', 'order-online-s_p-cart-item-name', product.name);
-                const itemPrice = createElement('p', 'order-online-s_p-cart-item-price', formatPrice(product.price));
                 const itemQty = createElement('p', 'order-online-s_p-cart-item-qty', `x${product.quantity}`);
-                itemTextContainer.append(itemName, itemPrice, itemQty);
-                item.append(itemImage, itemTextContainer);
+                const itemPriceContainer = createElement('div', 'order-online-s_p-cart-item-price-container');
+                const itemPrice = createElement('p', 'order-online-s_p-cart-item-price', formatPrice(product.price));
+                itemTextContainer.append(itemName, itemQty);
+                itemPriceContainer.appendChild(itemPrice);
+                itemAboutContainer.append(itemTextContainer, itemPriceContainer);
+                item.append(itemImage, itemAboutContainer);
                 cartItems.appendChild(item);
             });
         }
@@ -403,5 +407,293 @@ export function renderOrderOnlineSecondPage(content) {
 
 export function renderCompleteYourOrderPage(content) {
     content.innerHTML = '';
+
+    const completeYourOrderContainer = createElement('div', 'complete-your-order-container');
+
+    const completeYourOrderContent = createElement('div', 'complete-your-order-content');
+
+    const completeYourOrderTitleContainer = createElement('div', 'complete-your-order-title-container');
+
+    const completeYourOrderTitle = createElement('h1', 'complete-your-order-title', 'Chekcout');
+
+    const completeYourOrderSubtitle = createElement('h2', 'complete-your-order-subtitle', 'Complete Your Order');
+
+    const completeYourOrderAbout = createElement('p', 'complete-your-order-about', 'Fill in your details and confirm your order.');
+
+    const completeYourOrderMainContentContainer = createElement('div', 'complete-your-order-main-content-container');
+
+    const completeYourOrderDeliveryInfo = createElement('div', 'complete-your-order-delivery-info');
+
+    const completeYourOrderDeliveryMethodContainer = createElement('div', 'complete-your-order-delivery-method-contrainer');
+
+    const completeYourOrderDeliveryMethodTitleContainer = createElement('div', 'complete-your-order-delivery-method-title-container');
+    
+    const completeYourOrderDeliveryMethodTitleInstructionNumberContainer = createElement('div', 'complete-your-order-instruction-number-container');
+    
+    const completeYourOrderDeliveryMethodTitleInstructionNumber = createElement('p', 'complete-your-order-instruciton-number', '1');
+    
+    const completeYourOrderDeliveryMethodTitle = createElement('p', 'complete-your-order-delivery-method-title', 'Delivery Method');
+
+    const completeYourOrderDeliveryMethodChoicesContainer = createElement('div', 'complete-your-order-method-delivery-choices-container');
+
+    const completeYourOrderHomeDeliveryMethodContainer = createElement('div', 'complete-your-order-home-delivery-method-container');
+    
+    const completeYourOrderHomeDeliveryMethodRadio = createInput('radio', 'complete-your-order-home-delivery-method-radio');
+    completeYourOrderHomeDeliveryMethodRadio.name = 'delivery-method';
+    completeYourOrderHomeDeliveryMethodRadio.checked = true;
+
+    const completeYourOrderHomeDeliveryMethodTextContainer = createElement('div', 'complete-your-order-home-delivery-method-text-container');
+
+    const completeYourOrderHomeDeliveryMethodSvg = createImg(images.scooterIcon, 'Scooter SVG', 'complete-your-order-home-delivery-method-img');
+    
+    const completeYourOrderHomeDeliveryMethodTextWrapper = createElement('div', 'complete-your-order-home-delivery-method-text-wrapper');
+    const completeYourOrderHomeDeliveryMethodTextHigher = createElement('h2', 'complete-your-order-home-delivery-method-text-higher', 'Home Delivery');
+    const completeYourOrderHomeDeliveryMethodTextLower = createElement('p', 'complete-your-order-home-delivery-method-text-lower', 'Get your order at home.');
+   
+    const completeYourPickUpInStoreMethodContainer = createElement('div', 'complete-your-order-pick-up-in-store-method-container');
+    
+    const completeYourPickUpInStoreMethodRadio = createInput('radio', 'complete-your-order-pick-up-in-store-method-radio');
+    completeYourPickUpInStoreMethodRadio.name = 'delivery-method';
+
+    const completeYourPickUpInStoreMethodTextContainer = createElement('div', 'complete-your-order-pick-up-in-store-method-text-container');
+
+    const completeYourPickUpInStoreMethodSvg = createImg(images.shoppingBagIcon, 'Shopping Bag SVG', 'complete-your-order-pick-up-in-store-method-img');
+    
+    const completeYourPickUpInStoreMethodTextWrapper = createElement('div', 'complete-your-order-pick-up-in-store-method-text-wrapper');
+    const completeYourPickUpInStoreMethodTextHigher = createElement('h2', 'complete-your-order-pick-up-in-store-method-higher', 'Pick Up In Store');
+    const completeYourPickUpInStoreMethodTextLower = createElement('p', 'complete-your-order-pick-up-in-store-method-text-lower', 'Collect your order at our café.')
+
+    const completeYourOrderYourDetailsContainer = createElement('div', 'complete-your-order-your-details-container');
+
+    const completeYourOrderYourDetailsTitleContainer = createElement('div', 'complete-your-order-your-details-title-container');
+
+    const completeYourOrderYourDetailsInstructionNumberContainer = createElement('div', 'complete-your-order-instruction-number-container');
+
+    const completeYourOrderYourDetailsInstructionNumber = createElement('p', 'complete-your-order-instruction-number', '2');
+
+    const completeYourOrderYourDetailsTitle = createElement('p', 'complete-your-order-your-details-online-title', 'Your Details');
+
+    const completeYourOrderFormContainer = createElement('div', 'complete-your-order-form-container');
+
+    const completeYourOrderForm = createElement('form', 'complete-your-order-form');
+    completeYourOrderForm.id = 'order-form';
+
+    const completeYourOrderFormWrapper = createElement('div', 'complete-your-order-form-wrapper');
+
+    const completeYourOrderFullNameFormContainer = createElement('div', 'complete-your-order-form-container');
+
+    const completeYourOrderFullNameLabel = createElement('label', 'complete-your-order-label', 'Full Name *');
+    completeYourOrderFullNameLabel.htmlFor = 'nameInput';
+
+    const completeYourOrderFullNameInput = createInput('text', 'complete-your-order-form-input', 'Jonh Doe');
+    completeYourOrderFullNameInput.id = 'nameInput';
+    completeYourOrderFullNameInput.required = true;
+
+    const completeYourOrderEmailAddressFormContainer = createElement('div', 'complete-your-order-form-container');
+
+    const completeYourOrderEmailAddressLabel = createElement('label', 'complete-your-order-label', 'Email Address *');
+    completeYourOrderEmailAddressLabel.htmlFor = 'emailInput';
+
+    const completeYourOrderEmailAddressInput = createInput('email', 'complete-your-order-form-input', 'you@example.com');
+    completeYourOrderEmailAddressInput.id = 'emailInput';
+    completeYourOrderEmailAddressInput.required = true;
+
+    const completeYourOrderPhoneNumberFormContainer = createElement('div', 'complete-your-order-form-container');
+
+    const completeYourOrderPhoneNumberLabel = createElement('label', 'complete-your-order-label', 'Phone Number *');
+    completeYourOrderPhoneNumberLabel.htmlFor = 'phoneNumberInput';
+
+    const completeYourOrderPhoneNumberInput = createInput('tel', 'complete-your-order-form-input', '+351 123 456 789');
+    completeYourOrderPhoneNumberInput.id = 'phoneNumberInput';
+    completeYourOrderPhoneNumberInput.required = true;
+    completeYourOrderPhoneNumberInput.min = 12;
+    completeYourOrderPhoneNumberInput.max = 12;
+
+    const completeYourOrderDeliveryAddressFormContainer = createElement('div', 'complete-your-order-form-container');
+
+    const completeYourOrderDeliveryAddressLabel = createElement('label', 'complete-your-order-label', 'Delivery Address *');
+    completeYourOrderDeliveryAddressLabel.htmlFor = 'deliveryAddressInput';
+
+    const completeYourOrderDeliveryAddressInput = createInput('text', 'complete-your-order-form-input', 'Street, Number, City');
+    completeYourOrderDeliveryAddressInput.id = 'deliveryAddressInput';
+    completeYourOrderDeliveryAddressInput.required = true;
+
+    const completeYourOrderPaymentMethodContainer = createElement('div', 'complete-your-order-payment-method-container');
+
+    const completeYourOrderPaymentMethodTitleContainer = createElement('div', 'complete-your-order-payment-method-title-container');
+
+    const completeYourOrderPaymentMethodInstructionNumberContainer = createElement('div', 'complete-your-order-instruction-number-container');
+
+    const completeYourOrderPaymentMethodInstructionNumber = createElement('p', 'complete-your-order-instruction-number', '3');
+
+    const completeYourOrderPaymentMethodTitle = createElement('p', 'complete-your-order-payment-method-online-title', 'Payment Method');
+
+     const completeYourOrderPaymentMethodChoicesContainer = createElement('div', 'complete-your-order-payment-method-choices-container');
+
+    const completeYourOrderCreditCardMethodContainer = createElement('div', 'complete-your-order-payment-method-method-container');
+    
+    const completeYourOrderCreditCardMethodRadio = createInput('radio', 'complete-your-order-credit-card-method-radio');
+    completeYourOrderCreditCardMethodRadio.name = 'payment-method';
+    completeYourOrderCreditCardMethodRadio.checked = true;
+
+    const completeYourOrderCreditCardMethodTextContainer = createElement('div', 'complete-your-order-credit-card-method-text-container');
+
+    const completeYourOrderCreditCardMethodTextHigher = createElement('h2', 'complete-your-order-credit-card-method-text-higher', 'Credit Card');
+    const completeYourOrderCreditCardMethodTextLower = createElement('p', 'complete-your-order-credit-card-method-text-lower', 'Visa, Mastercard, etc.')
+
+    const completeYourOrderPayPalMethodContainer = createElement('div', 'complete-your-order-paypal-method-container');
+    
+    const completeYourOrderPayPalMethodRadio = createInput('radio', 'complete-your-order-paypal-method-radio');
+    completeYourOrderPayPalMethodRadio.name = 'payment-method';
+
+    const completeYourOrderPayPalMethodTextContainer = createElement('div', 'complete-your-order-paypal-method-text-container');
+    
+    const completeYourOrderPayPalMethodTextHigher = createElement('h2', 'complete-your-order-paypal-method-text-higher', 'PayPal');
+    const completeYourOrderPayPalMethodTextLower = createElement('p', 'complete-your-order-paypal-method-text-lower', 'Pay securely with PayPal');
+
+    const completeYourOrderCashMethodContainer = createElement('div', 'complete-your-order-cash-method-container');
+    
+    const completeYourOrderCashMethodRadio = createInput('radio', 'complete-your-order-cash-method-radio');
+    completeYourOrderCashMethodRadio.name = 'payment-method';
+
+    const completeYourOrderCashMethodTextContainer = createElement('div', 'complete-your-order-cash-method-text-container');
+    
+    const completeYourOrderCashMethodTextHigher = createElement('h2', 'complete-your-order-cash-method-text-higher', 'Cash on Delivery');
+    const completeYourOrderCashMethodTextLower = createElement('p', 'complete-your-order-cash-method-text-lower', 'Pay when you recieve.')
+
+    const completeYourOrderSummaryContainer = createElement('div', 'complete-your-order-summary-container');
+
+    const completeYourOrderSummaryTitle = createElement('h2', 'complete-your-order-summary-title', 'Order Summary');
+
+    const completeYourOrderCartContainer = createElement('div', 'complete-your-order-cart-container');
+
+    cart.forEach(product => {
+        const item = createElement('div', 'complete-your-order-cart-item-container');
+        const itemImage = createImg(product.image, `${product.name} Image`, 'complete-your-order-cart-item-product-img');
+        const itemAboutContainer = createElement('div', 'complete-your-order-cart-item-about-container');
+        const itemTextContainer = createElement('div', 'complete-your-order-cart-item-text-container');
+        const itemName = createElement('p', 'complete-your-order-cart-item-name', product.name);
+        const itemQty = createElement('p', 'complete-your-order-cart-item-qty', `x${product.quantity}`);
+        const itemPriceContainer = createElement('div', 'complete-your-order-cart-item-price-container');
+        const itemPrice = createElement('p', 'complete-your-order-cart-item-price', formatPrice(product.price));
+        itemTextContainer.append(itemName, itemQty);
+        itemPriceContainer.appendChild(itemPrice);
+        itemAboutContainer.append(itemTextContainer, itemPriceContainer);
+        item.append(itemImage, itemAboutContainer);
+        completeYourOrderCartContainer.appendChild(item);
+    })
+
+    const completeYourOrderTotalPriceWrapper = createElement('div', 'complete-your-order-total-price-container');
+
+    const completeYourOrderSubtotalPriceContainer = createElement('div', 'complete-your-order-subtotal-price-container');
+
+    const completeYourOrderSubtotalTitle = createElement('p', 'complete-your-order-subtotal-text', 'Subtotal:');
+    const completeYourOrderSubtotalPrice = createElement('p', 'complete-your-order-subtotal-price');
+    completeYourOrderSubtotalPrice.textContent = formatPrice(
+        cart.reduce((sum, p) => sum + getPriceValue(p.price) * p.quantity, 0)
+    );
+
+    const completeYourOrderDeliveryPriceContainer = createElement('div', 'complete-your-order-subtotal-price-container');
+
+    const completeYourOrderDeliveryTitle = createElement('p', 'complete-your-order-delivery-fee-text', 'Delivery Fee:');
+    const completeYourOrderDeliveryPrice = createElement('p', 'complete-your-order-delivery-fee-price', '€' + 1.50);
+
+    const completeYourOrderTotalPriceContainer = createElement('div', 'complete-your-order-total-price-container');
+
+    const completeYourOrderTotalPriceTitle = createElement('p', 'complete-your-order-total-price-text', 'Total:');
+    const completeYourOrderTotalPrice = createElement('p', 'complete-your-order-total-price');
+    completeYourOrderTotalPrice.textContent = formatPrice(
+        cart.reduce((sum, p) => sum + getPriceValue(p.price) * p.quantity, 0) + 1.50
+    );
+
+    const placeOrderBtn = createElement('button', 'place-order-btn', 'Place Order');
+    placeOrderBtn.type = 'submit';
+    placeOrderBtn.setAttribute('form', 'order-form')
+
+    const completeYourOrderSafeText = createElement('p', 'complete-your-order-safe-and-secure-text', 'Your information is safe and secure.');
+
+    completeYourOrderTitleContainer.append(completeYourOrderTitle, completeYourOrderSubtitle, completeYourOrderAbout);
+
+    completeYourOrderDeliveryMethodTitleInstructionNumberContainer.appendChild(completeYourOrderDeliveryMethodTitleInstructionNumber);
+
+    completeYourOrderDeliveryMethodTitleContainer.append(completeYourOrderDeliveryMethodTitleInstructionNumberContainer, completeYourOrderDeliveryMethodTitle);
+
+    completeYourOrderHomeDeliveryMethodTextWrapper.append(completeYourOrderHomeDeliveryMethodTextHigher, completeYourOrderHomeDeliveryMethodTextLower);
+
+    completeYourOrderHomeDeliveryMethodTextContainer.append(completeYourOrderHomeDeliveryMethodSvg, completeYourOrderHomeDeliveryMethodTextWrapper);
+
+    completeYourOrderHomeDeliveryMethodContainer.append(completeYourOrderHomeDeliveryMethodRadio, completeYourOrderHomeDeliveryMethodTextContainer);
+
+    completeYourPickUpInStoreMethodTextWrapper.append(completeYourPickUpInStoreMethodTextHigher, completeYourPickUpInStoreMethodTextLower);
+
+    completeYourPickUpInStoreMethodTextContainer.append(completeYourPickUpInStoreMethodSvg, completeYourPickUpInStoreMethodTextWrapper)
+
+    completeYourPickUpInStoreMethodContainer.append(completeYourPickUpInStoreMethodRadio, completeYourPickUpInStoreMethodTextContainer);
+
+    completeYourOrderDeliveryMethodChoicesContainer.append(completeYourOrderHomeDeliveryMethodContainer, completeYourPickUpInStoreMethodContainer);
+
+    completeYourOrderDeliveryMethodContainer.append(completeYourOrderDeliveryMethodTitleContainer, completeYourOrderDeliveryMethodChoicesContainer);
+
+    completeYourOrderYourDetailsInstructionNumberContainer.appendChild(completeYourOrderYourDetailsInstructionNumber);
+
+    completeYourOrderYourDetailsTitleContainer.append(completeYourOrderYourDetailsInstructionNumberContainer, completeYourOrderYourDetailsTitle);
+
+    completeYourOrderFullNameFormContainer.append(completeYourOrderFullNameLabel, completeYourOrderFullNameInput);
+
+    completeYourOrderEmailAddressFormContainer.append(completeYourOrderEmailAddressLabel, completeYourOrderEmailAddressInput);
+
+    completeYourOrderPhoneNumberFormContainer.append(completeYourOrderPhoneNumberLabel, completeYourOrderPhoneNumberInput);
+
+    completeYourOrderDeliveryAddressFormContainer.append(completeYourOrderDeliveryAddressLabel, completeYourOrderDeliveryAddressInput);
+
+    completeYourOrderFormWrapper.append(completeYourOrderFullNameFormContainer, completeYourOrderEmailAddressFormContainer, completeYourOrderPhoneNumberFormContainer, completeYourOrderDeliveryAddressFormContainer);
+
+    completeYourOrderForm.appendChild(completeYourOrderFormWrapper);
+
+    completeYourOrderFormContainer.appendChild(completeYourOrderForm);
+
+    completeYourOrderPaymentMethodInstructionNumberContainer.append(completeYourOrderPaymentMethodInstructionNumber);
+
+    completeYourOrderPaymentMethodTitleContainer.append(completeYourOrderPaymentMethodInstructionNumberContainer, completeYourOrderPaymentMethodTitle);
+
+    completeYourOrderCreditCardMethodTextContainer.append(completeYourOrderCreditCardMethodTextHigher, completeYourOrderCreditCardMethodTextLower);
+
+    completeYourOrderCreditCardMethodContainer.append(completeYourOrderCreditCardMethodRadio, completeYourOrderCreditCardMethodTextContainer);
+
+    completeYourOrderPayPalMethodTextContainer.append(completeYourOrderPayPalMethodTextHigher, completeYourOrderPayPalMethodTextLower);
+
+    completeYourOrderPayPalMethodContainer.append(completeYourOrderPayPalMethodRadio, completeYourOrderPayPalMethodTextContainer);
+
+    completeYourOrderCashMethodTextContainer.append(completeYourOrderCashMethodTextHigher, completeYourOrderCashMethodTextLower);
+
+    completeYourOrderCashMethodContainer.append(completeYourOrderCashMethodRadio, completeYourOrderCashMethodTextContainer);
+
+    completeYourOrderPaymentMethodChoicesContainer.append(completeYourOrderCreditCardMethodContainer, completeYourOrderPayPalMethodContainer, completeYourOrderCashMethodContainer);
+
+    completeYourOrderPaymentMethodContainer.append(completeYourOrderPaymentMethodTitleContainer, completeYourOrderPaymentMethodChoicesContainer);
+
+    completeYourOrderYourDetailsContainer.append(completeYourOrderYourDetailsTitleContainer, completeYourOrderFormContainer);
+
+    completeYourOrderDeliveryInfo.append(completeYourOrderDeliveryMethodContainer, completeYourOrderYourDetailsContainer, completeYourOrderPaymentMethodContainer);
+
+    completeYourOrderSubtotalPriceContainer.append(completeYourOrderSubtotalTitle, completeYourOrderSubtotalPrice);
+
+    completeYourOrderDeliveryPriceContainer.append(completeYourOrderDeliveryTitle, completeYourOrderDeliveryPrice);
+
+    completeYourOrderTotalPriceContainer.append(completeYourOrderTotalPriceTitle, completeYourOrderTotalPrice);
+
+    completeYourOrderTotalPriceWrapper.append(completeYourOrderSubtotalPriceContainer, completeYourOrderDeliveryPriceContainer, completeYourOrderTotalPriceContainer);
+
+    completeYourOrderSummaryContainer.append(completeYourOrderSummaryTitle, completeYourOrderCartContainer, completeYourOrderTotalPriceWrapper, placeOrderBtn, completeYourOrderSafeText);
+
+    completeYourOrderMainContentContainer.append(completeYourOrderDeliveryInfo, completeYourOrderSummaryContainer);
+
+    completeYourOrderContent.append(completeYourOrderTitleContainer, completeYourOrderMainContentContainer);
+
+    completeYourOrderContainer.appendChild(completeYourOrderContent);
+
+    content.appendChild(completeYourOrderContainer);
 }
-//    const orderOnlineSecondPage = createElement('', 'order-online-s_p-');
+
+
+//    const completeYourOrder = createElement('', 'complete-your-order-');

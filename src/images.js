@@ -22,6 +22,11 @@ import brownArrowIcon from './images/svg/arrow-brown-icon.svg';
 import brownCoffeeCupIcon from './images/svg/brown-coffee-cup-icon.svg';
 import emptyCartCupIcon from './images/svg/empty-cart-cup-icon.svg';
 import cartIcon from './images/svg/cart-icon.svg';
+import scooterIcon from './images/svg/scooter-icon.svg';
+import shoppingBagIcon from './images/svg/shopping-bag-icon.svg';
+import creditCardIcon from './images/svg/credit-card-icon.svg';
+import payPalIcon from './images/svg/paypal-icon.svg';
+import walletMoneyIcon from './images/svg/wallet-money-icon.svg';
 
 // JPG / WEBP images
 import coffeeCupImage from './images/jpg/coffee-cup.jpg';
@@ -108,6 +113,11 @@ const images = {
     brownCoffeeCupIcon,
     emptyCartCupIcon,
     cartIcon,
+    scooterIcon,
+    shoppingBagIcon,
+    creditCardIcon,
+    payPalIcon,
+    walletMoneyIcon,
     coffeeCupImage,
     cakeImage,
     coffeeRestaurantImageInterier,

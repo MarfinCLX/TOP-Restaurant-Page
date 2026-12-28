@@ -3,7 +3,7 @@ import images from './images.js';
 import renderHomePage from './home.js';
 import { renderAboutOurCafePage, renderAboutOurStoryFirstPartPage, renderAboutOurStorySecondPage, renderBePartOfOurStoryPage } from './about.js'
 import { filterItems, renderMenuPage } from './menu-page.js';
-import { renderOrderOnlineFirstPage, renderOrderOnlineSecondPage, renderCompleteYourOrderPage } from './order-now.js';
+import { renderOrderOnlineFirstPage, renderOrderOnlineSecondPage, renderCompleteYourOrderPage, cart } from './order-now.js';
 console.log('Webpack is working!');
 
 const socialMediaNav = document.querySelector('.social-media-navigations-container');
@@ -122,6 +122,9 @@ content.addEventListener('click', (event) => {
         transitionTo(() => renderOrderOnlineFirstPage(content));
     } else if (event.target.matches('.order-now-f_p-btn')) {
         transitionTo(() => renderOrderOnlineSecondPage(content));
+    } else if (event.target.matches('.order-online-s_p-processed-to-checkout-btn') && cart.length === 0) {
+        alert('Firstly, add some products for the cart');
+        return;
     } else if (event.target.matches('.order-online-s_p-processed-to-checkout-btn')) {
         transitionTo(() => renderCompleteYourOrderPage(content));
     }
