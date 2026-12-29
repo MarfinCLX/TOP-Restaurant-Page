@@ -2781,3 +2781,78 @@ img {
     bottom: 0;
     left: 7px;
 }
+
+.success-payment-container {
+    background-image: url(./images/jpg/checkout-section-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    color: #5c2e12;
+}
+.success-payment-container svg {
+  width: 180px;
+  fill: none;
+  stroke: #5c2e12;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  animation: green .4s 1.6s forwards;
+}
+.ring {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 75;
+  transform-origin: center;
+  animation: spin .8s linear 2, close .4s 1.6s forwards;
+}
+.check {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  opacity: 0;
+  animation: draw .5s 2s forwards;
+}
+.success-payment-text {
+  opacity: 0;
+  animation: show .4s 2.4s forwards;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 28px;
+  margin-left: 5px;
+}
+
+.back-to-home-page-btn {
+    width: 180px;
+    height: 40px;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 18px;
+    margin-top: 10px;
+    padding-right: 10px;
+    position: relative;
+    color: var(--text-light);
+}
+
+.back-to-home-page-btn::after {
+    content: '';
+    mask-image: url(./images/svg/arrow-icon.svg);
+    -webkit-mask-image: url(./images/svg/arrow-icon.svg);
+    mask-size: contain;
+    -webkit-mask-size: contain; 
+    position: absolute;
+    background-color: currentColor;
+    width: 28px;
+    height: 26px;
+    top: 8px;
+    right: 10px;
+}
+
+@keyframes spin  { to { transform: rotate(360deg); } }
+@keyframes close { to { stroke-dashoffset: 0; } }
+@keyframes green { to { stroke: #2e9e5b; } }
+@keyframes draw  { from { opacity: 1; } to { opacity: 1; stroke-dashoffset: 0; } }
+@keyframes show  { to { opacity: 1; } }
+
+/* GALLERY SECTION */

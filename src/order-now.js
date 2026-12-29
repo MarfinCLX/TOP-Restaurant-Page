@@ -765,11 +765,30 @@ export function renderCompleteYourOrderPage(content) {
             );
             completeYourOrderDeliveryTitle.classList.add('crossed-out');
             completeYourOrderDeliveryPrice.classList.add('crossed-out');
-        }
-    })
+        };
+    });
+
+    completeYourOrderForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        renderSucessPaymentPage(content)
+    });
 }
 
-export function renderSucessPaymentPage(content) {
-    content.innerHTML = ''
-}
+    function renderSucessPaymentPage(content) {
+    content.innerHTML = '';
+
+    const successPaymentContainer = createElement('div', 'success-payment-container');
+    successPaymentContainer.innerHTML = `
+        <div class="success-payment-svg-container" role="status">
+        <svg viewBox="0 0 100 100">
+            <circle class="ring" cx="50" cy="50" r="45" pathLength="100"/>
+            <path class="check" d="M30 52 L44 66 L72 37" pathLength="100"/>
+        </svg>
+        <h2 class="success-payment-text">Order placed!</h2>
+        <button class="back-to-home-page-btn">To Home Page</button>
+        </div>`;
+
+        content.appendChild(successPaymentContainer);
+    }
 //    const completeYourOrder = createElement('', 'complete-your-order-');
