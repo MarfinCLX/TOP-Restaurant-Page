@@ -80,6 +80,7 @@ import palmierImage from './images/webp/palmier-image.webp';
 import pannaCottaImage from './images/webp/panna-cotta-image.webp';
 import redVelvetCakeImage from './images/webp/red-velvet-cake-image.webp';
 import sconeImage from './images/webp/scone-image.webp';
+import espressoCoffeeImage from './images/jpg/espresso-coffee-image.jpg';
 
 //AVIF / PNG images
 import chocolateBabkaImage from './images/avif/chocolate-babka-image.avif';
@@ -175,6 +176,7 @@ const images = {
     irishCoffeeImage,
     tiramisuImage,
     ristretoCoffeeImage,
+    espressoCoffeeImage,
 }
 
 export default images;

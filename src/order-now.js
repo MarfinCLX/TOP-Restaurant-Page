@@ -437,7 +437,8 @@ export function renderCompleteYourOrderPage(content) {
     const completeYourOrderDeliveryMethodChoicesContainer = createElement('div', 'complete-your-order-method-delivery-choices-container');
 
     const completeYourOrderHomeDeliveryMethodContainer = createElement('div', 'complete-your-order-home-delivery-method-container');
-    
+    completeYourOrderHomeDeliveryMethodContainer.classList.add('chosen');
+
     const completeYourOrderHomeDeliveryMethodRadio = createInput('radio', 'complete-your-order-home-delivery-method-radio');
     completeYourOrderHomeDeliveryMethodRadio.name = 'delivery-method';
     completeYourOrderHomeDeliveryMethodRadio.checked = true;
@@ -530,8 +531,9 @@ export function renderCompleteYourOrderPage(content) {
 
      const completeYourOrderPaymentMethodChoicesContainer = createElement('div', 'complete-your-order-payment-method-choices-container');
 
-    const completeYourOrderCreditCardMethodContainer = createElement('div', 'complete-your-order-payment-method-method-container');
-    
+    const completeYourOrderCreditCardMethodContainer = createElement('div', 'complete-your-order-credit-card-method-container');
+    completeYourOrderCreditCardMethodContainer.classList.add('chosen');
+
     const completeYourOrderCreditCardMethodRadio = createInput('radio', 'complete-your-order-credit-card-method-radio');
     completeYourOrderCreditCardMethodRadio.name = 'payment-method';
     completeYourOrderCreditCardMethodRadio.checked = true;
@@ -548,7 +550,11 @@ export function renderCompleteYourOrderPage(content) {
 
     const completeYourOrderPayPalMethodTextContainer = createElement('div', 'complete-your-order-paypal-method-text-container');
     
+    const completeYourOrderPayPalMethodTextHigherContainer = createElement('div', 'complete-your-order-paypal-method-text-higher-container');
+
+    const completeYourOrderPayPalMethodSvg = createImg(images.payPalIcon, 'PayPal Icon', 'complete-your-order-paypal-method-img');
     const completeYourOrderPayPalMethodTextHigher = createElement('h2', 'complete-your-order-paypal-method-text-higher', 'PayPal');
+    
     const completeYourOrderPayPalMethodTextLower = createElement('p', 'complete-your-order-paypal-method-text-lower', 'Pay securely with PayPal');
 
     const completeYourOrderCashMethodContainer = createElement('div', 'complete-your-order-cash-method-container');
@@ -583,7 +589,7 @@ export function renderCompleteYourOrderPage(content) {
         completeYourOrderCartContainer.appendChild(item);
     })
 
-    const completeYourOrderTotalPriceWrapper = createElement('div', 'complete-your-order-total-price-container');
+    const completeYourOrderTotalPriceWrapper = createElement('div', 'complete-your-order-total-price-wrapper');
 
     const completeYourOrderSubtotalPriceContainer = createElement('div', 'complete-your-order-subtotal-price-container');
 
@@ -593,18 +599,29 @@ export function renderCompleteYourOrderPage(content) {
         cart.reduce((sum, p) => sum + getPriceValue(p.price) * p.quantity, 0)
     );
 
-    const completeYourOrderDeliveryPriceContainer = createElement('div', 'complete-your-order-subtotal-price-container');
+    const completeYourOrderDeliveryPriceContainer = createElement('div', 'complete-your-order-delivery-fee-price-container');
 
     const completeYourOrderDeliveryTitle = createElement('p', 'complete-your-order-delivery-fee-text', 'Delivery Fee:');
-    const completeYourOrderDeliveryPrice = createElement('p', 'complete-your-order-delivery-fee-price', '€' + 1.50);
+    const completeYourOrderDeliveryPrice = createElement('p', 'complete-your-order-delivery-fee-price', '€' + 1.50 + '0');
 
     const completeYourOrderTotalPriceContainer = createElement('div', 'complete-your-order-total-price-container');
 
     const completeYourOrderTotalPriceTitle = createElement('p', 'complete-your-order-total-price-text', 'Total:');
     const completeYourOrderTotalPrice = createElement('p', 'complete-your-order-total-price');
-    completeYourOrderTotalPrice.textContent = formatPrice(
-        cart.reduce((sum, p) => sum + getPriceValue(p.price) * p.quantity, 0) + 1.50
-    );
+        
+        if (!completeYourPickUpInStoreMethodRadio.checked) {
+                completeYourOrderTotalPrice.textContent = formatPrice(
+                    cart.reduce((sum, p) => sum + getPriceValue(p.price) * p.quantity, 0) + 1.50
+                );
+                completeYourOrderDeliveryTitle.classList.remove('crossed-out');
+                completeYourOrderDeliveryPrice.classList.remove('crossed-out');
+        } else if (completeYourPickUpInStoreMethodRadio.checked) {
+            completeYourOrderTotalPrice.textContent = formatPrice(
+                cart.reduce((sum, p) => sum + getPriceValue(p.price) * p.quantity, 0)
+            );
+            completeYourOrderDeliveryTitle.classList.add('crossed-out');
+            completeYourOrderDeliveryPrice.classList.add('crossed-out');
+        }
 
     const placeOrderBtn = createElement('button', 'place-order-btn', 'Place Order');
     placeOrderBtn.type = 'submit';
@@ -660,7 +677,9 @@ export function renderCompleteYourOrderPage(content) {
 
     completeYourOrderCreditCardMethodContainer.append(completeYourOrderCreditCardMethodRadio, completeYourOrderCreditCardMethodTextContainer);
 
-    completeYourOrderPayPalMethodTextContainer.append(completeYourOrderPayPalMethodTextHigher, completeYourOrderPayPalMethodTextLower);
+    completeYourOrderPayPalMethodTextHigherContainer.append(completeYourOrderPayPalMethodSvg, completeYourOrderPayPalMethodTextHigher);
+
+    completeYourOrderPayPalMethodTextContainer.append(completeYourOrderPayPalMethodTextHigherContainer, completeYourOrderPayPalMethodTextLower);
 
     completeYourOrderPayPalMethodContainer.append(completeYourOrderPayPalMethodRadio, completeYourOrderPayPalMethodTextContainer);
 
@@ -693,7 +712,64 @@ export function renderCompleteYourOrderPage(content) {
     completeYourOrderContainer.appendChild(completeYourOrderContent);
 
     content.appendChild(completeYourOrderContainer);
+
+    completeYourOrderDeliveryMethodChoicesContainer.addEventListener('click', (e) => {
+        if (!e.target.matches('.complete-your-order-home-delivery-method-radio') && !e.target.matches('.complete-your-order-pick-up-in-store-method-radio')) {
+            return;
+        } else if (completeYourOrderHomeDeliveryMethodRadio.checked) {
+            completeYourPickUpInStoreMethodContainer.classList.remove('chosen');
+            completeYourOrderHomeDeliveryMethodContainer.classList.add('chosen');
+        } else if (completeYourPickUpInStoreMethodRadio.checked) {
+            completeYourOrderHomeDeliveryMethodContainer.classList.remove('chosen');
+            completeYourPickUpInStoreMethodContainer.classList.add('chosen');
+        }
+
+        if (completeYourPickUpInStoreMethodContainer.classList.contains('chosen')) {
+            completeYourOrderDeliveryAddressInput.disabled = true;
+            completeYourOrderDeliveryAddressInput.required = false;
+        } else {
+            completeYourOrderDeliveryAddressInput.disabled = false;
+            completeYourOrderDeliveryAddressInput.required = true;
+    }
+    });
+
+    completeYourOrderPaymentMethodChoicesContainer.addEventListener('click', (e) => {
+        if (!e.target.matches('.complete-your-order-credit-card-method-radio') && !e.target.matches('.complete-your-order-paypal-method-radio') && 
+            !e.target.matches('.complete-your-order-cash-method-radio')) {
+            return;
+        } else if (completeYourOrderCreditCardMethodRadio.checked) {
+            completeYourOrderCashMethodContainer.classList.remove('chosen');
+            completeYourOrderPayPalMethodContainer.classList.remove('chosen')
+            completeYourOrderCreditCardMethodContainer.classList.add('chosen');
+        } else if (completeYourOrderPayPalMethodRadio.checked) {
+            completeYourOrderCashMethodContainer.classList.remove('chosen');
+            completeYourOrderCreditCardMethodContainer.classList.remove('chosen');
+            completeYourOrderPayPalMethodContainer.classList.add('chosen');
+        } else if (completeYourOrderCashMethodRadio.checked) {
+            completeYourOrderPayPalMethodContainer.classList.remove('chosen');
+            completeYourOrderCreditCardMethodContainer.classList.remove('chosen');
+            completeYourOrderCashMethodContainer.classList.add('chosen');
+        }
+    })
+
+    completeYourOrderMainContentContainer.addEventListener('click', (e) => {        
+        if (!completeYourPickUpInStoreMethodRadio.checked) {
+                completeYourOrderTotalPrice.textContent = formatPrice(
+                    cart.reduce((sum, p) => sum + getPriceValue(p.price) * p.quantity, 0) + 1.50
+                );
+                completeYourOrderDeliveryTitle.classList.remove('crossed-out');
+                completeYourOrderDeliveryPrice.classList.remove('crossed-out');
+        } else if (completeYourPickUpInStoreMethodRadio.checked) {
+            completeYourOrderTotalPrice.textContent = formatPrice(
+                cart.reduce((sum, p) => sum + getPriceValue(p.price) * p.quantity, 0)
+            );
+            completeYourOrderDeliveryTitle.classList.add('crossed-out');
+            completeYourOrderDeliveryPrice.classList.add('crossed-out');
+        }
+    })
 }
 
-
+export function renderSucessPaymentPage(content) {
+    content.innerHTML = ''
+}
 //    const completeYourOrder = createElement('', 'complete-your-order-');

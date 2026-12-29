@@ -424,5 +424,14 @@ export const menuItems = [
         price: '€2.30',
         featured: false,
         type: 'beverages',
-    }
+    }, {
+        id: 48,
+        name: 'Espresso',
+        class: 'espresso',
+        image: images.espressoCoffeeImage,
+        description: 'Bold Italian coffee shot with velvety crema.',
+        price: '€1.20',
+        featured: false,
+        type: 'coffee',
+    },
 ]

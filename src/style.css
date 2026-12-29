@@ -2218,3 +2218,566 @@ img {
     font-weight: 550;
 }
 
+.complete-your-order-container {
+    background-image: url(./images/jpg/checkout-section-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1000px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.complete-your-order-content {
+    padding: 30px 60px;
+}
+
+.complete-your-order-title-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: var(--text-heading);
+}
+
+.complete-your-order-title {
+    font-family: 'Allura', sans-serif;
+    font-size: 80px;
+    font-weight: 450;
+    letter-spacing: .7px;
+}
+
+.complete-your-order-subtitle {
+    font-size: 55px;
+}
+
+.complete-your-order-about {
+    font-size: 23px;
+    font-weight: 500;
+    margin-top: 3px;
+}
+
+.complete-your-order-main-content-container {
+    display: grid;
+    grid-template-columns: 1100px 400px;
+    column-gap: 30px;
+    margin-top: 20px;
+}
+
+.complete-your-order-delivery-info, .complete-your-order-summary-container {
+    background-color: var(--bg-header);
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.complete-your-order-delivery-info {
+    max-height: 620px;
+    padding: 20px 30px;
+}
+
+.complete-your-order-delivery-method-title-container, 
+.complete-your-order-your-details-title-container,
+.complete-your-order-payment-method-title-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.complete-your-order-instruction-number-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--text-landing);
+    color: var(--text-light);
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    padding: 10px 12px;
+    margin-right: 15px;
+    font-size: 22px;
+    font-weight: 550;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.complete-your-order-delivery-method-title, .complete-your-order-your-details-online-title, 
+.complete-your-order-payment-method-online-title {
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 550;
+}
+
+.complete-your-order-delivery-method-contrainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+.complete-your-order-method-delivery-choices-container {
+    display: flex;
+    align-items: center;
+}
+.complete-your-order-home-delivery-method-container, 
+.complete-your-order-pick-up-in-store-method-container,
+.complete-your-order-credit-card-method-container,
+.complete-your-order-paypal-method-container,
+.complete-your-order-cash-method-container {
+    display: flex;
+    align-items: center;
+    border: 2.5px solid #eed9c4;
+    border-radius: 8px;
+    padding: 20px 25px;
+    width: 500px;
+    margin-right: 40px;
+    box-shadow: 0 0 2px #eed9c4;
+    transition: .15s ease-in;
+}
+
+.complete-your-order-credit-card-method-container,
+.complete-your-order-paypal-method-container,
+.complete-your-order-cash-method-container {
+    width: 330px;
+}
+
+.complete-your-order-pick-up-in-store-method-container,
+.complete-your-order-cash-method-container {
+    margin-right: 0;
+}
+
+.complete-your-order-home-delivery-method-container.chosen,
+.complete-your-order-pick-up-in-store-method-container.chosen,
+.complete-your-order-credit-card-method-container.chosen,
+.complete-your-order-paypal-method-container.chosen,
+.complete-your-order-cash-method-container.chosen {
+    background-color: var(--bg-secondary);
+    border: 2.5px solid var(--text-landing);
+}
+
+.complete-your-order-home-delivery-method-radio,
+.complete-your-order-pick-up-in-store-method-radio, 
+.complete-your-order-credit-card-method-radio,
+.complete-your-order-paypal-method-radio,
+.complete-your-order-cash-method-radio {
+    appearance: none;
+    margin: 0;
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: transparent;
+    border: 2px solid var(--text-landing);
+    display: inline-grid;
+    place-content: center;
+    transition: background-color 250ms ease, border-color 150ms ease;
+}
+
+.complete-your-order-home-delivery-method-radio::before,
+.complete-your-order-pick-up-in-store-method-radio::before,
+.complete-your-order-credit-card-method-radio::before,
+.complete-your-order-paypal-method-radio::before,
+.complete-your-order-cash-method-radio::before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 250ms ease-in-out;
+  box-shadow: inset 1em 1em var(--text-landing);
+  background-color: CanvasText;
+}
+
+.complete-your-order-home-delivery-method-radio:checked,
+.complete-your-order-pick-up-in-store-method-radio:checked,
+.complete-your-order-credit-card-method-radio:checked,
+.complete-your-order-paypal-method-radio:checked,
+.complete-your-order-cash-method-radio:checked {
+  background-color: transparent;
+  border-color: var(--text-landing);
+}
+
+.complete-your-order-home-delivery-method-radio:checked::before,
+.complete-your-order-pick-up-in-store-method-radio:checked::before,
+.complete-your-order-credit-card-method-radio:checked::before,
+.complete-your-order-paypal-method-radio:checked::before,
+.complete-your-order-cash-method-radio:checked::before {
+  transform: scale(1);
+}
+
+.complete-your-order-home-delivery-method-radio:hover:not(:checked),
+.complete-your-order-pick-up-in-store-method-radio:hover:not(:checked),
+.complete-your-order-credit-card-method-radio:hover:not(:checked),
+.complete-your-order-paypal-method-radio:hover:not(:checked),
+.complete-your-order-cash-method-radio:hover:not(:checked) {
+  border-color: var(--text-heading);
+}
+
+.complete-your-order-home-delivery-method-radio:focus-visible,
+.complete-your-order-pick-up-in-store-method-radio:focus-visible,
+.complete-your-order-credit-card-method-radio:focus-visible,
+.complete-your-order-paypal-method-radio:focus-visible,
+.complete-your-order-cash-method-radio:focus-visible {
+  outline: 2px solid var(--text-heading);
+  outline-offset: 2px;
+}
+
+.complete-your-order-credit-card-method-radio,
+.complete-your-order-paypal-method-radio,
+.complete-your-order-cash-method-radio {
+    width: 19px;
+    height: 19px;
+}
+
+.complete-your-order-credit-card-method-radio::before,
+.complete-your-order-paypal-method-radio::before,
+.complete-your-order-cash-method-radio::before  {
+    width: 9px;
+    height: 9px;
+}
+
+.complete-your-order-home-delivery-method-text-container,
+.complete-your-order-pick-up-in-store-method-text-container,
+.complete-your-order-credit-card-method-text-container,
+.complete-your-order-paypal-method-text-container,
+.complete-your-order-cash-method-text-container {
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+    color: var(--text-heading);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.complete-your-order-home-delivery-method-img, 
+.complete-your-order-pick-up-in-store-method-img {
+    width: 80px;
+    height: 90px;
+    margin: 0 30px 0 20px;
+}
+
+.complete-your-order-your-details-container,
+.complete-your-order-payment-method-container {
+    margin-top: 25px;
+}
+
+.complete-your-order-form-wrapper {
+    display: grid;
+    row-gap: 20px;
+    grid-template-columns: repeat(2, minmax(300px, 1fr));
+    width: 1100px;
+}
+
+.complete-your-order-form-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    width: 500px;
+    font-family: 'Times New Roman', Times, serif;
+    position: relative;
+}
+
+.complete-your-order-label {
+    font-size: 23px;
+    font-weight: 550;
+    margin-bottom: 5px;
+}
+
+.complete-your-order-form-container > input:not(input[type='radio']) {
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid #eed9c4;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    font-family: 'Times New Roman', Times, serif;
+    padding: 0 10px;
+    font-size: 17px;
+    position: relative;
+    transition: all .2s ease;
+}
+
+.complete-your-order-form-container > input:not(input[type='radio'])::placeholder {
+    font-size: 17px;
+}
+
+.complete-your-order-form-container > input:not(input[type='radio']):user-invalid {
+    border-color: #E53E3E;
+    box-shadow: 0 0 5px rgba(229, 62, 62, 0.5);
+}
+
+.complete-your-order-form-container > input:not(input[type='radio']):user-valid {
+    border-color: #48BB78;
+    box-shadow: 0 0 5px rgba(72, 187, 120, 0.5);
+}
+
+.complete-your-order-form-container > input:not(input[type='radio']):focus {
+    outline: none;
+    border-color: #4A90E2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+.complete-your-order-form-container > input:not(input[type='radio']):disabled {
+    border-color: #E53E3E;
+    box-shadow: 0 0 5px rgba(229, 62, 62, 0.5);
+    cursor: not-allowed;
+}
+
+.complete-your-order-form-container:has(> input:not(input[type='radio']):disabled)::after {
+    content: '';
+    mask-image: url(./images/svg/locked-icon.svg);
+    -webkit-mask-image: url(./images/svg/locked-icon.svg);
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    background-color: currentColor;
+    position: absolute;
+    flex-shrink: 0;
+    width: 25px;
+    height: 25px;
+    bottom: 8px;
+    right: 10px;
+    pointer-events: none;
+}
+
+.complete-your-order-payment-method-choices-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(300px, 1fr));
+}
+
+.complete-your-order-credit-card-method-text-container,
+.complete-your-order-paypal-method-text-container,
+.complete-your-order-cash-method-text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.complete-your-order-paypal-method-text-container {
+    color: #2e3363;
+}
+
+.complete-your-order-credit-card-method-text-higher, 
+.complete-your-order-paypal-method-text-higher, 
+.complete-your-order-cash-method-text-higher {
+    margin-left: 20px;
+    color: var(--text-heading);
+}
+
+.complete-your-order-credit-card-method-text-higher::before,
+.complete-your-order-paypal-method-text-higher::before,
+.complete-your-order-cash-method-text-higher::before {
+    content: '';
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    flex-shrink: 0;
+    position: absolute;
+}
+
+.complete-your-order-credit-card-method-text-higher::before {
+    mask-image: url(./images/svg/credit-card-icon.svg);
+    -webkit-mask-image: url(./images/svg/credit-card-icon.svg);
+    width: 25px;
+    height: 25px;
+    top: 0;
+    left: -10px;
+    background-color: currentColor;
+}
+
+.complete-your-order-cash-method-text-higher::before {
+    mask-image: url(./images/svg/wallet-money-icon.svg);
+    -webkit-mask-image: url(./images/svg/wallet-money-icon.svg);
+    width: 25px;
+    height: 25px;
+    top: 0;
+    left: -10px;
+    background-color: currentColor;
+}
+
+.complete-your-order-paypal-method-text-higher-container {
+    display: flex;
+    position: relative;
+}
+
+.complete-your-order-paypal-method-img {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    left: -13px;
+    top: -1px;
+}
+
+.complete-your-order-summary-container {
+    padding: 20px 30px;
+    font-family: 'Times New Roman', Times, serif;
+    position: relative;
+    height: auto;
+    max-height: none;
+    align-self: flex-start;
+}
+
+.complete-your-order-summary-title {
+    font-size: 25px;
+    margin: 0 0 20px 35px;
+    position: relative;
+}
+
+.complete-your-order-summary-title::before {
+    content: '';
+    mask-image: url(./images/svg/cart-icon.svg);
+    -webkit-mask-image: url(./images/svg/cart-icon.svg);
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: -3px;
+    left: -35px;
+    background-color: currentColor;
+}
+
+.complete-your-order-cart-container {
+    max-height: 310px;
+    width: 100%;
+    overflow-y: auto;
+}
+
+.complete-your-order-cart-item-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.complete-your-order-cart-item-product-img {
+    min-width: 100px;
+    max-width: 100px;
+    min-height: 80px;
+    max-height: 80px;
+    border-radius: 6px;
+    border: 1px solid var(--text-landing);
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.complete-your-order-cart-item-about-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.complete-your-order-cart-item-text-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    max-width: 200px;
+    flex-wrap: wrap;
+    color: var(--text-landing);
+}
+
+.complete-your-order-cart-item-name {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.complete-your-order-cart-item-qty {
+    font-size: 18px;
+}
+
+.complete-your-order-cart-item-price {
+    font-size: 18px;
+    font-weight: 550;
+}
+
+.complete-your-order-total-price-wrapper {
+    margin-top: 10px;
+    border-top: .5px solid var(--text-landing);
+    padding: 15px 0;
+}
+
+.complete-your-order-subtotal-price-container, .complete-your-order-delivery-fee-price-container,
+.complete-your-order-total-price-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.complete-your-order-total-price-container {
+    margin: 10px 0 0;
+}
+
+.complete-your-order-subtotal-text, .complete-your-order-delivery-fee-text {
+    font-size: 20px;
+    font-weight: 550;
+}
+
+.complete-your-order-subtotal-price, .complete-your-order-delivery-fee-price {
+    font-size: 23px;
+    font-weight: 550;
+}
+
+.complete-your-order-total-price-text {
+    font-size: 25px;
+    font-weight: 650;
+}
+
+.complete-your-order-total-price {
+    font-size: 32px;
+    font-weight: 650;
+}
+
+.place-order-btn {
+    width: 100%;
+    height: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    border-radius: 28px;
+    position: relative;
+}
+
+.place-order-btn::before,
+.place-order-btn::after {
+    content: '';
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    position: absolute;
+    flex-shrink: 0;
+    background-color: currentColor;
+}
+
+.place-order-btn::before {
+    mask-image: url(./images/svg/check-mark-icon.svg);
+    -webkit-mask-image: url(images/svg/check-mark-icon.svg);
+    width: 27px;
+    height: 27px;
+    top: 11px;
+    left: 70px;
+}
+
+.place-order-btn::after {
+    mask-image: url(images/svg/arrow-icon.svg);
+    -webkit-mask-image: url(images/svg/arrow-icon.svg);
+    width: 40px;
+    height: 35px;
+    top: 10px;
+    right: 65px;
+}
+
+.complete-your-order-safe-and-secure-text {
+    margin: 10px 0 0 15px;
+    text-align: center;
+    letter-spacing: .6px;
+    font-size: 16px;
+    color: var(--text-landing);
+    font-weight: 550;
+    position: relative;
+}
+
+.complete-your-order-safe-and-secure-text::before {
+    content: '';
+    mask-image: url(./images/svg/lock-icon.svg);
+    -webkit-mask-image: url(./images/svg/lock-icon.svg);
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    position: absolute;
+    background-color: currentColor;
+    width: 18px;
+    height: 18px;
+    bottom: 0;
+    left: 7px;
+}
