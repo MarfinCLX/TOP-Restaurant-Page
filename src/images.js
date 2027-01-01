@@ -31,6 +31,7 @@ import ourLocationIcon from './images/svg/location-pin-icon.svg';
 import codigoPostalIcon from './images/svg/codigo-postal-icon.svg';
 import phoneNumberIcon from './images/svg/phone-number-icon.svg';
 import sendUsMessageIcon from './images/svg/message-icon.svg';
+import whiteOurLocationPinIcon from './images/svg/white-location-pin-icon.svg'
 
 // JPG / WEBP images
 import coffeeCupImage from './images/jpg/coffee-cup.jpg';
@@ -127,6 +128,7 @@ const images = {
     codigoPostalIcon,
     phoneNumberIcon,
     sendUsMessageIcon,
+    whiteOurLocationPinIcon,
     coffeeCupImage,
     cakeImage,
     coffeeRestaurantImageInterier,

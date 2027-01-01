@@ -12,7 +12,7 @@ export function renderContactPage(content) {
 
     const contactTitle = createElement('h1', 'contact-title', 'Contact');
     const contactSubtitle = createElement('h2', 'contact-subtitle', 'Get in touch with us.');
-    const contactAbout = createElement('p', 'contact-about', `We'd love to hear you!`);
+    const contactAbout = createElement('p', 'contact-about', `We'd love to hear from you! Reach out for any questions, reservations or feedback.`);
 
     const contactMainContentContainer = createElement('div', 'contact-main-content-container');
 
@@ -21,7 +21,7 @@ export function renderContactPage(content) {
     const contactOurLocationTitleContainer = createElement('div', 'contact-our-location-title-container');
 
     const contactOurLocationSvgContainer = createElement('div', 'contact-our-location-svg-container');
-    const contactOurLocationSvg = createImg(images.ourLocationIcon, 'Our Location SVG', 'contact-our-location-svg');
+    const contactOurLocationSvg = createImg(images.whiteOurLocationPinIcon, 'Our Location SVG', 'contact-our-location-svg');
 
     const contactOurLocationTitle = createElement('h2', 'contact-our-location-title', 'Our Location');
 
@@ -45,8 +45,8 @@ export function renderContactPage(content) {
 
     const contactOurLocationPostalCodeTextContainer = createElement('div', 'contact-our-location-postal-code-text-container');
 
-    const contactOurLocationPostalCodeTitle = createElement('p', 'contact-our-location-postal-code-postal-title', 'Postal Code:');
-    const contactOurLocationPostalCodeText = createElement('p', 'contact-our-location-postal-code-postal-text', '2400-123 Leiria');
+    const contactOurLocationPostalCodeTitle = createElement('p', 'contact-our-location-postal-code-title', 'Postal Code:');
+    const contactOurLocationPostalCodeText = createElement('p', 'contact-our-location-postal-code-text', '2400-123 Leiria');
     
     const contactOurLocationPhoneNumberContainer = createElement('div', 'contact-our-location-phone-number-container');
     
@@ -54,7 +54,7 @@ export function renderContactPage(content) {
 
     const contactOurLocationPhoneNumberTextContainer = createElement('div', 'contact-our-location-phone-number-text-container');
 
-    const contactOurLocationPhoneNumberTextTitle = createElement('p', 'contact-our-location-phone-number-text', 'Phone Numbers:');
+    const contactOurLocationPhoneNumberTextTitle = createElement('p', 'contact-our-location-phone-number-title', 'Phone Numbers:');
     const contactOurLocationPhoneNumberTextHigher = createElement('p', 'contact-our-location-phone-number-text', '+351 244 123 456');
     const contactOurLocationPhoneNumberTextLower = createElement('p', 'contact-our-location-phone-number-text', '+351 912 987 654');
 
@@ -97,10 +97,31 @@ export function renderContactPage(content) {
         <option value="other">Other</option>
     `;
 
-    const contactSendUsMessageTextarea = createInput('textarea', 'contact-send-us-message-textarea', 'Your Message *');
+    const contactSendUsMessageTextarea = createElement('textarea', 'contact-send-us-message-textarea');
     contactSendUsMessageTextarea.minLength = 10;
     contactSendUsMessageTextarea.maxLength = 250;
+    contactSendUsMessageTextarea.placeholder = 'Your Message *';
     contactSendUsMessageTextarea.required = true;
+
+     const contactSendUsMessageTextareaCurrentLengthContainer = createElement('div', 'contact-send-us-message-textarea-current-length-container');
+
+    const currentLengthText = createElement('p', 'current-length-textarea');
+    currentLengthText.textContent = 0;
+
+    const slashText = createElement('p', 'current-length-slash', '/')
+
+    const maxLengthText = createElement('p', 'max-length-textarea');
+    maxLengthText.textContent = 250;
+
+    contactSendUsMessageTextareaCurrentLengthContainer.append(currentLengthText, slashText, maxLengthText);
+
+    contactSendUsMessageTextarea.addEventListener('input', () => {
+        const current = contactSendUsMessageTextarea.value.length;
+        const max = contactSendUsMessageTextarea.maxLength;
+
+        currentLengthText.textContent = current;
+        maxLengthText.textContent = max;
+    });
 
     const sendUsMessageBtn = createElement('button', 'send-us-message-btn', 'Send Message');
     sendUsMessageBtn.type = 'submit';
@@ -137,7 +158,7 @@ export function renderContactPage(content) {
 
     contactSendUsMessageSubjectSelectWrapper.appendChild(contactSendUsMessageSubjectSelect);
 
-    contactSendUsMessageFormWrapper.append(contactSendUsMessageNameInput, contactSendUsMessageEmailInput, contactSendUsMessageSubjectSelectWrapper, contactSendUsMessageTextarea, sendUsMessageBtn);
+    contactSendUsMessageFormWrapper.append(contactSendUsMessageNameInput, contactSendUsMessageEmailInput, contactSendUsMessageSubjectSelectWrapper, contactSendUsMessageTextarea, contactSendUsMessageTextareaCurrentLengthContainer, sendUsMessageBtn);
 
     contactSendUsMessageForm.appendChild(contactSendUsMessageFormWrapper);
 

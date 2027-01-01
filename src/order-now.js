@@ -516,8 +516,8 @@ export function renderCompleteYourOrderPage(content) {
     const completeYourOrderPhoneNumberInput = createInput('tel', 'complete-your-order-form-input', '+351 123 456 789');
     completeYourOrderPhoneNumberInput.id = 'phoneNumberInput';
     completeYourOrderPhoneNumberInput.required = true;
-    completeYourOrderPhoneNumberInput.min = 12;
-    completeYourOrderPhoneNumberInput.max = 12;
+    completeYourOrderPhoneNumberInput.minLength = 12;
+    completeYourOrderPhoneNumberInput.maxLength = 12;
 
     const completeYourOrderDeliveryAddressFormContainer = createElement('div', 'complete-your-order-form-container');
 
