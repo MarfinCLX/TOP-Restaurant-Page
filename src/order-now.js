@@ -204,6 +204,8 @@ export function renderOrderOnlineSecondPage(content) {
     const totalText = createElement('h2', 'order-online-s_p-cart-content-lower-part-total-text', 'Total:');
     const totalPrice = createElement('h2', 'order-online-s_p-cart-content-lower-part-total-price');
     const checkoutBtn = createElement('button', 'order-online-s_p-processed-to-checkout-btn', 'Processed to Checkout');
+    const errorMessage = createElement('p', 'order-online-error-message', 'Firsty, add any product!');
+    errorMessage.classList.add('hidden');
 
     // ==================== LOGIC ====================
     // NOTE: Search, filters, and cart logic were written with assistance.
@@ -332,7 +334,7 @@ export function renderOrderOnlineSecondPage(content) {
 
     cartHigher.append(cartTitle, cartItems);
     totalTextContainer.append(totalText, totalPrice);
-    cartLower.append(totalTextContainer, checkoutBtn);
+    cartLower.append(totalTextContainer, checkoutBtn, errorMessage);
     cartContent.append(cartHigher, cartLower);
     cartContainer.append(inputContainer, cartContent);
 
@@ -403,6 +405,13 @@ export function renderOrderOnlineSecondPage(content) {
     // Initial render
     renderProducts(menuItems);
     renderCart();
+
+    checkoutBtn.addEventListener('click', () => {
+        if (cart.length === 0) {
+            errorMessage.classList.remove('hidden');
+            errorMessage.classList.add('show-error');
+        }
+    })
 }
 
 export function renderCompleteYourOrderPage(content) {

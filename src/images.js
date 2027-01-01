@@ -27,6 +27,10 @@ import shoppingBagIcon from './images/svg/shopping-bag-icon.svg';
 import creditCardIcon from './images/svg/credit-card-icon.svg';
 import payPalIcon from './images/svg/paypal-icon.svg';
 import walletMoneyIcon from './images/svg/wallet-money-icon.svg';
+import ourLocationIcon from './images/svg/location-pin-icon.svg';
+import codigoPostalIcon from './images/svg/codigo-postal-icon.svg';
+import phoneNumberIcon from './images/svg/phone-number-icon.svg';
+import sendUsMessageIcon from './images/svg/message-icon.svg';
 
 // JPG / WEBP images
 import coffeeCupImage from './images/jpg/coffee-cup.jpg';
@@ -119,6 +123,10 @@ const images = {
     creditCardIcon,
     payPalIcon,
     walletMoneyIcon,
+    ourLocationIcon,
+    codigoPostalIcon,
+    phoneNumberIcon,
+    sendUsMessageIcon,
     coffeeCupImage,
     cakeImage,
     coffeeRestaurantImageInterier,

@@ -4,6 +4,7 @@ import renderHomePage from './home.js';
 import { renderAboutOurCafePage, renderAboutOurStoryFirstPartPage, renderAboutOurStorySecondPage, renderBePartOfOurStoryPage } from './about.js'
 import { filterItems, renderMenuPage } from './menu-page.js';
 import { renderOrderOnlineFirstPage, renderOrderOnlineSecondPage, renderCompleteYourOrderPage, cart } from './order-now.js';
+import { renderContactPage } from './contact.js';
 console.log('Webpack is working!');
 
 const socialMediaNav = document.querySelector('.social-media-navigations-container');
@@ -103,6 +104,9 @@ menuNavBtn.addEventListener('click', () => transitionTo(() => renderMenuPage(con
 const orderOnlineBtn = document.querySelector('.order-online-btn');
 orderOnlineBtn.addEventListener('click', () => transitionTo(() => renderOrderOnlineFirstPage(content)));
 
+const contactNavBtn = document.querySelector('.contact-navigation-btn');
+contactNavBtn.addEventListener('click', () => transitionTo(() => renderContactPage(content)));
+
 content.addEventListener('click', (event) => {
     if (event.target.matches('.about-our-cafe-btn')) {
         transitionTo(() => renderAboutOurStoryFirstPartPage(content));
@@ -110,9 +114,9 @@ content.addEventListener('click', (event) => {
         transitionTo(() => renderAboutOurStorySecondPage(content));
     } else if (event.target.matches('.be-part-of-our-story-s_p-btn') ) {
         transitionTo(() => renderBePartOfOurStoryPage(content));
-    } /* else if (event.target.matches('.your-story-starts-here-medium-text-btn')) {
+    } else if (event.target.matches('.your-story-starts-here-medium-text-btn')) {
         transitionTo(() => renderContactPage(content)) 
-    } */ else if (event.target.matches('.home-view-menu-btn')) {
+    } else if (event.target.matches('.home-view-menu-btn')) {
         transitionTo(() => renderMenuPage(content)) 
     } else if (event.target.matches('.home-view-full-menu-btn')) {
         transitionTo(() => renderMenuPage(content)) 
@@ -122,12 +126,34 @@ content.addEventListener('click', (event) => {
         transitionTo(() => renderOrderOnlineFirstPage(content));
     } else if (event.target.matches('.order-now-f_p-btn')) {
         transitionTo(() => renderOrderOnlineSecondPage(content));
-    } else if (event.target.matches('.order-online-s_p-processed-to-checkout-btn') && cart.length === 0) {
-        alert('Firstly, add some products for the cart');
-        return;
-    } else if (event.target.matches('.order-online-s_p-processed-to-checkout-btn')) {
+    } else if (event.target.matches('.order-online-s_p-processed-to-checkout-btn') && cart.length === 0) return
+      else if (event.target.matches('.order-online-s_p-processed-to-checkout-btn')) {
         transitionTo(() => renderCompleteYourOrderPage(content));
     } else if (event.target.matches('.back-to-home-page-btn')) {
         transitionTo(() => renderHomePage(content));
     }
 });
+
+const newsLetterMessage = document.querySelector('.newsletter-message');
+newsLetterMessage.classList.add('hidden');
+const subscribeBtn = document.querySelector('.subscribe-btn');
+const newsletterInput = document.querySelector('.newsletter-input');
+
+subscribeBtn.addEventListener('click', () => {
+    if (newsletterInput.value.trim() === '') {
+        newsLetterMessage.textContent = 'Please enter your email address.';
+        newsLetterMessage.classList.remove('hidden');
+        newsLetterMessage.classList.remove('success-message');
+        newsLetterMessage.classList.add('error-message');
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(newsletterInput.value.trim())) {
+        newsLetterMessage.textContent = 'Please enter a valid email address.';
+        newsLetterMessage.classList.remove('hidden');
+        newsLetterMessage.classList.remove('success-message');
+        newsLetterMessage.classList.add('error-message');
+    } else {
+        newsLetterMessage.textContent = 'Thank you for subscribing!';
+        newsLetterMessage.classList.remove('hidden', 'error-message');
+        newsLetterMessage.classList.add('success-message');
+        newsletterInput.value = '';
+    }
+})
